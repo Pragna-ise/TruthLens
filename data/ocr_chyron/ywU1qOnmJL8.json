@@ -1,0 +1,58 @@
+{
+  "clip_id": "ywU1qOnmJL8",
+  "language": "kn",
+  "total_ticker_frames": 52,
+  "total_sampled_frames": 10,
+  "total_detected_entries": 8,
+  "full_chyron_text": "557 \nರಾಜ್ಲ; | ವಿದೇಶಗಳ | '33 \nಅತಿದೊಡ್ಡ ಸಮಾಚಾರದ ಸರಳ ವಿಸ್ತೃತ ವಿವರ \nರಾತಿ ]0.30ಕ್ಕೆ \nCOMNG UP | ನಮ್ಮೂ \nTVd ಚpp nvnllublr on | Itvokannada \nಗೃಹಲಕ್ಷ್ಮಿ | ಯೋಜನೆಯ ಅರ್ಜ ನಮೂನೆ ಬಿಡುಗಡೆ \nಜಾತಿ, ಆಧಾರ್ನೊಂದಿಗೆ ಲಿಂಕ್ ಆಗಿರುವ ಮೊಬೈಲ್ ನಂಬರ್ | Tನ್ಲೂಸ್ | 557",
+  "ticker_timeline": [
+    {
+      "crop_id": "crop_0001",
+      "timestamp_sec": 10.0,
+      "text": "557",
+      "confidence": 1.0
+    },
+    {
+      "crop_id": "crop_0006",
+      "timestamp_sec": 60.0,
+      "text": "ರಾಜ್ಲ; | ವಿದೇಶಗಳ | '33",
+      "confidence": 0.63
+    },
+    {
+      "crop_id": "crop_0016",
+      "timestamp_sec": 160.0,
+      "text": "ಅತಿದೊಡ್ಡ ಸಮಾಚಾರದ ಸರಳ ವಿಸ್ತೃತ ವಿವರ",
+      "confidence": 0.67
+    },
+    {
+      "crop_id": "crop_0027",
+      "timestamp_sec": 270.0,
+      "text": "ರಾತಿ ]0.30ಕ್ಕೆ",
+      "confidence": 0.51
+    },
+    {
+      "crop_id": "crop_0032",
+      "timestamp_sec": 320.0,
+      "text": "COMNG UP | ನಮ್ಮೂ",
+      "confidence": 0.91
+    },
+    {
+      "crop_id": "crop_0037",
+      "timestamp_sec": 370.0,
+      "text": "TVd ಚpp nvnllublr on | Itvokannada",
+      "confidence": 0.59
+    },
+    {
+      "crop_id": "crop_0042",
+      "timestamp_sec": 420.0,
+      "text": "ಗೃಹಲಕ್ಷ್ಮಿ | ಯೋಜನೆಯ ಅರ್ಜ ನಮೂನೆ ಬಿಡುಗಡೆ",
+      "confidence": 0.5
+    },
+    {
+      "crop_id": "crop_0047",
+      "timestamp_sec": 470.0,
+      "text": "ಜಾತಿ, ಆಧಾರ್ನೊಂದಿಗೆ ಲಿಂಕ್ ಆಗಿರುವ ಮೊಬೈಲ್ ನಂಬರ್ | Tನ್ಲೂಸ್ | 557",
+      "confidence": 0.59
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Bengaluru Urban Water Supply & Groundwater Metrics",
+  "source": "Bangalore Water Supply and Sewerage Board (BWSSB) & CGWB",
+  "year": "2024",
+  "metrics": {
+    "daily_cauvery_water_supply_mld": 1450,
+    "cauvery_stage_5_added_capacity_mld": 775,
+    "total_registered_borewells_bengaluru": 14700,
+    "estimated_dried_borewells_summer_2024": 6900,
+    "private_water_tankers_registered": 1842,
+    "bwssb_capped_tanker_rate_12000l_inr": 1000,
+    "fine_for_potable_water_misuse_inr": 5000,
+    "mandatory_aerator_installation_target_units": 450000
+  }
+}

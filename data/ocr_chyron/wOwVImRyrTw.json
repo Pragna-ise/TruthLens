@@ -1,0 +1,64 @@
+{
+  "clip_id": "wOwVImRyrTw",
+  "language": "kn",
+  "total_ticker_frames": 32,
+  "total_sampled_frames": 10,
+  "total_detected_entries": 9,
+  "full_chyron_text": "ಹಿೀಗೂ ಉಂಟ ? | 10.20ತ \nಸುಣ್ದಿಗಳನ್ನು | ಮಾಡ್ತೇ ನೋಣಿ | ಮಿಸ್ | ಪಕ್ಕೌ \nಬುಮ್ಮೆನ್ನಿಸುವ ದೃಶ್ಯ್ | ಕರುಳು ಹಿಂಡುವ ಕಥೆ \nನಮೂ | 151 \nಲಂಕದ ಅನಾವರಣ | ರಾಜ್ಞ \n೦ಡ್ \nಸಾತರ್ ಸೆಷಲ್ | 7.30ಕ್ೆ \nಲಕ್ಷ್ಮೀನರಸಿಂಹ; ಪ್ರತಿನಿಧಿ | ಅತಿದೊಡ್ಡ ಸಮಾಚಾರದ ಸರಳ ವಿಸ್ತೃತ ವಿವರ \nೀನರಸಿಂಹ; ಪ್ರತಿನಿಧಿ | ಕ್ತಣ ಕ್ತಣದ ಸುಣ್ದಿಗಾಗಿ | ಕನಡ | WhatsApp Channel ಪಾಲೋ ಮಾಡಿ",
+  "ticker_timeline": [
+    {
+      "crop_id": "crop_0001",
+      "timestamp_sec": 10.0,
+      "text": "ಹಿೀಗೂ ಉಂಟ ? | 10.20ತ",
+      "confidence": 0.61
+    },
+    {
+      "crop_id": "crop_0004",
+      "timestamp_sec": 40.0,
+      "text": "ಸುಣ್ದಿಗಳನ್ನು | ಮಾಡ್ತೇ ನೋಣಿ | ಮಿಸ್ | ಪಕ್ಕೌ",
+      "confidence": 0.69
+    },
+    {
+      "crop_id": "crop_0007",
+      "timestamp_sec": 70.0,
+      "text": "ಬುಮ್ಮೆನ್ನಿಸುವ ದೃಶ್ಯ್ | ಕರುಳು ಹಿಂಡುವ ಕಥೆ",
+      "confidence": 0.67
+    },
+    {
+      "crop_id": "crop_0010",
+      "timestamp_sec": 100.0,
+      "text": "ನಮೂ | 151",
+      "confidence": 0.62
+    },
+    {
+      "crop_id": "crop_0013",
+      "timestamp_sec": 130.0,
+      "text": "ಲಂಕದ ಅನಾವರಣ | ರಾಜ್ಞ",
+      "confidence": 0.74
+    },
+    {
+      "crop_id": "crop_0020",
+      "timestamp_sec": 200.0,
+      "text": "೦ಡ್",
+      "confidence": 0.4
+    },
+    {
+      "crop_id": "crop_0023",
+      "timestamp_sec": 230.0,
+      "text": "ಸಾತರ್ ಸೆಷಲ್ | 7.30ಕ್ೆ",
+      "confidence": 0.69
+    },
+    {
+      "crop_id": "crop_0026",
+      "timestamp_sec": 260.0,
+      "text": "ಲಕ್ಷ್ಮೀನರಸಿಂಹ; ಪ್ರತಿನಿಧಿ | ಅತಿದೊಡ್ಡ ಸಮಾಚಾರದ ಸರಳ ವಿಸ್ತೃತ ವಿವರ",
+      "confidence": 0.61
+    },
+    {
+      "crop_id": "crop_0029",
+      "timestamp_sec": 290.0,
+      "text": "ೀನರಸಿಂಹ; ಪ್ರತಿನಿಧಿ | ಕ್ತಣ ಕ್ತಣದ ಸುಣ್ದಿಗಾಗಿ | ಕನಡ | WhatsApp Channel ಪಾಲೋ ಮಾಡಿ",
+      "confidence": 0.8
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "clip_id": "0m5nLicHBQI",
+  "language": "kn",
+  "total_ticker_frames": 71,
+  "total_sampled_frames": 10,
+  "total_detected_entries": 8,
+  "full_chyron_text": "ಅಮತ್ | ಚಗ್ಸಕ್ಲಸ್ | aslanetsuvamanews | AsianetSuvarnaNews | asianetsuvarnanews \nAsianetNewsSN | Asianet SuvamaNews \naslanetsuvarnanews | AsianetSuvarnaNews | asianetsuvarnanews \nAsianetNewsSN | Asianst Suvama News \nIsianetsuvarnanews | suvarnanewstv \nkannad Lasntutws.com | AsianetNewsSN | Asianst Suvara News \nasianetsuvarnanews | suvarnanewstv \naslanetsuvarnanbws | AsianetSuvar naNews | asianetsuvarnanews",
+  "ticker_timeline": [
+    {
+      "crop_id": "crop_0001",
+      "timestamp_sec": 10.0,
+      "text": "ಅಮತ್ | ಚಗ್ಸಕ್ಲಸ್ | aslanetsuvamanews | AsianetSuvarnaNews | asianetsuvarnanews",
+      "confidence": 0.84
+    },
+    {
+      "crop_id": "crop_0008",
+      "timestamp_sec": 80.0,
+      "text": "AsianetNewsSN | Asianet SuvamaNews",
+      "confidence": 0.88
+    },
+    {
+      "crop_id": "crop_0015",
+      "timestamp_sec": 150.0,
+      "text": "aslanetsuvarnanews | AsianetSuvarnaNews | asianetsuvarnanews",
+      "confidence": 0.77
+    },
+    {
+      "crop_id": "crop_0022",
+      "timestamp_sec": 220.0,
+      "text": "AsianetNewsSN | Asianst Suvama News",
+      "confidence": 0.74
+    },
+    {
+      "crop_id": "crop_0029",
+      "timestamp_sec": 290.0,
+      "text": "Isianetsuvarnanews | suvarnanewstv",
+      "confidence": 0.68
+    },
+    {
+      "crop_id": "crop_0036",
+      "timestamp_sec": 360.0,
+      "text": "kannad Lasntutws.com | AsianetNewsSN | Asianst Suvara News",
+      "confidence": 0.61
+    },
+    {
+      "crop_id": "crop_0043",
+      "timestamp_sec": 430.0,
+      "text": "asianetsuvarnanews | suvarnanewstv",
+      "confidence": 0.96
+    },
+    {
+      "crop_id": "crop_0050",
+      "timestamp_sec": 500.0,
+      "text": "aslanetsuvarnanbws | AsianetSuvar naNews | asianetsuvarnanews",
+      "confidence": 0.7
+    }
+  ]
+}

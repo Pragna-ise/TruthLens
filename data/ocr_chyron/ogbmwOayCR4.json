@@ -1,0 +1,52 @@
+{
+  "clip_id": "ogbmwOayCR4",
+  "language": "en",
+  "total_ticker_frames": 25,
+  "total_sampled_frames": 10,
+  "total_detected_entries": 7,
+  "full_chyron_text": "NEET FIASCO | REACHES SC \n'LEARN FROM UPSC\": | TOP court TO NTA \nCOURT WARNS AGAINST | DISAPPOINTING YOUNG ASPIRANTS \nHow DID BREACH OCCUR | DESPITE MONITORING? \nANGER | 957 \nCBI PROBES NETWORK | LINKED TO PAPER LEAK \nCAN NTA RESTORE STUDENTS' | Trust AGAIN?",
+  "ticker_timeline": [
+    {
+      "crop_id": "crop_0001",
+      "timestamp_sec": 10.0,
+      "text": "NEET FIASCO | REACHES SC",
+      "confidence": 0.78
+    },
+    {
+      "crop_id": "crop_0003",
+      "timestamp_sec": 30.0,
+      "text": "'LEARN FROM UPSC\": | TOP court TO NTA",
+      "confidence": 0.35
+    },
+    {
+      "crop_id": "crop_0006",
+      "timestamp_sec": 60.0,
+      "text": "COURT WARNS AGAINST | DISAPPOINTING YOUNG ASPIRANTS",
+      "confidence": 0.71
+    },
+    {
+      "crop_id": "crop_0008",
+      "timestamp_sec": 80.0,
+      "text": "How DID BREACH OCCUR | DESPITE MONITORING?",
+      "confidence": 0.62
+    },
+    {
+      "crop_id": "crop_0013",
+      "timestamp_sec": 130.0,
+      "text": "ANGER | 957",
+      "confidence": 0.68
+    },
+    {
+      "crop_id": "crop_0021",
+      "timestamp_sec": 210.0,
+      "text": "CBI PROBES NETWORK | LINKED TO PAPER LEAK",
+      "confidence": 0.76
+    },
+    {
+      "crop_id": "crop_0023",
+      "timestamp_sec": 230.0,
+      "text": "CAN NTA RESTORE STUDENTS' | Trust AGAIN?",
+      "confidence": 0.73
+    }
+  ]
+}

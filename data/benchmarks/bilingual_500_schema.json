@@ -1,0 +1,52 @@
+{
+  "benchmark_name": "TruthLens Independent 500-Example Human-Annotated Bilingual Benchmark",
+  "version": "2.6.0-schema",
+  "status": "PENDING_EXTERNAL_VALIDATION",
+  "target_size": {
+    "total_distinct_claims": 500,
+    "english_claims": 250,
+    "kannada_and_codemixed_claims": 250
+  },
+  "integrity_rules": [
+    "Every claim must be unique — zero duplication across channels or rows.",
+    "Zero synthetic, LLM-generated, or RNG-generated human annotator labels.",
+    "Two independent human annotators (annotator_1_id != annotator_2_id) are required per item.",
+    "All disagreements must be recorded and resolved via independent adjudication_notes and adjudicator_id.",
+    "Inter-annotator agreement (Cohen's kappa) must be computed before locking gold labels.",
+    "Event-disjoint splits: no event_cluster_id may appear in more than one of train/val/test.",
+    "Publisher-aware evaluation: track publisher_group distribution to prevent single-outlet bias.",
+    "Test split must never be used to tune thresholds, heuristics, or model weights."
+  ],
+  "required_classes": [
+    "SUPPORTED",
+    "CONTRADICTED",
+    "MISLEADING_CONTEXT",
+    "PARTIALLY_SUPPORTED",
+    "OUTDATED_INFORMATION",
+    "OPINION_OR_NON_FACTUAL",
+    "SATIRE_OR_PARODY",
+    "UNVERIFIABLE",
+    "INSUFFICIENT_EVIDENCE"
+  ],
+  "required_columns": [
+    "claim_id",
+    "language",
+    "split",
+    "event_cluster_id",
+    "publisher_group",
+    "claim_source_publisher",
+    "claim_date",
+    "event_date",
+    "claim_text",
+    "supporting_evidence_urls",
+    "contradicting_evidence_urls",
+    "annotator_1_id",
+    "annotator_1_label",
+    "annotator_2_id",
+    "annotator_2_label",
+    "disagreement_flag",
+    "adjudicator_id",
+    "gold_verdict",
+    "adjudication_notes"
+  ]
+}

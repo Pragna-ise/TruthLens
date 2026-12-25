@@ -1,0 +1,40 @@
+{
+  "clip_id": "mpmXTXbEywA",
+  "language": "en",
+  "total_ticker_frames": 11,
+  "total_sampled_frames": 10,
+  "total_detected_entries": 5,
+  "full_chyron_text": "Karnataka: CM Siddaramaiah turns bus conductor amid | Iaunch f free travel scheme for women in Bengaluru \nKarnataka CM Siddaramaiah turned bus conductor amid the launch of | a free travel scheme for women in Bengaluru on June 11 \nSiddaramaiah and Deputy CM DK Shivakumar flaggedoff the | free bus for women in Bengaluru | first 1 \nCM Siddaramaiah also distributed free passes to womenduring the launch | of free travel for women in KSRTC & BMTC Bus under 'Shakti Yojana' \nUnder the scheme, women would be able to travel for free byE | government buses across Karnataka",
+  "ticker_timeline": [
+    {
+      "crop_id": "crop_0001",
+      "timestamp_sec": 10.0,
+      "text": "Karnataka: CM Siddaramaiah turns bus conductor amid | Iaunch f free travel scheme for women in Bengaluru",
+      "confidence": 0.71
+    },
+    {
+      "crop_id": "crop_0002",
+      "timestamp_sec": 20.0,
+      "text": "Karnataka CM Siddaramaiah turned bus conductor amid the launch of | a free travel scheme for women in Bengaluru on June 11",
+      "confidence": 0.73
+    },
+    {
+      "crop_id": "crop_0004",
+      "timestamp_sec": 40.0,
+      "text": "Siddaramaiah and Deputy CM DK Shivakumar flaggedoff the | free bus for women in Bengaluru | first 1",
+      "confidence": 0.7
+    },
+    {
+      "crop_id": "crop_0006",
+      "timestamp_sec": 60.0,
+      "text": "CM Siddaramaiah also distributed free passes to womenduring the launch | of free travel for women in KSRTC & BMTC Bus under 'Shakti Yojana'",
+      "confidence": 0.76
+    },
+    {
+      "crop_id": "crop_0009",
+      "timestamp_sec": 90.0,
+      "text": "Under the scheme, women would be able to travel for free byE | government buses across Karnataka",
+      "confidence": 0.74
+    }
+  ]
+}

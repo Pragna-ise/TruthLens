@@ -1,0 +1,70 @@
+{
+  "clip_id": "PKTRDCxAvIg",
+  "language": "kn",
+  "total_ticker_frames": 21,
+  "total_sampled_frames": 10,
+  "total_detected_entries": 10,
+  "full_chyron_text": "facebook | Read detailed news | www.fb-comlpublictv | http:// Www.publictv.in \nfacebook | Head oetailed news | www.fb.comlpublictv | http:l/ Www.publictv.in \nfacebook | Head detaled news | www.fb .comlpublictv | http:/ Www.publictv.in \nfacebook | Head qetailed news | www.fb.comlpublictv | http:// Www.publictv.in \nfacebook | Read qetailed news | www. fb.comlpublictv | http:l/ Www.publictv.in \nfacebook | Head detailed news | www. fb.comlpublictv | http:l/ Www.publictv.in \nfacebook | Head detailed news | www.fb .comlpublicty | http:// Www.publictv.in \n1 facebook | Head qetaled news | www.fb.comlpublictv | http:// Www.publictv.in \n1 facebook | Head detailed news | www.fb.comlpublictv | http:// Www.publictv.in \nfacebook | www.fb comlpublictv | http:// Www.publictv.in",
+  "ticker_timeline": [
+    {
+      "crop_id": "crop_0001",
+      "timestamp_sec": 10.0,
+      "text": "facebook | Read detailed news | www.fb-comlpublictv | http:// Www.publictv.in",
+      "confidence": 0.62
+    },
+    {
+      "crop_id": "crop_0003",
+      "timestamp_sec": 30.0,
+      "text": "facebook | Head oetailed news | www.fb.comlpublictv | http:l/ Www.publictv.in",
+      "confidence": 0.65
+    },
+    {
+      "crop_id": "crop_0005",
+      "timestamp_sec": 50.0,
+      "text": "facebook | Head detaled news | www.fb .comlpublictv | http:/ Www.publictv.in",
+      "confidence": 0.67
+    },
+    {
+      "crop_id": "crop_0007",
+      "timestamp_sec": 70.0,
+      "text": "facebook | Head qetailed news | www.fb.comlpublictv | http:// Www.publictv.in",
+      "confidence": 0.66
+    },
+    {
+      "crop_id": "crop_0009",
+      "timestamp_sec": 90.0,
+      "text": "facebook | Read qetailed news | www. fb.comlpublictv | http:l/ Www.publictv.in",
+      "confidence": 0.54
+    },
+    {
+      "crop_id": "crop_0011",
+      "timestamp_sec": 110.0,
+      "text": "facebook | Head detailed news | www. fb.comlpublictv | http:l/ Www.publictv.in",
+      "confidence": 0.6
+    },
+    {
+      "crop_id": "crop_0013",
+      "timestamp_sec": 130.0,
+      "text": "facebook | Head detailed news | www.fb .comlpublicty | http:// Www.publictv.in",
+      "confidence": 0.7
+    },
+    {
+      "crop_id": "crop_0015",
+      "timestamp_sec": 150.0,
+      "text": "1 facebook | Head qetaled news | www.fb.comlpublictv | http:// Www.publictv.in",
+      "confidence": 0.64
+    },
+    {
+      "crop_id": "crop_0017",
+      "timestamp_sec": 170.0,
+      "text": "1 facebook | Head detailed news | www.fb.comlpublictv | http:// Www.publictv.in",
+      "confidence": 0.55
+    },
+    {
+      "crop_id": "crop_0019",
+      "timestamp_sec": 190.0,
+      "text": "facebook | www.fb comlpublictv | http:// Www.publictv.in",
+      "confidence": 0.79
+    }
+  ]
+}

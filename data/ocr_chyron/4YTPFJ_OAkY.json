@@ -1,0 +1,27 @@
+{
+  "clip_id": "4YTPFJ_OAkY",
+  "language": "en",
+  "total_ticker_frames": 11,
+  "total_detected_entries": 3,
+  "full_chyron_text": "KARNATAKA CM SIDDARAMAIAH TABLES BUDGET \nNoT FREEBIES' : SIDDARAMAIAH ON CONG GUARANTEES \nSIDDARAMAIAH PRESENTS BUDGET FOR 14TH TIME",
+  "ticker_timeline": [
+    {
+      "crop_id": "crop_0001",
+      "timestamp_sec": 10.0,
+      "text": "KARNATAKA CM SIDDARAMAIAH TABLES BUDGET",
+      "confidence": 0.72
+    },
+    {
+      "crop_id": "crop_0003",
+      "timestamp_sec": 30.0,
+      "text": "NoT FREEBIES' : SIDDARAMAIAH ON CONG GUARANTEES",
+      "confidence": 0.59
+    },
+    {
+      "crop_id": "crop_0004",
+      "timestamp_sec": 40.0,
+      "text": "SIDDARAMAIAH PRESENTS BUDGET FOR 14TH TIME",
+      "confidence": 0.69
+    }
+  ]
+}

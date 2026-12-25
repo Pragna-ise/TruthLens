@@ -1,0 +1,40 @@
+{
+  "clip_id": "pSU8fRYaZpU",
+  "language": "kn",
+  "total_ticker_frames": 64,
+  "total_sampled_frames": 10,
+  "total_detected_entries": 5,
+  "full_chyron_text": "www.kannada.asianetnews.com | ನೂಸ್ \nwww.kannada.asianetnews.com | ನಾಸ \ndUUHEI | www.kannada.asianetnews.com | ನಾಸ \ndUUHEI | LIHAS | www.kannada.asianetnews.com | ನೂಸ್ \nwww.kannada.asianetnews.com | ನಾನ",
+  "ticker_timeline": [
+    {
+      "crop_id": "crop_0001",
+      "timestamp_sec": 10.0,
+      "text": "www.kannada.asianetnews.com | ನೂಸ್",
+      "confidence": 0.46
+    },
+    {
+      "crop_id": "crop_0007",
+      "timestamp_sec": 70.0,
+      "text": "www.kannada.asianetnews.com | ನಾಸ",
+      "confidence": 0.58
+    },
+    {
+      "crop_id": "crop_0013",
+      "timestamp_sec": 130.0,
+      "text": "dUUHEI | www.kannada.asianetnews.com | ನಾಸ",
+      "confidence": 0.46
+    },
+    {
+      "crop_id": "crop_0052",
+      "timestamp_sec": 520.0,
+      "text": "dUUHEI | LIHAS | www.kannada.asianetnews.com | ನೂಸ್",
+      "confidence": 0.63
+    },
+    {
+      "crop_id": "crop_0058",
+      "timestamp_sec": 580.0,
+      "text": "www.kannada.asianetnews.com | ನಾನ",
+      "confidence": 0.61
+    }
+  ]
+}

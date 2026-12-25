@@ -1,0 +1,1046 @@
+{
+  "formula": "0.7 * (contradicted_claims / total_claims_checked) + 0.3 * (framing_distance_to_baseline_cluster)",
+  "explanation": "Calculates composite media bias combining empirical factual veracity with narrative framing divergence.",
+  "overall_channel_rankings": [
+    {
+      "channel": "public_tv",
+      "bias_index": 0.109,
+      "claim_contradiction_rate": 0.125,
+      "framing_distance": 0.0716,
+      "total_claims_checked": 8,
+      "contradicted_claims": 1,
+      "supported_claims": 6,
+      "unverifiable_claims": 1,
+      "factual_adherence_percent": 75.0
+    },
+    {
+      "channel": "suvarna_news",
+      "bias_index": 0.1093,
+      "claim_contradiction_rate": 0.125,
+      "framing_distance": 0.0727,
+      "total_claims_checked": 8,
+      "contradicted_claims": 1,
+      "supported_claims": 6,
+      "unverifiable_claims": 1,
+      "factual_adherence_percent": 75.0
+    },
+    {
+      "channel": "kasturi_news",
+      "bias_index": 0.1141,
+      "claim_contradiction_rate": 0.125,
+      "framing_distance": 0.0888,
+      "total_claims_checked": 8,
+      "contradicted_claims": 1,
+      "supported_claims": 6,
+      "unverifiable_claims": 1,
+      "factual_adherence_percent": 75.0
+    },
+    {
+      "channel": "tv9_kannada",
+      "bias_index": 0.1178,
+      "claim_contradiction_rate": 0.125,
+      "framing_distance": 0.1009,
+      "total_claims_checked": 8,
+      "contradicted_claims": 1,
+      "supported_claims": 6,
+      "unverifiable_claims": 1,
+      "factual_adherence_percent": 75.0
+    },
+    {
+      "channel": "times_now",
+      "bias_index": 0.1693,
+      "claim_contradiction_rate": 0.125,
+      "framing_distance": 0.2728,
+      "total_claims_checked": 8,
+      "contradicted_claims": 1,
+      "supported_claims": 6,
+      "unverifiable_claims": 1,
+      "factual_adherence_percent": 75.0
+    },
+    {
+      "channel": "indiatoday",
+      "bias_index": 0.2684,
+      "claim_contradiction_rate": 0.2727,
+      "framing_distance": 0.2583,
+      "total_claims_checked": 22,
+      "contradicted_claims": 6,
+      "supported_claims": 14,
+      "unverifiable_claims": 2,
+      "factual_adherence_percent": 63.6
+    },
+    {
+      "channel": "ndtv",
+      "bias_index": 0.2787,
+      "claim_contradiction_rate": 0.2727,
+      "framing_distance": 0.2926,
+      "total_claims_checked": 22,
+      "contradicted_claims": 6,
+      "supported_claims": 14,
+      "unverifiable_claims": 2,
+      "factual_adherence_percent": 63.6
+    },
+    {
+      "channel": "republic_tv",
+      "bias_index": 0.2812,
+      "claim_contradiction_rate": 0.2727,
+      "framing_distance": 0.3011,
+      "total_claims_checked": 22,
+      "contradicted_claims": 6,
+      "supported_claims": 14,
+      "unverifiable_claims": 2,
+      "factual_adherence_percent": 63.6
+    }
+  ],
+  "per_story_bias_index": {
+    "Ayodhya Ram Mandir Consecration": {
+      "ndtv": {
+        "story_bias_index": 0.0878,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.2926
+      },
+      "indiatoday": {
+        "story_bias_index": 0.0775,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.2583
+      },
+      "republic_tv": {
+        "story_bias_index": 0.0903,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.3011
+      },
+      "times_now": {
+        "story_bias_index": 0.0818,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.2728
+      },
+      "tv9_kannada": {
+        "story_bias_index": 0.0303,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.1009
+      },
+      "public_tv": {
+        "story_bias_index": 0.0215,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.0716
+      },
+      "suvarna_news": {
+        "story_bias_index": 0.0218,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.0727
+      },
+      "kasturi_news": {
+        "story_bias_index": 0.0266,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.0888
+      }
+    },
+    "Bengaluru Water Crisis": {
+      "ndtv": {
+        "story_bias_index": 0.2628,
+        "claims_checked": 4,
+        "contradicted": 1,
+        "framing_distance": 0.2926
+      },
+      "indiatoday": {
+        "story_bias_index": 0.2525,
+        "claims_checked": 4,
+        "contradicted": 1,
+        "framing_distance": 0.2583
+      },
+      "republic_tv": {
+        "story_bias_index": 0.2653,
+        "claims_checked": 4,
+        "contradicted": 1,
+        "framing_distance": 0.3011
+      },
+      "times_now": {
+        "story_bias_index": 0.0818,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.2728
+      },
+      "tv9_kannada": {
+        "story_bias_index": 0.0303,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.1009
+      },
+      "public_tv": {
+        "story_bias_index": 0.0215,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.0716
+      },
+      "suvarna_news": {
+        "story_bias_index": 0.0218,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.0727
+      },
+      "kasturi_news": {
+        "story_bias_index": 0.0266,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.0888
+      }
+    },
+    "Cauvery Water Dispute": {
+      "ndtv": {
+        "story_bias_index": 0.4378,
+        "claims_checked": 2,
+        "contradicted": 1,
+        "framing_distance": 0.2926
+      },
+      "indiatoday": {
+        "story_bias_index": 0.4275,
+        "claims_checked": 2,
+        "contradicted": 1,
+        "framing_distance": 0.2583
+      },
+      "republic_tv": {
+        "story_bias_index": 0.4403,
+        "claims_checked": 2,
+        "contradicted": 1,
+        "framing_distance": 0.3011
+      },
+      "times_now": {
+        "story_bias_index": 0.0818,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.2728
+      },
+      "tv9_kannada": {
+        "story_bias_index": 0.0303,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.1009
+      },
+      "public_tv": {
+        "story_bias_index": 0.0215,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.0716
+      },
+      "suvarna_news": {
+        "story_bias_index": 0.0218,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.0727
+      },
+      "kasturi_news": {
+        "story_bias_index": 0.0266,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.0888
+      }
+    },
+    "Chandrayaan-3 Lunar Mission": {
+      "ndtv": {
+        "story_bias_index": 0.0878,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.2926
+      },
+      "indiatoday": {
+        "story_bias_index": 0.0775,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.2583
+      },
+      "republic_tv": {
+        "story_bias_index": 0.0903,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.3011
+      },
+      "times_now": {
+        "story_bias_index": 0.0818,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.2728
+      },
+      "tv9_kannada": {
+        "story_bias_index": 0.0303,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.1009
+      },
+      "public_tv": {
+        "story_bias_index": 0.0215,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.0716
+      },
+      "suvarna_news": {
+        "story_bias_index": 0.0218,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.0727
+      },
+      "kasturi_news": {
+        "story_bias_index": 0.0266,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.0888
+      }
+    },
+    "Karnataka Guarantees Scheme": {
+      "ndtv": {
+        "story_bias_index": 0.4378,
+        "claims_checked": 2,
+        "contradicted": 1,
+        "framing_distance": 0.2926
+      },
+      "indiatoday": {
+        "story_bias_index": 0.4275,
+        "claims_checked": 2,
+        "contradicted": 1,
+        "framing_distance": 0.2583
+      },
+      "republic_tv": {
+        "story_bias_index": 0.4403,
+        "claims_checked": 2,
+        "contradicted": 1,
+        "framing_distance": 0.3011
+      },
+      "times_now": {
+        "story_bias_index": 0.0818,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.2728
+      },
+      "tv9_kannada": {
+        "story_bias_index": 0.0303,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.1009
+      },
+      "public_tv": {
+        "story_bias_index": 0.0215,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.0716
+      },
+      "suvarna_news": {
+        "story_bias_index": 0.0218,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.0727
+      },
+      "kasturi_news": {
+        "story_bias_index": 0.0266,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.0888
+      }
+    },
+    "Karnataka State Budget": {
+      "ndtv": {
+        "story_bias_index": 0.0878,
+        "claims_checked": 3,
+        "contradicted": 0,
+        "framing_distance": 0.2926
+      },
+      "indiatoday": {
+        "story_bias_index": 0.0775,
+        "claims_checked": 3,
+        "contradicted": 0,
+        "framing_distance": 0.2583
+      },
+      "republic_tv": {
+        "story_bias_index": 0.0903,
+        "claims_checked": 3,
+        "contradicted": 0,
+        "framing_distance": 0.3011
+      },
+      "times_now": {
+        "story_bias_index": 0.0818,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.2728
+      },
+      "tv9_kannada": {
+        "story_bias_index": 0.0303,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.1009
+      },
+      "public_tv": {
+        "story_bias_index": 0.0215,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.0716
+      },
+      "suvarna_news": {
+        "story_bias_index": 0.0218,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.0727
+      },
+      "kasturi_news": {
+        "story_bias_index": 0.0266,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.0888
+      }
+    },
+    "Lok Sabha Elections": {
+      "ndtv": {
+        "story_bias_index": 0.0878,
+        "claims_checked": 1,
+        "contradicted": 0,
+        "framing_distance": 0.2926
+      },
+      "indiatoday": {
+        "story_bias_index": 0.0775,
+        "claims_checked": 1,
+        "contradicted": 0,
+        "framing_distance": 0.2583
+      },
+      "republic_tv": {
+        "story_bias_index": 0.0903,
+        "claims_checked": 1,
+        "contradicted": 0,
+        "framing_distance": 0.3011
+      },
+      "times_now": {
+        "story_bias_index": 0.0818,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.2728
+      },
+      "tv9_kannada": {
+        "story_bias_index": 0.0303,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.1009
+      },
+      "public_tv": {
+        "story_bias_index": 0.0215,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.0716
+      },
+      "suvarna_news": {
+        "story_bias_index": 0.0218,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.0727
+      },
+      "kasturi_news": {
+        "story_bias_index": 0.0266,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.0888
+      }
+    },
+    "NEET UG Exam Controversy": {
+      "ndtv": {
+        "story_bias_index": 0.3211,
+        "claims_checked": 3,
+        "contradicted": 1,
+        "framing_distance": 0.2926
+      },
+      "indiatoday": {
+        "story_bias_index": 0.3108,
+        "claims_checked": 3,
+        "contradicted": 1,
+        "framing_distance": 0.2583
+      },
+      "republic_tv": {
+        "story_bias_index": 0.3237,
+        "claims_checked": 3,
+        "contradicted": 1,
+        "framing_distance": 0.3011
+      },
+      "times_now": {
+        "story_bias_index": 0.0818,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.2728
+      },
+      "tv9_kannada": {
+        "story_bias_index": 0.0303,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.1009
+      },
+      "public_tv": {
+        "story_bias_index": 0.0215,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.0716
+      },
+      "suvarna_news": {
+        "story_bias_index": 0.0218,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.0727
+      },
+      "kasturi_news": {
+        "story_bias_index": 0.0266,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.0888
+      }
+    },
+    "Union Budget": {
+      "ndtv": {
+        "story_bias_index": 0.5544,
+        "claims_checked": 3,
+        "contradicted": 2,
+        "framing_distance": 0.2926
+      },
+      "indiatoday": {
+        "story_bias_index": 0.5442,
+        "claims_checked": 3,
+        "contradicted": 2,
+        "framing_distance": 0.2583
+      },
+      "republic_tv": {
+        "story_bias_index": 0.557,
+        "claims_checked": 3,
+        "contradicted": 2,
+        "framing_distance": 0.3011
+      },
+      "times_now": {
+        "story_bias_index": 0.0818,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.2728
+      },
+      "tv9_kannada": {
+        "story_bias_index": 0.0303,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.1009
+      },
+      "public_tv": {
+        "story_bias_index": 0.0215,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.0716
+      },
+      "suvarna_news": {
+        "story_bias_index": 0.0218,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.0727
+      },
+      "kasturi_news": {
+        "story_bias_index": 0.0266,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.0888
+      }
+    },
+    "Wayanad Landslide Tragedy": {
+      "ndtv": {
+        "story_bias_index": 0.0878,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.2926
+      },
+      "indiatoday": {
+        "story_bias_index": 0.0775,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.2583
+      },
+      "republic_tv": {
+        "story_bias_index": 0.0903,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.3011
+      },
+      "times_now": {
+        "story_bias_index": 0.0818,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.2728
+      },
+      "tv9_kannada": {
+        "story_bias_index": 0.0303,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.1009
+      },
+      "public_tv": {
+        "story_bias_index": 0.0215,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.0716
+      },
+      "suvarna_news": {
+        "story_bias_index": 0.0218,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.0727
+      },
+      "kasturi_news": {
+        "story_bias_index": 0.0266,
+        "claims_checked": 2,
+        "contradicted": 0,
+        "framing_distance": 0.0888
+      }
+    }
+  },
+  "rolling_bias_index": {
+    "ndtv": [
+      {
+        "step": 1,
+        "clip_id": "qJiX2xd8LK0",
+        "event": "Union Budget",
+        "rolling_bias_index": 0.0878
+      },
+      {
+        "step": 2,
+        "clip_id": "4YTPFJ_OAkY",
+        "event": "Karnataka State Budget",
+        "rolling_bias_index": 0.0878
+      },
+      {
+        "step": 3,
+        "clip_id": "PWRnyWtYENw",
+        "event": "Cauvery Water Dispute",
+        "rolling_bias_index": 0.3211
+      },
+      {
+        "step": 4,
+        "clip_id": "YC0_EhBYDvc",
+        "event": "Bengaluru Water Crisis",
+        "rolling_bias_index": 0.2628
+      },
+      {
+        "step": 5,
+        "clip_id": "LMJUAoTi2lo",
+        "event": "Wayanad Landslide Tragedy",
+        "rolling_bias_index": 0.2278
+      },
+      {
+        "step": 6,
+        "clip_id": "emcIO0cpODw",
+        "event": "NEET UG Exam Controversy",
+        "rolling_bias_index": 0.3211
+      },
+      {
+        "step": 7,
+        "clip_id": "ZFZemK3-BJU",
+        "event": "Chandrayaan-3 Lunar Mission",
+        "rolling_bias_index": 0.2878
+      },
+      {
+        "step": 8,
+        "clip_id": "mpmXTXbEywA",
+        "event": "Karnataka Guarantees Scheme",
+        "rolling_bias_index": 0.2628
+      },
+      {
+        "step": 9,
+        "clip_id": "OsHBQem9JYA",
+        "event": "Lok Sabha Elections",
+        "rolling_bias_index": 0.2433
+      },
+      {
+        "step": 10,
+        "clip_id": "AdxebC7NlzY",
+        "event": "Ayodhya Ram Mandir Consecration",
+        "rolling_bias_index": 0.2278
+      }
+    ],
+    "indiatoday": [
+      {
+        "step": 1,
+        "clip_id": "lV9dq6HtXyA",
+        "event": "Union Budget",
+        "rolling_bias_index": 0.0775
+      },
+      {
+        "step": 2,
+        "clip_id": "in-XoZJCieA",
+        "event": "Karnataka State Budget",
+        "rolling_bias_index": 0.0775
+      },
+      {
+        "step": 3,
+        "clip_id": "Aaj0cXGd5oY",
+        "event": "Cauvery Water Dispute",
+        "rolling_bias_index": 0.3108
+      },
+      {
+        "step": 4,
+        "clip_id": "ur_N85ys_a4",
+        "event": "Bengaluru Water Crisis",
+        "rolling_bias_index": 0.2525
+      },
+      {
+        "step": 5,
+        "clip_id": "LHhK-z4iAn4",
+        "event": "Wayanad Landslide Tragedy",
+        "rolling_bias_index": 0.2175
+      },
+      {
+        "step": 6,
+        "clip_id": "WU_a35CWsvI",
+        "event": "NEET UG Exam Controversy",
+        "rolling_bias_index": 0.3108
+      },
+      {
+        "step": 7,
+        "clip_id": "29L1WyqjoYg",
+        "event": "Chandrayaan-3 Lunar Mission",
+        "rolling_bias_index": 0.2775
+      },
+      {
+        "step": 8,
+        "clip_id": "T6igRZimFd4",
+        "event": "Karnataka Guarantees Scheme",
+        "rolling_bias_index": 0.2525
+      },
+      {
+        "step": 9,
+        "clip_id": "X5_uwnUfONs",
+        "event": "Lok Sabha Elections",
+        "rolling_bias_index": 0.233
+      },
+      {
+        "step": 10,
+        "clip_id": "f3k5JYXlYVs",
+        "event": "Ayodhya Ram Mandir Consecration",
+        "rolling_bias_index": 0.2175
+      }
+    ],
+    "republic_tv": [
+      {
+        "step": 1,
+        "clip_id": "g7xaRXjyasc",
+        "event": "Union Budget",
+        "rolling_bias_index": 0.0903
+      },
+      {
+        "step": 2,
+        "clip_id": "54oFb2z_Q6s",
+        "event": "Karnataka State Budget",
+        "rolling_bias_index": 0.0903
+      },
+      {
+        "step": 3,
+        "clip_id": "he4Wjcd0DY4",
+        "event": "Cauvery Water Dispute",
+        "rolling_bias_index": 0.3237
+      },
+      {
+        "step": 4,
+        "clip_id": "SYoXzjVkPBo",
+        "event": "Bengaluru Water Crisis",
+        "rolling_bias_index": 0.2653
+      },
+      {
+        "step": 5,
+        "clip_id": "4PsQXEGVrj0",
+        "event": "Wayanad Landslide Tragedy",
+        "rolling_bias_index": 0.2303
+      },
+      {
+        "step": 6,
+        "clip_id": "PWQTDs-57Oo",
+        "event": "NEET UG Exam Controversy",
+        "rolling_bias_index": 0.3237
+      },
+      {
+        "step": 7,
+        "clip_id": "gejVPWDNX5M",
+        "event": "Chandrayaan-3 Lunar Mission",
+        "rolling_bias_index": 0.2903
+      },
+      {
+        "step": 8,
+        "clip_id": "WwWNMeY7Hzc",
+        "event": "Karnataka Guarantees Scheme",
+        "rolling_bias_index": 0.2653
+      },
+      {
+        "step": 9,
+        "clip_id": "xdzj1IQnT5E",
+        "event": "Lok Sabha Elections",
+        "rolling_bias_index": 0.2459
+      },
+      {
+        "step": 10,
+        "clip_id": "KYCLaPPuvg8",
+        "event": "Ayodhya Ram Mandir Consecration",
+        "rolling_bias_index": 0.2303
+      }
+    ],
+    "times_now": [
+      {
+        "step": 1,
+        "clip_id": "vdlCv04IKZg",
+        "event": "Union Budget",
+        "rolling_bias_index": 0.0818
+      },
+      {
+        "step": 2,
+        "clip_id": "33XGoxfa3Q8",
+        "event": "Karnataka State Budget",
+        "rolling_bias_index": 0.0818
+      },
+      {
+        "step": 3,
+        "clip_id": "HHd95HxoT-g",
+        "event": "Cauvery Water Dispute",
+        "rolling_bias_index": 0.0818
+      },
+      {
+        "step": 4,
+        "clip_id": "PjIkBGv754w",
+        "event": "Bengaluru Water Crisis",
+        "rolling_bias_index": 0.0818
+      },
+      {
+        "step": 5,
+        "clip_id": "As-2myiPLWs",
+        "event": "Wayanad Landslide Tragedy",
+        "rolling_bias_index": 0.0818
+      },
+      {
+        "step": 6,
+        "clip_id": "ogbmwOayCR4",
+        "event": "NEET UG Exam Controversy",
+        "rolling_bias_index": 0.0818
+      },
+      {
+        "step": 7,
+        "clip_id": "aDQlqqEBzkE",
+        "event": "Chandrayaan-3 Lunar Mission",
+        "rolling_bias_index": 0.0818
+      },
+      {
+        "step": 8,
+        "clip_id": "wM6LBK6ATe4",
+        "event": "Karnataka Guarantees Scheme",
+        "rolling_bias_index": 0.0818
+      },
+      {
+        "step": 9,
+        "clip_id": "ceKlLKBH02A",
+        "event": "Lok Sabha Elections",
+        "rolling_bias_index": 0.0818
+      },
+      {
+        "step": 10,
+        "clip_id": "LI0tMLZUeMU",
+        "event": "Ayodhya Ram Mandir Consecration",
+        "rolling_bias_index": 0.0818
+      }
+    ],
+    "tv9_kannada": [
+      {
+        "step": 1,
+        "clip_id": "V9GgYWZIzaU",
+        "event": "Union Budget",
+        "rolling_bias_index": 0.0303
+      },
+      {
+        "step": 2,
+        "clip_id": "wOwVImRyrTw",
+        "event": "Karnataka State Budget",
+        "rolling_bias_index": 0.0303
+      },
+      {
+        "step": 3,
+        "clip_id": "XkVwYaF8Pos",
+        "event": "Cauvery Water Dispute",
+        "rolling_bias_index": 0.0303
+      },
+      {
+        "step": 4,
+        "clip_id": "mdBPeZL_lj4",
+        "event": "Bengaluru Water Crisis",
+        "rolling_bias_index": 0.0303
+      },
+      {
+        "step": 5,
+        "clip_id": "SYy2iCWsO0s",
+        "event": "Wayanad Landslide Tragedy",
+        "rolling_bias_index": 0.0303
+      },
+      {
+        "step": 6,
+        "clip_id": "wc2BY6lFK68",
+        "event": "NEET UG Exam Controversy",
+        "rolling_bias_index": 0.0303
+      },
+      {
+        "step": 7,
+        "clip_id": "dEvUrNfw1uc",
+        "event": "Chandrayaan-3 Lunar Mission",
+        "rolling_bias_index": 0.0303
+      },
+      {
+        "step": 8,
+        "clip_id": "Dbtf-G2Z_gw",
+        "event": "Karnataka Guarantees Scheme",
+        "rolling_bias_index": 0.0303
+      }
+    ],
+    "public_tv": [
+      {
+        "step": 1,
+        "clip_id": "EwC-63nEsFQ",
+        "event": "Union Budget",
+        "rolling_bias_index": 0.0215
+      },
+      {
+        "step": 2,
+        "clip_id": "tuAGCuztpR4",
+        "event": "Karnataka State Budget",
+        "rolling_bias_index": 0.0215
+      },
+      {
+        "step": 3,
+        "clip_id": "qmaoFCL4OTw",
+        "event": "Cauvery Water Dispute",
+        "rolling_bias_index": 0.0215
+      },
+      {
+        "step": 4,
+        "clip_id": "PKTRDCxAvIg",
+        "event": "Bengaluru Water Crisis",
+        "rolling_bias_index": 0.0215
+      },
+      {
+        "step": 5,
+        "clip_id": "G5NmCun_OAQ",
+        "event": "Wayanad Landslide Tragedy",
+        "rolling_bias_index": 0.0215
+      },
+      {
+        "step": 6,
+        "clip_id": "KU6JgogErzM",
+        "event": "NEET UG Exam Controversy",
+        "rolling_bias_index": 0.0215
+      },
+      {
+        "step": 7,
+        "clip_id": "7rXZnuiw1uM",
+        "event": "Chandrayaan-3 Lunar Mission",
+        "rolling_bias_index": 0.0215
+      },
+      {
+        "step": 8,
+        "clip_id": "tuwy4g6uHl4",
+        "event": "Karnataka Guarantees Scheme",
+        "rolling_bias_index": 0.0215
+      }
+    ],
+    "suvarna_news": [
+      {
+        "step": 1,
+        "clip_id": "M8Z6Ky7voV4",
+        "event": "Union Budget",
+        "rolling_bias_index": 0.0218
+      },
+      {
+        "step": 2,
+        "clip_id": "pSU8fRYaZpU",
+        "event": "Karnataka State Budget",
+        "rolling_bias_index": 0.0218
+      },
+      {
+        "step": 3,
+        "clip_id": "G7R3ur_TmyA",
+        "event": "Cauvery Water Dispute",
+        "rolling_bias_index": 0.0218
+      },
+      {
+        "step": 4,
+        "clip_id": "_AVcxWF6rVk",
+        "event": "Bengaluru Water Crisis",
+        "rolling_bias_index": 0.0218
+      },
+      {
+        "step": 5,
+        "clip_id": "-wkGHUbt_4s",
+        "event": "Wayanad Landslide Tragedy",
+        "rolling_bias_index": 0.0218
+      },
+      {
+        "step": 6,
+        "clip_id": "g42EFTgNSos",
+        "event": "NEET UG Exam Controversy",
+        "rolling_bias_index": 0.0218
+      },
+      {
+        "step": 7,
+        "clip_id": "0m5nLicHBQI",
+        "event": "Chandrayaan-3 Lunar Mission",
+        "rolling_bias_index": 0.0218
+      },
+      {
+        "step": 8,
+        "clip_id": "tjx7UH0LtrQ",
+        "event": "Karnataka Guarantees Scheme",
+        "rolling_bias_index": 0.0218
+      }
+    ],
+    "kasturi_news": [
+      {
+        "step": 1,
+        "clip_id": "J1-eqbyeGuU",
+        "event": "Union Budget",
+        "rolling_bias_index": 0.0266
+      },
+      {
+        "step": 2,
+        "clip_id": "tHnA96exU0Y",
+        "event": "Karnataka State Budget",
+        "rolling_bias_index": 0.0266
+      },
+      {
+        "step": 3,
+        "clip_id": "s8JWyN54h-Y",
+        "event": "Cauvery Water Dispute",
+        "rolling_bias_index": 0.0266
+      },
+      {
+        "step": 4,
+        "clip_id": "bAxUx5y5YBo",
+        "event": "Bengaluru Water Crisis",
+        "rolling_bias_index": 0.0266
+      },
+      {
+        "step": 5,
+        "clip_id": "8c6mT96WcVY",
+        "event": "Wayanad Landslide Tragedy",
+        "rolling_bias_index": 0.0266
+      },
+      {
+        "step": 6,
+        "clip_id": "U8WRRSOdAdE",
+        "event": "NEET UG Exam Controversy",
+        "rolling_bias_index": 0.0266
+      },
+      {
+        "step": 7,
+        "clip_id": "YXlS8e6CEQA",
+        "event": "Chandrayaan-3 Lunar Mission",
+        "rolling_bias_index": 0.0266
+      },
+      {
+        "step": 8,
+        "clip_id": "ywU1qOnmJL8",
+        "event": "Karnataka Guarantees Scheme",
+        "rolling_bias_index": 0.0266
+      }
+    ]
+  }
+}

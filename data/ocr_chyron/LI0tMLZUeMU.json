@@ -1,0 +1,28 @@
+{
+  "clip_id": "LI0tMLZUeMU",
+  "language": "en",
+  "total_ticker_frames": 18,
+  "total_sampled_frames": 10,
+  "total_detected_entries": 3,
+  "full_chyron_text": "TIMES | Now \nTIMES | NoW \nTIMES",
+  "ticker_timeline": [
+    {
+      "crop_id": "crop_0001",
+      "timestamp_sec": 10.0,
+      "text": "TIMES | Now",
+      "confidence": 0.62
+    },
+    {
+      "crop_id": "crop_0004",
+      "timestamp_sec": 40.0,
+      "text": "TIMES | NoW",
+      "confidence": 0.68
+    },
+    {
+      "crop_id": "crop_0017",
+      "timestamp_sec": 170.0,
+      "text": "TIMES",
+      "confidence": 0.99
+    }
+  ]
+}

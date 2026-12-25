@@ -1,0 +1,22 @@
+{
+  "clip_id": "KYCLaPPuvg8",
+  "language": "en",
+  "total_ticker_frames": 26,
+  "total_sampled_frames": 10,
+  "total_detected_entries": 2,
+  "full_chyron_text": "Ram Mandir PranPratishthain Ayodhya \nseveralhistoric templesacross India",
+  "ticker_timeline": [
+    {
+      "crop_id": "crop_0001",
+      "timestamp_sec": 10.0,
+      "text": "Ram Mandir PranPratishthain Ayodhya",
+      "confidence": 0.83
+    },
+    {
+      "crop_id": "crop_0003",
+      "timestamp_sec": 30.0,
+      "text": "severalhistoric templesacross India",
+      "confidence": 0.88
+    }
+  ]
+}

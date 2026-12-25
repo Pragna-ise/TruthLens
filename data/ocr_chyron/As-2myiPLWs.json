@@ -1,0 +1,58 @@
+{
+  "clip_id": "As-2myiPLWs",
+  "language": "en",
+  "total_ticker_frames": 20,
+  "total_sampled_frames": 10,
+  "total_detected_entries": 8,
+  "full_chyron_text": "{CRUCIAL RESCUE | OPERATIONS CONTINUING \nCONSTANTLY RISING \nLoP Lok Sabha \nWAYANAD ON JULY 31 \nMINSLER AK SASEENDRAN | MEETS VICTIMS \nPOSTPONED AMID TRAGEDY \nAROUND 500 FAMLIE: | REPORTEDLY AFFECTED \nVARNS | HEAV RAINFALL IN KERALA",
+  "ticker_timeline": [
+    {
+      "crop_id": "crop_0003",
+      "timestamp_sec": 30.0,
+      "text": "{CRUCIAL RESCUE | OPERATIONS CONTINUING",
+      "confidence": 0.64
+    },
+    {
+      "crop_id": "crop_0005",
+      "timestamp_sec": 50.0,
+      "text": "CONSTANTLY RISING",
+      "confidence": 0.95
+    },
+    {
+      "crop_id": "crop_0007",
+      "timestamp_sec": 70.0,
+      "text": "LoP Lok Sabha",
+      "confidence": 0.34
+    },
+    {
+      "crop_id": "crop_0009",
+      "timestamp_sec": 90.0,
+      "text": "WAYANAD ON JULY 31",
+      "confidence": 0.7
+    },
+    {
+      "crop_id": "crop_0011",
+      "timestamp_sec": 110.0,
+      "text": "MINSLER AK SASEENDRAN | MEETS VICTIMS",
+      "confidence": 0.65
+    },
+    {
+      "crop_id": "crop_0013",
+      "timestamp_sec": 130.0,
+      "text": "POSTPONED AMID TRAGEDY",
+      "confidence": 1.0
+    },
+    {
+      "crop_id": "crop_0017",
+      "timestamp_sec": 170.0,
+      "text": "AROUND 500 FAMLIE: | REPORTEDLY AFFECTED",
+      "confidence": 0.79
+    },
+    {
+      "crop_id": "crop_0019",
+      "timestamp_sec": 190.0,
+      "text": "VARNS | HEAV RAINFALL IN KERALA",
+      "confidence": 0.61
+    }
+  ]
+}

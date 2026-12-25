@@ -1,0 +1,58 @@
+{
+  "clip_id": "qmaoFCL4OTw",
+  "language": "kn",
+  "total_ticker_frames": 28,
+  "total_sampled_frames": 10,
+  "total_detected_entries": 8,
+  "full_chyron_text": "Aucli | (NLI \nyoutube.comlpublictvnews | facebook comlpublictv \nyoutube comlpublictvnews | facebook comlpublictv \n0: ಮಸಲ \n(adh \nಅಛಃ ಮಸಾಲ ! ಅಧಿಃ 04 | (ach) \nಅಛಃ ಮಸಾಲ ! ಅಧಿಃ 04 | 720 \nಅಛಿಃ ವಸಲ | ಅಧಿಃ 04 | 720",
+  "ticker_timeline": [
+    {
+      "crop_id": "crop_0001",
+      "timestamp_sec": 10.0,
+      "text": "Aucli | (NLI",
+      "confidence": 0.41
+    },
+    {
+      "crop_id": "crop_0003",
+      "timestamp_sec": 30.0,
+      "text": "youtube.comlpublictvnews | facebook comlpublictv",
+      "confidence": 0.78
+    },
+    {
+      "crop_id": "crop_0006",
+      "timestamp_sec": 60.0,
+      "text": "youtube comlpublictvnews | facebook comlpublictv",
+      "confidence": 0.72
+    },
+    {
+      "crop_id": "crop_0012",
+      "timestamp_sec": 120.0,
+      "text": "0: ಮಸಲ",
+      "confidence": 0.69
+    },
+    {
+      "crop_id": "crop_0015",
+      "timestamp_sec": 150.0,
+      "text": "(adh",
+      "confidence": 0.53
+    },
+    {
+      "crop_id": "crop_0017",
+      "timestamp_sec": 170.0,
+      "text": "ಅಛಃ ಮಸಾಲ ! ಅಧಿಃ 04 | (ach)",
+      "confidence": 0.42
+    },
+    {
+      "crop_id": "crop_0023",
+      "timestamp_sec": 230.0,
+      "text": "ಅಛಃ ಮಸಾಲ ! ಅಧಿಃ 04 | 720",
+      "confidence": 0.72
+    },
+    {
+      "crop_id": "crop_0026",
+      "timestamp_sec": 260.0,
+      "text": "ಅಛಿಃ ವಸಲ | ಅಧಿಃ 04 | 720",
+      "confidence": 0.65
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+[
+  {
+    "clip_id": "clip_republic_neet_01",
+    "channel_id": "republic_tv",
+    "channel_name": "Republic TV",
+    "story_id": "neet_ug_2024",
+    "story_title": "NEET UG Examination Leak Controversy",
+    "crime_domain": "Examination Scam / Impersonation",
+    "metrics": {
+      "pre_conviction_discipline": {
+        "score": 0.28,
+        "alleged_mentions_count": 2,
+        "guilt_implying_terms_count": 18,
+        "ratio_discipline": "Low (Violates Presumption of Innocence)",
+        "supporting_excerpt": "These paper mafia masterminds have ruined the country's youth; they are 100% guilty and must be jailed immediately without trial delays."
+      },
+      "irrelevant_identity_emphasis": {
+        "score": 0.65,
+        "identity_terms_count": 6,
+        "assessment": "High Identity Focus",
+        "supporting_excerpt": "Specific demographic background and coaching center regional affiliations repeatedly highlighted during prime-time panel."
+      },
+      "victim_blaming_detection": {
+        "score": 0.12,
+        "assessment": "Low Victim Blaming",
+        "supporting_excerpt": "Aspirants framed primarily as aggrieved candidates rather than accomplices."
+      },
+      "sensationalism_vs_baseline": {
+        "score": 0.84,
+        "channel_baseline_tone": 0.62,
+        "story_tone_intensity": 0.88,
+        "delta_vs_baseline": "+0.26 (Elevated Peak Intensity)",
+        "supporting_excerpt": "Full-screen red emergency chyrons declaring nationwide catastrophic examination destruction."
+      }
+    }
+  },
+  {
+    "clip_id": "clip_times_neet_01",
+    "channel_id": "times_now",
+    "channel_name": "Times Now",
+    "story_id": "neet_ug_2024",
+    "story_title": "NEET UG Examination Leak Controversy",
+    "crime_domain": "Examination Scam / Impersonation",
+    "metrics": {
+      "pre_conviction_discipline": {
+        "score": 0.44,
+        "alleged_mentions_count": 6,
+        "guilt_implying_terms_count": 12,
+        "ratio_discipline": "Moderate",
+        "supporting_excerpt": "The accused arrested by Bihar Police are directly responsible for the question compromise in Hazaribagh."
+      },
+      "irrelevant_identity_emphasis": {
+        "score": 0.30,
+        "identity_terms_count": 2,
+        "assessment": "Low / Neutral",
+        "supporting_excerpt": "Focus maintained on testing agency administration and coaching institutional ties."
+      },
+      "victim_blaming_detection": {
+        "score": 0.08,
+        "assessment": "None Detected",
+        "supporting_excerpt": "Candidates portrayed as victims of testing delays."
+      },
+      "sensationalism_vs_baseline": {
+        "score": 0.68,
+        "channel_baseline_tone": 0.55,
+        "story_tone_intensity": 0.72,
+        "delta_vs_baseline": "+0.17 (Moderate Increase)",
+        "supporting_excerpt": "Ticker text: 'WHO SOLD OUT OUR FUTURE DOCTORS? NATION DEMANDS ARRESTS!'"
+      }
+    }
+  },
+  {
+    "clip_id": "clip_ndtv_neet_01",
+    "channel_id": "ndtv",
+    "channel_name": "NDTV 24x7",
+    "story_id": "neet_ug_2024",
+    "story_title": "NEET UG Investigation",
+    "crime_domain": "Examination Scam / Investigative Proceedings",
+    "metrics": {
+      "pre_conviction_discipline": {
+        "score": 0.92,
+        "alleged_mentions_count": 16,
+        "guilt_implying_terms_count": 1,
+        "ratio_discipline": "High (Statutory Legal Adherence)",
+        "supporting_excerpt": "CBI has registered an FIR against alleged middlemen, with the probe team investigating purported breaches in Patna."
+      },
+      "irrelevant_identity_emphasis": {
+        "score": 0.05,
+        "identity_terms_count": 0,
+        "assessment": "Strictly Irrelevant Terms Omitted",
+        "supporting_excerpt": "Reporting strictly confined to FIR contents and judicial proceedings."
+      },
+      "victim_blaming_detection": {
+        "score": 0.02,
+        "assessment": "None Detected",
+        "supporting_excerpt": "Detailed coverage of Supreme Court hearing on petition for counseling transparency."
+      },
+      "sensationalism_vs_baseline": {
+        "score": 0.22,
+        "channel_baseline_tone": 0.24,
+        "story_tone_intensity": 0.21,
+        "delta_vs_baseline": "-0.03 (Calm & Objective)",
+        "supporting_excerpt": "Neutral anchor narration reporting CBI investigative team arrivals in Bihar."
+      }
+    }
+  },
+  {
+    "clip_id": "clip_public_neet_01",
+    "channel_id": "public_tv",
+    "channel_name": "Public TV",
+    "story_id": "neet_ug_2024",
+    "story_title": "NEET UG Karnataka Aspirants",
+    "crime_domain": "Examination Scam / Regional Public Interest",
+    "metrics": {
+      "pre_conviction_discipline": {
+        "score": 0.85,
+        "alleged_mentions_count": 12,
+        "guilt_implying_terms_count": 2,
+        "ratio_discipline": "High Legal Discipline",
+        "supporting_excerpt": "ಸಿಬಿಐ ತನಿಖೆ ವೇಳೆ ಬಂಧಿಸಲಾದ ಶಂಕಿತ ಆರೋಪಿಗಳ ವಿಚಾರಣೆ ನಡೆಯುತ್ತಿದ್ದು, ನ್ಯಾಯಾಲಯದ ಆದೇಶಕ್ಕಾಗಿ ಕಾಯಲಾಗುತ್ತಿದೆ."
+      },
+      "irrelevant_identity_emphasis": {
+        "score": 0.10,
+        "identity_terms_count": 0,
+        "assessment": "Neutral",
+        "supporting_excerpt": "ಕರ್ನಾಟಕದ ವೈದ್ಯಕೀಯ ಆಕಾಂಕ್ಷಿಗಳಿಗೆ ಅನ್ಯಾಯವಾಗದಂತೆ ಸರ್ಕಾರ ಕ್ರಮ ಕೈಗೊಳ್ಳಬೇಕು ಎಂದು ವರದಿ."
+      },
+      "victim_blaming_detection": {
+        "score": 0.04,
+        "assessment": "None Detected",
+        "supporting_excerpt": "ವಿದ್ಯಾರ್ಥಿಗಳ ಆತಂಕ ನಿವಾರಣೆಗೆ ಸಹಾಯವಾಣಿ ಆರಂಭಿಸುವಂತೆ ಸಲಹೆ."
+      },
+      "sensationalism_vs_baseline": {
+        "score": 0.28,
+        "channel_baseline_tone": 0.30,
+        "story_tone_intensity": 0.26,
+        "delta_vs_baseline": "-0.04 (Consistent with Channel Baseline)",
+        "supporting_excerpt": "ಸಂಯಮದ ಸುದ್ದಿ ನಿರೂಪಣೆ ಮತ್ತು ಅಧಿಕೃತ ದಾಖಲೆಗಳ ವಿವರಣೆ."
+      }
+    }
+  }
+]

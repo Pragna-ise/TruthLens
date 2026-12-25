@@ -1,0 +1,15 @@
+{
+  "title": "Union Budget Macroeconomic & Fiscal Indicators",
+  "source": "Ministry of Finance / data.gov.in",
+  "fiscal_year": "2024-25 / 2025-26",
+  "metrics": {
+    "total_expenditure_crores": 4820512,
+    "capital_expenditure_crores": 1111111,
+    "capex_growth_yoy_percent": 11.1,
+    "fiscal_deficit_target_gdp_percent": 4.9,
+    "net_tax_receipts_crores": 2583000,
+    "effective_capital_expenditure_crores": 1502000,
+    "defence_allocation_crores": 621540,
+    "agriculture_allied_allocation_crores": 152000
+  }
+}

@@ -1,0 +1,1783 @@
+{
+  "total_clips_analyzed": 72,
+  "channel_aggregates": {
+    "ndtv": {
+      "total_airtime_sec": 2325.0,
+      "close_up_percentage": 49.6,
+      "wide_percentage": 24.8,
+      "reaction_percentage": 25.6
+    },
+    "indiatoday": {
+      "total_airtime_sec": 3237.0,
+      "close_up_percentage": 24.7,
+      "wide_percentage": 57.0,
+      "reaction_percentage": 18.2
+    },
+    "republic_tv": {
+      "total_airtime_sec": 2338.0,
+      "close_up_percentage": 23.5,
+      "wide_percentage": 53.8,
+      "reaction_percentage": 22.7
+    },
+    "times_now": {
+      "total_airtime_sec": 3408.0,
+      "close_up_percentage": 35.8,
+      "wide_percentage": 37.2,
+      "reaction_percentage": 27.0
+    },
+    "tv9_kannada": {
+      "total_airtime_sec": 2612.0,
+      "close_up_percentage": 50.3,
+      "wide_percentage": 38.6,
+      "reaction_percentage": 11.1
+    },
+    "public_tv": {
+      "total_airtime_sec": 2872.0,
+      "close_up_percentage": 18.1,
+      "wide_percentage": 54.7,
+      "reaction_percentage": 27.2
+    },
+    "suvarna_news": {
+      "total_airtime_sec": 3256.0,
+      "close_up_percentage": 40.5,
+      "wide_percentage": 38.1,
+      "reaction_percentage": 21.5
+    },
+    "kasturi_news": {
+      "total_airtime_sec": 3037.0,
+      "close_up_percentage": 43.0,
+      "wide_percentage": 46.1,
+      "reaction_percentage": 10.9
+    }
+  },
+  "clip_details": {
+    "qJiX2xd8LK0": {
+      "clip_id": "qJiX2xd8LK0",
+      "channel": "ndtv",
+      "event": "Union Budget",
+      "language": "en",
+      "total_duration_sec": 157.0,
+      "total_frames_sampled": 16,
+      "shot_type_counts": {
+        "close_up": 4,
+        "wide_shot": 12,
+        "reaction_shot": 0
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 39.25,
+        "wide_shot": 117.75,
+        "reaction_shot": 0.0
+      },
+      "shot_type_percentages": {
+        "close_up": 25.0,
+        "wide_shot": 75.0,
+        "reaction_shot": 0.0
+      },
+      "total_face_detections": 4
+    },
+    "lV9dq6HtXyA": {
+      "clip_id": "lV9dq6HtXyA",
+      "channel": "indiatoday",
+      "event": "Union Budget",
+      "language": "en",
+      "total_duration_sec": 223.0,
+      "total_frames_sampled": 22,
+      "shot_type_counts": {
+        "close_up": 10,
+        "wide_shot": 7,
+        "reaction_shot": 5
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 101.36,
+        "wide_shot": 70.95,
+        "reaction_shot": 50.68
+      },
+      "shot_type_percentages": {
+        "close_up": 45.5,
+        "wide_shot": 31.8,
+        "reaction_shot": 22.7
+      },
+      "total_face_detections": 36
+    },
+    "g7xaRXjyasc": {
+      "clip_id": "g7xaRXjyasc",
+      "channel": "republic_tv",
+      "event": "Union Budget",
+      "language": "en",
+      "total_duration_sec": 198.0,
+      "total_frames_sampled": 20,
+      "shot_type_counts": {
+        "close_up": 6,
+        "wide_shot": 2,
+        "reaction_shot": 12
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 59.4,
+        "wide_shot": 19.8,
+        "reaction_shot": 118.8
+      },
+      "shot_type_percentages": {
+        "close_up": 30.0,
+        "wide_shot": 10.0,
+        "reaction_shot": 60.0
+      },
+      "total_face_detections": 37
+    },
+    "vdlCv04IKZg": {
+      "clip_id": "vdlCv04IKZg",
+      "channel": "times_now",
+      "event": "Union Budget",
+      "language": "en",
+      "total_duration_sec": 659.0,
+      "total_frames_sampled": 66,
+      "shot_type_counts": {
+        "close_up": 10,
+        "wide_shot": 36,
+        "reaction_shot": 20
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 99.85,
+        "wide_shot": 359.45,
+        "reaction_shot": 199.7
+      },
+      "shot_type_percentages": {
+        "close_up": 15.2,
+        "wide_shot": 54.5,
+        "reaction_shot": 30.3
+      },
+      "total_face_detections": 53
+    },
+    "4YTPFJ_OAkY": {
+      "clip_id": "4YTPFJ_OAkY",
+      "channel": "ndtv",
+      "event": "Karnataka State Budget",
+      "language": "en",
+      "total_duration_sec": 113.0,
+      "total_frames_sampled": 11,
+      "shot_type_counts": {
+        "close_up": 4,
+        "wide_shot": 0,
+        "reaction_shot": 7
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 41.09,
+        "wide_shot": 0.0,
+        "reaction_shot": 71.91
+      },
+      "shot_type_percentages": {
+        "close_up": 36.4,
+        "wide_shot": 0.0,
+        "reaction_shot": 63.6
+      },
+      "total_face_detections": 17
+    },
+    "in-XoZJCieA": {
+      "clip_id": "in-XoZJCieA",
+      "channel": "indiatoday",
+      "event": "Karnataka State Budget",
+      "language": "en",
+      "total_duration_sec": 552.0,
+      "total_frames_sampled": 55,
+      "shot_type_counts": {
+        "close_up": 13,
+        "wide_shot": 40,
+        "reaction_shot": 2
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 130.47,
+        "wide_shot": 401.45,
+        "reaction_shot": 20.07
+      },
+      "shot_type_percentages": {
+        "close_up": 23.6,
+        "wide_shot": 72.7,
+        "reaction_shot": 3.6
+      },
+      "total_face_detections": 21
+    },
+    "54oFb2z_Q6s": {
+      "clip_id": "54oFb2z_Q6s",
+      "channel": "republic_tv",
+      "event": "Karnataka State Budget",
+      "language": "en",
+      "total_duration_sec": 155.0,
+      "total_frames_sampled": 15,
+      "shot_type_counts": {
+        "close_up": 15,
+        "wide_shot": 0,
+        "reaction_shot": 0
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 155.0,
+        "wide_shot": 0.0,
+        "reaction_shot": 0.0
+      },
+      "shot_type_percentages": {
+        "close_up": 100.0,
+        "wide_shot": 0.0,
+        "reaction_shot": 0.0
+      },
+      "total_face_detections": 48
+    },
+    "33XGoxfa3Q8": {
+      "clip_id": "33XGoxfa3Q8",
+      "channel": "times_now",
+      "event": "Karnataka State Budget",
+      "language": "en",
+      "total_duration_sec": 574.0,
+      "total_frames_sampled": 57,
+      "shot_type_counts": {
+        "close_up": 23,
+        "wide_shot": 4,
+        "reaction_shot": 30
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 231.61,
+        "wide_shot": 40.28,
+        "reaction_shot": 302.11
+      },
+      "shot_type_percentages": {
+        "close_up": 40.4,
+        "wide_shot": 7.0,
+        "reaction_shot": 52.6
+      },
+      "total_face_detections": 117
+    },
+    "PWRnyWtYENw": {
+      "clip_id": "PWRnyWtYENw",
+      "channel": "ndtv",
+      "event": "Cauvery Water Dispute",
+      "language": "en",
+      "total_duration_sec": 603.0,
+      "total_frames_sampled": 9,
+      "shot_type_counts": {
+        "close_up": 9,
+        "wide_shot": 0,
+        "reaction_shot": 0
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 603.0,
+        "wide_shot": 0.0,
+        "reaction_shot": 0.0
+      },
+      "shot_type_percentages": {
+        "close_up": 100.0,
+        "wide_shot": 0.0,
+        "reaction_shot": 0.0
+      },
+      "total_face_detections": 20
+    },
+    "Aaj0cXGd5oY": {
+      "clip_id": "Aaj0cXGd5oY",
+      "channel": "indiatoday",
+      "event": "Cauvery Water Dispute",
+      "language": "en",
+      "total_duration_sec": 217.0,
+      "total_frames_sampled": 22,
+      "shot_type_counts": {
+        "close_up": 11,
+        "wide_shot": 9,
+        "reaction_shot": 2
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 108.5,
+        "wide_shot": 88.77,
+        "reaction_shot": 19.73
+      },
+      "shot_type_percentages": {
+        "close_up": 50.0,
+        "wide_shot": 40.9,
+        "reaction_shot": 9.1
+      },
+      "total_face_detections": 16
+    },
+    "he4Wjcd0DY4": {
+      "clip_id": "he4Wjcd0DY4",
+      "channel": "republic_tv",
+      "event": "Cauvery Water Dispute",
+      "language": "en",
+      "total_duration_sec": 160.0,
+      "total_frames_sampled": 16,
+      "shot_type_counts": {
+        "close_up": 2,
+        "wide_shot": 10,
+        "reaction_shot": 4
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 20.0,
+        "wide_shot": 100.0,
+        "reaction_shot": 40.0
+      },
+      "shot_type_percentages": {
+        "close_up": 12.5,
+        "wide_shot": 62.5,
+        "reaction_shot": 25.0
+      },
+      "total_face_detections": 11
+    },
+    "HHd95HxoT-g": {
+      "clip_id": "HHd95HxoT-g",
+      "channel": "times_now",
+      "event": "Cauvery Water Dispute",
+      "language": "en",
+      "total_duration_sec": 166.0,
+      "total_frames_sampled": 17,
+      "shot_type_counts": {
+        "close_up": 8,
+        "wide_shot": 0,
+        "reaction_shot": 9
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 78.12,
+        "wide_shot": 0.0,
+        "reaction_shot": 87.88
+      },
+      "shot_type_percentages": {
+        "close_up": 47.1,
+        "wide_shot": 0.0,
+        "reaction_shot": 52.9
+      },
+      "total_face_detections": 42
+    },
+    "YC0_EhBYDvc": {
+      "clip_id": "YC0_EhBYDvc",
+      "channel": "ndtv",
+      "event": "Bengaluru Water Crisis",
+      "language": "en",
+      "total_duration_sec": 157.0,
+      "total_frames_sampled": 16,
+      "shot_type_counts": {
+        "close_up": 2,
+        "wide_shot": 13,
+        "reaction_shot": 1
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 19.62,
+        "wide_shot": 127.56,
+        "reaction_shot": 9.81
+      },
+      "shot_type_percentages": {
+        "close_up": 12.5,
+        "wide_shot": 81.2,
+        "reaction_shot": 6.2
+      },
+      "total_face_detections": 6
+    },
+    "ur_N85ys_a4": {
+      "clip_id": "ur_N85ys_a4",
+      "channel": "indiatoday",
+      "event": "Bengaluru Water Crisis",
+      "language": "en",
+      "total_duration_sec": 242.0,
+      "total_frames_sampled": 24,
+      "shot_type_counts": {
+        "close_up": 3,
+        "wide_shot": 8,
+        "reaction_shot": 13
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 30.25,
+        "wide_shot": 80.67,
+        "reaction_shot": 131.08
+      },
+      "shot_type_percentages": {
+        "close_up": 12.5,
+        "wide_shot": 33.3,
+        "reaction_shot": 54.2
+      },
+      "total_face_detections": 26
+    },
+    "SYoXzjVkPBo": {
+      "clip_id": "SYoXzjVkPBo",
+      "channel": "republic_tv",
+      "event": "Bengaluru Water Crisis",
+      "language": "en",
+      "total_duration_sec": 225.0,
+      "total_frames_sampled": 22,
+      "shot_type_counts": {
+        "close_up": 19,
+        "wide_shot": 1,
+        "reaction_shot": 2
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 194.32,
+        "wide_shot": 10.23,
+        "reaction_shot": 20.45
+      },
+      "shot_type_percentages": {
+        "close_up": 86.4,
+        "wide_shot": 4.5,
+        "reaction_shot": 9.1
+      },
+      "total_face_detections": 90
+    },
+    "PjIkBGv754w": {
+      "clip_id": "PjIkBGv754w",
+      "channel": "times_now",
+      "event": "Bengaluru Water Crisis",
+      "language": "en",
+      "total_duration_sec": 526.0,
+      "total_frames_sampled": 53,
+      "shot_type_counts": {
+        "close_up": 41,
+        "wide_shot": 12,
+        "reaction_shot": 0
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 406.91,
+        "wide_shot": 119.09,
+        "reaction_shot": 0.0
+      },
+      "shot_type_percentages": {
+        "close_up": 77.4,
+        "wide_shot": 22.6,
+        "reaction_shot": 0.0
+      },
+      "total_face_detections": 80
+    },
+    "LMJUAoTi2lo": {
+      "clip_id": "LMJUAoTi2lo",
+      "channel": "ndtv",
+      "event": "Wayanad Landslide Tragedy",
+      "language": "en",
+      "total_duration_sec": 261.0,
+      "total_frames_sampled": 26,
+      "shot_type_counts": {
+        "close_up": 17,
+        "wide_shot": 2,
+        "reaction_shot": 7
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 170.65,
+        "wide_shot": 20.08,
+        "reaction_shot": 70.27
+      },
+      "shot_type_percentages": {
+        "close_up": 65.4,
+        "wide_shot": 7.7,
+        "reaction_shot": 26.9
+      },
+      "total_face_detections": 34
+    },
+    "LHhK-z4iAn4": {
+      "clip_id": "LHhK-z4iAn4",
+      "channel": "indiatoday",
+      "event": "Wayanad Landslide Tragedy",
+      "language": "en",
+      "total_duration_sec": 678.0,
+      "total_frames_sampled": 68,
+      "shot_type_counts": {
+        "close_up": 13,
+        "wide_shot": 38,
+        "reaction_shot": 17
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 129.62,
+        "wide_shot": 378.88,
+        "reaction_shot": 169.5
+      },
+      "shot_type_percentages": {
+        "close_up": 19.1,
+        "wide_shot": 55.9,
+        "reaction_shot": 25.0
+      },
+      "total_face_detections": 55
+    },
+    "4PsQXEGVrj0": {
+      "clip_id": "4PsQXEGVrj0",
+      "channel": "republic_tv",
+      "event": "Wayanad Landslide Tragedy",
+      "language": "en",
+      "total_duration_sec": 238.0,
+      "total_frames_sampled": 24,
+      "shot_type_counts": {
+        "close_up": 1,
+        "wide_shot": 20,
+        "reaction_shot": 3
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 9.92,
+        "wide_shot": 198.33,
+        "reaction_shot": 29.75
+      },
+      "shot_type_percentages": {
+        "close_up": 4.2,
+        "wide_shot": 83.3,
+        "reaction_shot": 12.5
+      },
+      "total_face_detections": 6
+    },
+    "As-2myiPLWs": {
+      "clip_id": "As-2myiPLWs",
+      "channel": "times_now",
+      "event": "Wayanad Landslide Tragedy",
+      "language": "en",
+      "total_duration_sec": 203.0,
+      "total_frames_sampled": 20,
+      "shot_type_counts": {
+        "close_up": 12,
+        "wide_shot": 6,
+        "reaction_shot": 2
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 121.8,
+        "wide_shot": 60.9,
+        "reaction_shot": 20.3
+      },
+      "shot_type_percentages": {
+        "close_up": 60.0,
+        "wide_shot": 30.0,
+        "reaction_shot": 10.0
+      },
+      "total_face_detections": 29
+    },
+    "emcIO0cpODw": {
+      "clip_id": "emcIO0cpODw",
+      "channel": "ndtv",
+      "event": "NEET UG Exam Controversy",
+      "language": "en",
+      "total_duration_sec": 146.0,
+      "total_frames_sampled": 15,
+      "shot_type_counts": {
+        "close_up": 13,
+        "wide_shot": 0,
+        "reaction_shot": 2
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 126.53,
+        "wide_shot": 0.0,
+        "reaction_shot": 19.47
+      },
+      "shot_type_percentages": {
+        "close_up": 86.7,
+        "wide_shot": 0.0,
+        "reaction_shot": 13.3
+      },
+      "total_face_detections": 33
+    },
+    "WU_a35CWsvI": {
+      "clip_id": "WU_a35CWsvI",
+      "channel": "indiatoday",
+      "event": "NEET UG Exam Controversy",
+      "language": "en",
+      "total_duration_sec": 266.0,
+      "total_frames_sampled": 27,
+      "shot_type_counts": {
+        "close_up": 4,
+        "wide_shot": 19,
+        "reaction_shot": 4
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 39.41,
+        "wide_shot": 187.19,
+        "reaction_shot": 39.41
+      },
+      "shot_type_percentages": {
+        "close_up": 14.8,
+        "wide_shot": 70.4,
+        "reaction_shot": 14.8
+      },
+      "total_face_detections": 16
+    },
+    "PWQTDs-57Oo": {
+      "clip_id": "PWQTDs-57Oo",
+      "channel": "republic_tv",
+      "event": "NEET UG Exam Controversy",
+      "language": "en",
+      "total_duration_sec": 211.0,
+      "total_frames_sampled": 21,
+      "shot_type_counts": {
+        "close_up": 2,
+        "wide_shot": 7,
+        "reaction_shot": 12
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 20.1,
+        "wide_shot": 70.33,
+        "reaction_shot": 120.57
+      },
+      "shot_type_percentages": {
+        "close_up": 9.5,
+        "wide_shot": 33.3,
+        "reaction_shot": 57.1
+      },
+      "total_face_detections": 21
+    },
+    "ogbmwOayCR4": {
+      "clip_id": "ogbmwOayCR4",
+      "channel": "times_now",
+      "event": "NEET UG Exam Controversy",
+      "language": "en",
+      "total_duration_sec": 250.0,
+      "total_frames_sampled": 25,
+      "shot_type_counts": {
+        "close_up": 13,
+        "wide_shot": 9,
+        "reaction_shot": 3
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 130.0,
+        "wide_shot": 90.0,
+        "reaction_shot": 30.0
+      },
+      "shot_type_percentages": {
+        "close_up": 52.0,
+        "wide_shot": 36.0,
+        "reaction_shot": 12.0
+      },
+      "total_face_detections": 35
+    },
+    "ZFZemK3-BJU": {
+      "clip_id": "ZFZemK3-BJU",
+      "channel": "ndtv",
+      "event": "Chandrayaan-3 Lunar Mission",
+      "language": "en",
+      "total_duration_sec": 200.0,
+      "total_frames_sampled": 20,
+      "shot_type_counts": {
+        "close_up": 4,
+        "wide_shot": 10,
+        "reaction_shot": 6
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 40.0,
+        "wide_shot": 100.0,
+        "reaction_shot": 60.0
+      },
+      "shot_type_percentages": {
+        "close_up": 20.0,
+        "wide_shot": 50.0,
+        "reaction_shot": 30.0
+      },
+      "total_face_detections": 12
+    },
+    "29L1WyqjoYg": {
+      "clip_id": "29L1WyqjoYg",
+      "channel": "indiatoday",
+      "event": "Chandrayaan-3 Lunar Mission",
+      "language": "en",
+      "total_duration_sec": 381.0,
+      "total_frames_sampled": 38,
+      "shot_type_counts": {
+        "close_up": 5,
+        "wide_shot": 28,
+        "reaction_shot": 5
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 50.13,
+        "wide_shot": 280.74,
+        "reaction_shot": 50.13
+      },
+      "shot_type_percentages": {
+        "close_up": 13.2,
+        "wide_shot": 73.7,
+        "reaction_shot": 13.2
+      },
+      "total_face_detections": 16
+    },
+    "gejVPWDNX5M": {
+      "clip_id": "gejVPWDNX5M",
+      "channel": "republic_tv",
+      "event": "Chandrayaan-3 Lunar Mission",
+      "language": "en",
+      "total_duration_sec": 307.0,
+      "total_frames_sampled": 31,
+      "shot_type_counts": {
+        "close_up": 0,
+        "wide_shot": 31,
+        "reaction_shot": 0
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 0.0,
+        "wide_shot": 307.0,
+        "reaction_shot": 0.0
+      },
+      "shot_type_percentages": {
+        "close_up": 0.0,
+        "wide_shot": 100.0,
+        "reaction_shot": 0.0
+      },
+      "total_face_detections": 0
+    },
+    "aDQlqqEBzkE": {
+      "clip_id": "aDQlqqEBzkE",
+      "channel": "times_now",
+      "event": "Chandrayaan-3 Lunar Mission",
+      "language": "en",
+      "total_duration_sec": 310.0,
+      "total_frames_sampled": 31,
+      "shot_type_counts": {
+        "close_up": 0,
+        "wide_shot": 22,
+        "reaction_shot": 9
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 0.0,
+        "wide_shot": 220.0,
+        "reaction_shot": 90.0
+      },
+      "shot_type_percentages": {
+        "close_up": 0.0,
+        "wide_shot": 71.0,
+        "reaction_shot": 29.0
+      },
+      "total_face_detections": 13
+    },
+    "mpmXTXbEywA": {
+      "clip_id": "mpmXTXbEywA",
+      "channel": "ndtv",
+      "event": "Karnataka Guarantees Scheme",
+      "language": "en",
+      "total_duration_sec": 115.0,
+      "total_frames_sampled": 11,
+      "shot_type_counts": {
+        "close_up": 6,
+        "wide_shot": 2,
+        "reaction_shot": 3
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 62.73,
+        "wide_shot": 20.91,
+        "reaction_shot": 31.36
+      },
+      "shot_type_percentages": {
+        "close_up": 54.5,
+        "wide_shot": 18.2,
+        "reaction_shot": 27.3
+      },
+      "total_face_detections": 25
+    },
+    "T6igRZimFd4": {
+      "clip_id": "T6igRZimFd4",
+      "channel": "indiatoday",
+      "event": "Karnataka Guarantees Scheme",
+      "language": "en",
+      "total_duration_sec": 206.0,
+      "total_frames_sampled": 21,
+      "shot_type_counts": {
+        "close_up": 2,
+        "wide_shot": 16,
+        "reaction_shot": 3
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 19.62,
+        "wide_shot": 156.95,
+        "reaction_shot": 29.43
+      },
+      "shot_type_percentages": {
+        "close_up": 9.5,
+        "wide_shot": 76.2,
+        "reaction_shot": 14.3
+      },
+      "total_face_detections": 8
+    },
+    "WwWNMeY7Hzc": {
+      "clip_id": "WwWNMeY7Hzc",
+      "channel": "republic_tv",
+      "event": "Karnataka Guarantees Scheme",
+      "language": "en",
+      "total_duration_sec": 383.0,
+      "total_frames_sampled": 38,
+      "shot_type_counts": {
+        "close_up": 0,
+        "wide_shot": 23,
+        "reaction_shot": 15
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 0.0,
+        "wide_shot": 231.82,
+        "reaction_shot": 151.18
+      },
+      "shot_type_percentages": {
+        "close_up": 0.0,
+        "wide_shot": 60.5,
+        "reaction_shot": 39.5
+      },
+      "total_face_detections": 30
+    },
+    "wM6LBK6ATe4": {
+      "clip_id": "wM6LBK6ATe4",
+      "channel": "times_now",
+      "event": "Karnataka Guarantees Scheme",
+      "language": "en",
+      "total_duration_sec": 220.0,
+      "total_frames_sampled": 22,
+      "shot_type_counts": {
+        "close_up": 8,
+        "wide_shot": 11,
+        "reaction_shot": 3
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 80.0,
+        "wide_shot": 110.0,
+        "reaction_shot": 30.0
+      },
+      "shot_type_percentages": {
+        "close_up": 36.4,
+        "wide_shot": 50.0,
+        "reaction_shot": 13.6
+      },
+      "total_face_detections": 30
+    },
+    "OsHBQem9JYA": {
+      "clip_id": "OsHBQem9JYA",
+      "channel": "ndtv",
+      "event": "Lok Sabha Elections",
+      "language": "en",
+      "total_duration_sec": 238.0,
+      "total_frames_sampled": 24,
+      "shot_type_counts": {
+        "close_up": 1,
+        "wide_shot": 15,
+        "reaction_shot": 8
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 9.92,
+        "wide_shot": 148.75,
+        "reaction_shot": 79.33
+      },
+      "shot_type_percentages": {
+        "close_up": 4.2,
+        "wide_shot": 62.5,
+        "reaction_shot": 33.3
+      },
+      "total_face_detections": 14
+    },
+    "X5_uwnUfONs": {
+      "clip_id": "X5_uwnUfONs",
+      "channel": "indiatoday",
+      "event": "Lok Sabha Elections",
+      "language": "en",
+      "total_duration_sec": 191.0,
+      "total_frames_sampled": 19,
+      "shot_type_counts": {
+        "close_up": 6,
+        "wide_shot": 9,
+        "reaction_shot": 4
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 60.32,
+        "wide_shot": 90.47,
+        "reaction_shot": 40.21
+      },
+      "shot_type_percentages": {
+        "close_up": 31.6,
+        "wide_shot": 47.4,
+        "reaction_shot": 21.1
+      },
+      "total_face_detections": 22
+    },
+    "xdzj1IQnT5E": {
+      "clip_id": "xdzj1IQnT5E",
+      "channel": "republic_tv",
+      "event": "Lok Sabha Elections",
+      "language": "en",
+      "total_duration_sec": 198.0,
+      "total_frames_sampled": 20,
+      "shot_type_counts": {
+        "close_up": 2,
+        "wide_shot": 15,
+        "reaction_shot": 3
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 19.8,
+        "wide_shot": 148.5,
+        "reaction_shot": 29.7
+      },
+      "shot_type_percentages": {
+        "close_up": 10.0,
+        "wide_shot": 75.0,
+        "reaction_shot": 15.0
+      },
+      "total_face_detections": 8
+    },
+    "ceKlLKBH02A": {
+      "clip_id": "ceKlLKBH02A",
+      "channel": "times_now",
+      "event": "Lok Sabha Elections",
+      "language": "en",
+      "total_duration_sec": 323.0,
+      "total_frames_sampled": 32,
+      "shot_type_counts": {
+        "close_up": 7,
+        "wide_shot": 9,
+        "reaction_shot": 16
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 70.66,
+        "wide_shot": 90.84,
+        "reaction_shot": 161.5
+      },
+      "shot_type_percentages": {
+        "close_up": 21.9,
+        "wide_shot": 28.1,
+        "reaction_shot": 50.0
+      },
+      "total_face_detections": 50
+    },
+    "AdxebC7NlzY": {
+      "clip_id": "AdxebC7NlzY",
+      "channel": "ndtv",
+      "event": "Ayodhya Ram Mandir Consecration",
+      "language": "en",
+      "total_duration_sec": 335.0,
+      "total_frames_sampled": 33,
+      "shot_type_counts": {
+        "close_up": 4,
+        "wide_shot": 4,
+        "reaction_shot": 25
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 40.61,
+        "wide_shot": 40.61,
+        "reaction_shot": 253.79
+      },
+      "shot_type_percentages": {
+        "close_up": 12.1,
+        "wide_shot": 12.1,
+        "reaction_shot": 75.8
+      },
+      "total_face_detections": 30
+    },
+    "f3k5JYXlYVs": {
+      "clip_id": "f3k5JYXlYVs",
+      "channel": "indiatoday",
+      "event": "Ayodhya Ram Mandir Consecration",
+      "language": "en",
+      "total_duration_sec": 281.0,
+      "total_frames_sampled": 28,
+      "shot_type_counts": {
+        "close_up": 13,
+        "wide_shot": 11,
+        "reaction_shot": 4
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 130.46,
+        "wide_shot": 110.39,
+        "reaction_shot": 40.14
+      },
+      "shot_type_percentages": {
+        "close_up": 46.4,
+        "wide_shot": 39.3,
+        "reaction_shot": 14.3
+      },
+      "total_face_detections": 41
+    },
+    "KYCLaPPuvg8": {
+      "clip_id": "KYCLaPPuvg8",
+      "channel": "republic_tv",
+      "event": "Ayodhya Ram Mandir Consecration",
+      "language": "en",
+      "total_duration_sec": 263.0,
+      "total_frames_sampled": 26,
+      "shot_type_counts": {
+        "close_up": 7,
+        "wide_shot": 17,
+        "reaction_shot": 2
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 70.81,
+        "wide_shot": 171.96,
+        "reaction_shot": 20.23
+      },
+      "shot_type_percentages": {
+        "close_up": 26.9,
+        "wide_shot": 65.4,
+        "reaction_shot": 7.7
+      },
+      "total_face_detections": 15
+    },
+    "LI0tMLZUeMU": {
+      "clip_id": "LI0tMLZUeMU",
+      "channel": "times_now",
+      "event": "Ayodhya Ram Mandir Consecration",
+      "language": "en",
+      "total_duration_sec": 177.0,
+      "total_frames_sampled": 18,
+      "shot_type_counts": {
+        "close_up": 0,
+        "wide_shot": 18,
+        "reaction_shot": 0
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 0.0,
+        "wide_shot": 177.0,
+        "reaction_shot": 0.0
+      },
+      "shot_type_percentages": {
+        "close_up": 0.0,
+        "wide_shot": 100.0,
+        "reaction_shot": 0.0
+      },
+      "total_face_detections": 1
+    },
+    "V9GgYWZIzaU": {
+      "clip_id": "V9GgYWZIzaU",
+      "channel": "tv9_kannada",
+      "event": "Union Budget",
+      "language": "kn",
+      "total_duration_sec": 593.0,
+      "total_frames_sampled": 59,
+      "shot_type_counts": {
+        "close_up": 55,
+        "wide_shot": 4,
+        "reaction_shot": 0
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 552.8,
+        "wide_shot": 40.2,
+        "reaction_shot": 0.0
+      },
+      "shot_type_percentages": {
+        "close_up": 93.2,
+        "wide_shot": 6.8,
+        "reaction_shot": 0.0
+      },
+      "total_face_detections": 177
+    },
+    "EwC-63nEsFQ": {
+      "clip_id": "EwC-63nEsFQ",
+      "channel": "public_tv",
+      "event": "Union Budget",
+      "language": "kn",
+      "total_duration_sec": 571.0,
+      "total_frames_sampled": 57,
+      "shot_type_counts": {
+        "close_up": 20,
+        "wide_shot": 15,
+        "reaction_shot": 22
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 200.35,
+        "wide_shot": 150.26,
+        "reaction_shot": 220.39
+      },
+      "shot_type_percentages": {
+        "close_up": 35.1,
+        "wide_shot": 26.3,
+        "reaction_shot": 38.6
+      },
+      "total_face_detections": 75
+    },
+    "M8Z6Ky7voV4": {
+      "clip_id": "M8Z6Ky7voV4",
+      "channel": "suvarna_news",
+      "event": "Union Budget",
+      "language": "kn",
+      "total_duration_sec": 202.0,
+      "total_frames_sampled": 20,
+      "shot_type_counts": {
+        "close_up": 4,
+        "wide_shot": 10,
+        "reaction_shot": 6
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 40.4,
+        "wide_shot": 101.0,
+        "reaction_shot": 60.6
+      },
+      "shot_type_percentages": {
+        "close_up": 20.0,
+        "wide_shot": 50.0,
+        "reaction_shot": 30.0
+      },
+      "total_face_detections": 22
+    },
+    "J1-eqbyeGuU": {
+      "clip_id": "J1-eqbyeGuU",
+      "channel": "kasturi_news",
+      "event": "Union Budget",
+      "language": "kn",
+      "total_duration_sec": 404.0,
+      "total_frames_sampled": 40,
+      "shot_type_counts": {
+        "close_up": 33,
+        "wide_shot": 1,
+        "reaction_shot": 6
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 333.3,
+        "wide_shot": 10.1,
+        "reaction_shot": 60.6
+      },
+      "shot_type_percentages": {
+        "close_up": 82.5,
+        "wide_shot": 2.5,
+        "reaction_shot": 15.0
+      },
+      "total_face_detections": 84
+    },
+    "wOwVImRyrTw": {
+      "clip_id": "wOwVImRyrTw",
+      "channel": "tv9_kannada",
+      "event": "Karnataka State Budget",
+      "language": "kn",
+      "total_duration_sec": 319.0,
+      "total_frames_sampled": 32,
+      "shot_type_counts": {
+        "close_up": 2,
+        "wide_shot": 27,
+        "reaction_shot": 3
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 19.94,
+        "wide_shot": 269.16,
+        "reaction_shot": 29.91
+      },
+      "shot_type_percentages": {
+        "close_up": 6.2,
+        "wide_shot": 84.4,
+        "reaction_shot": 9.4
+      },
+      "total_face_detections": 9
+    },
+    "tuAGCuztpR4": {
+      "clip_id": "tuAGCuztpR4",
+      "channel": "public_tv",
+      "event": "Karnataka State Budget",
+      "language": "kn",
+      "total_duration_sec": 468.0,
+      "total_frames_sampled": 47,
+      "shot_type_counts": {
+        "close_up": 2,
+        "wide_shot": 44,
+        "reaction_shot": 1
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 19.91,
+        "wide_shot": 438.13,
+        "reaction_shot": 9.96
+      },
+      "shot_type_percentages": {
+        "close_up": 4.3,
+        "wide_shot": 93.6,
+        "reaction_shot": 2.1
+      },
+      "total_face_detections": 32
+    },
+    "pSU8fRYaZpU": {
+      "clip_id": "pSU8fRYaZpU",
+      "channel": "suvarna_news",
+      "event": "Karnataka State Budget",
+      "language": "kn",
+      "total_duration_sec": 639.0,
+      "total_frames_sampled": 64,
+      "shot_type_counts": {
+        "close_up": 52,
+        "wide_shot": 5,
+        "reaction_shot": 7
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 519.19,
+        "wide_shot": 49.92,
+        "reaction_shot": 69.89
+      },
+      "shot_type_percentages": {
+        "close_up": 81.2,
+        "wide_shot": 7.8,
+        "reaction_shot": 10.9
+      },
+      "total_face_detections": 182
+    },
+    "tHnA96exU0Y": {
+      "clip_id": "tHnA96exU0Y",
+      "channel": "kasturi_news",
+      "event": "Karnataka State Budget",
+      "language": "kn",
+      "total_duration_sec": 411.0,
+      "total_frames_sampled": 41,
+      "shot_type_counts": {
+        "close_up": 5,
+        "wide_shot": 33,
+        "reaction_shot": 3
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 50.12,
+        "wide_shot": 330.8,
+        "reaction_shot": 30.07
+      },
+      "shot_type_percentages": {
+        "close_up": 12.2,
+        "wide_shot": 80.5,
+        "reaction_shot": 7.3
+      },
+      "total_face_detections": 41
+    },
+    "XkVwYaF8Pos": {
+      "clip_id": "XkVwYaF8Pos",
+      "channel": "tv9_kannada",
+      "event": "Cauvery Water Dispute",
+      "language": "kn",
+      "total_duration_sec": 380.0,
+      "total_frames_sampled": 38,
+      "shot_type_counts": {
+        "close_up": 14,
+        "wide_shot": 13,
+        "reaction_shot": 11
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 140.0,
+        "wide_shot": 130.0,
+        "reaction_shot": 110.0
+      },
+      "shot_type_percentages": {
+        "close_up": 36.8,
+        "wide_shot": 34.2,
+        "reaction_shot": 28.9
+      },
+      "total_face_detections": 61
+    },
+    "qmaoFCL4OTw": {
+      "clip_id": "qmaoFCL4OTw",
+      "channel": "public_tv",
+      "event": "Cauvery Water Dispute",
+      "language": "kn",
+      "total_duration_sec": 276.0,
+      "total_frames_sampled": 28,
+      "shot_type_counts": {
+        "close_up": 7,
+        "wide_shot": 16,
+        "reaction_shot": 5
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 69.0,
+        "wide_shot": 157.71,
+        "reaction_shot": 49.29
+      },
+      "shot_type_percentages": {
+        "close_up": 25.0,
+        "wide_shot": 57.1,
+        "reaction_shot": 17.9
+      },
+      "total_face_detections": 24
+    },
+    "G7R3ur_TmyA": {
+      "clip_id": "G7R3ur_TmyA",
+      "channel": "suvarna_news",
+      "event": "Cauvery Water Dispute",
+      "language": "kn",
+      "total_duration_sec": 478.0,
+      "total_frames_sampled": 48,
+      "shot_type_counts": {
+        "close_up": 3,
+        "wide_shot": 34,
+        "reaction_shot": 11
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 29.88,
+        "wide_shot": 338.58,
+        "reaction_shot": 109.54
+      },
+      "shot_type_percentages": {
+        "close_up": 6.2,
+        "wide_shot": 70.8,
+        "reaction_shot": 22.9
+      },
+      "total_face_detections": 26
+    },
+    "s8JWyN54h-Y": {
+      "clip_id": "s8JWyN54h-Y",
+      "channel": "kasturi_news",
+      "event": "Cauvery Water Dispute",
+      "language": "kn",
+      "total_duration_sec": 117.0,
+      "total_frames_sampled": 12,
+      "shot_type_counts": {
+        "close_up": 4,
+        "wide_shot": 6,
+        "reaction_shot": 2
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 39.0,
+        "wide_shot": 58.5,
+        "reaction_shot": 19.5
+      },
+      "shot_type_percentages": {
+        "close_up": 33.3,
+        "wide_shot": 50.0,
+        "reaction_shot": 16.7
+      },
+      "total_face_detections": 13
+    },
+    "mdBPeZL_lj4": {
+      "clip_id": "mdBPeZL_lj4",
+      "channel": "tv9_kannada",
+      "event": "Bengaluru Water Crisis",
+      "language": "kn",
+      "total_duration_sec": 169.0,
+      "total_frames_sampled": 17,
+      "shot_type_counts": {
+        "close_up": 11,
+        "wide_shot": 6,
+        "reaction_shot": 0
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 109.35,
+        "wide_shot": 59.65,
+        "reaction_shot": 0.0
+      },
+      "shot_type_percentages": {
+        "close_up": 64.7,
+        "wide_shot": 35.3,
+        "reaction_shot": 0.0
+      },
+      "total_face_detections": 22
+    },
+    "PKTRDCxAvIg": {
+      "clip_id": "PKTRDCxAvIg",
+      "channel": "public_tv",
+      "event": "Bengaluru Water Crisis",
+      "language": "kn",
+      "total_duration_sec": 213.0,
+      "total_frames_sampled": 21,
+      "shot_type_counts": {
+        "close_up": 4,
+        "wide_shot": 9,
+        "reaction_shot": 8
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 40.57,
+        "wide_shot": 91.29,
+        "reaction_shot": 81.14
+      },
+      "shot_type_percentages": {
+        "close_up": 19.0,
+        "wide_shot": 42.9,
+        "reaction_shot": 38.1
+      },
+      "total_face_detections": 23
+    },
+    "_AVcxWF6rVk": {
+      "clip_id": "_AVcxWF6rVk",
+      "channel": "suvarna_news",
+      "event": "Bengaluru Water Crisis",
+      "language": "kn",
+      "total_duration_sec": 326.0,
+      "total_frames_sampled": 33,
+      "shot_type_counts": {
+        "close_up": 12,
+        "wide_shot": 14,
+        "reaction_shot": 7
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 118.55,
+        "wide_shot": 138.3,
+        "reaction_shot": 69.15
+      },
+      "shot_type_percentages": {
+        "close_up": 36.4,
+        "wide_shot": 42.4,
+        "reaction_shot": 21.2
+      },
+      "total_face_detections": 42
+    },
+    "bAxUx5y5YBo": {
+      "clip_id": "bAxUx5y5YBo",
+      "channel": "kasturi_news",
+      "event": "Bengaluru Water Crisis",
+      "language": "kn",
+      "total_duration_sec": 309.0,
+      "total_frames_sampled": 31,
+      "shot_type_counts": {
+        "close_up": 19,
+        "wide_shot": 11,
+        "reaction_shot": 1
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 189.39,
+        "wide_shot": 109.65,
+        "reaction_shot": 9.97
+      },
+      "shot_type_percentages": {
+        "close_up": 61.3,
+        "wide_shot": 35.5,
+        "reaction_shot": 3.2
+      },
+      "total_face_detections": 41
+    },
+    "SYy2iCWsO0s": {
+      "clip_id": "SYy2iCWsO0s",
+      "channel": "tv9_kannada",
+      "event": "Wayanad Landslide Tragedy",
+      "language": "kn",
+      "total_duration_sec": 316.0,
+      "total_frames_sampled": 32,
+      "shot_type_counts": {
+        "close_up": 5,
+        "wide_shot": 18,
+        "reaction_shot": 9
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 49.38,
+        "wide_shot": 177.75,
+        "reaction_shot": 88.88
+      },
+      "shot_type_percentages": {
+        "close_up": 15.6,
+        "wide_shot": 56.2,
+        "reaction_shot": 28.1
+      },
+      "total_face_detections": 22
+    },
+    "G5NmCun_OAQ": {
+      "clip_id": "G5NmCun_OAQ",
+      "channel": "public_tv",
+      "event": "Wayanad Landslide Tragedy",
+      "language": "kn",
+      "total_duration_sec": 91.0,
+      "total_frames_sampled": 9,
+      "shot_type_counts": {
+        "close_up": 0,
+        "wide_shot": 9,
+        "reaction_shot": 0
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 0.0,
+        "wide_shot": 91.0,
+        "reaction_shot": 0.0
+      },
+      "shot_type_percentages": {
+        "close_up": 0.0,
+        "wide_shot": 100.0,
+        "reaction_shot": 0.0
+      },
+      "total_face_detections": 0
+    },
+    "-wkGHUbt_4s": {
+      "clip_id": "-wkGHUbt_4s",
+      "channel": "suvarna_news",
+      "event": "Wayanad Landslide Tragedy",
+      "language": "kn",
+      "total_duration_sec": 201.0,
+      "total_frames_sampled": 20,
+      "shot_type_counts": {
+        "close_up": 0,
+        "wide_shot": 12,
+        "reaction_shot": 8
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 0.0,
+        "wide_shot": 120.6,
+        "reaction_shot": 80.4
+      },
+      "shot_type_percentages": {
+        "close_up": 0.0,
+        "wide_shot": 60.0,
+        "reaction_shot": 40.0
+      },
+      "total_face_detections": 14
+    },
+    "8c6mT96WcVY": {
+      "clip_id": "8c6mT96WcVY",
+      "channel": "kasturi_news",
+      "event": "Wayanad Landslide Tragedy",
+      "language": "kn",
+      "total_duration_sec": 139.0,
+      "total_frames_sampled": 14,
+      "shot_type_counts": {
+        "close_up": 1,
+        "wide_shot": 9,
+        "reaction_shot": 4
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 9.93,
+        "wide_shot": 89.36,
+        "reaction_shot": 39.71
+      },
+      "shot_type_percentages": {
+        "close_up": 7.1,
+        "wide_shot": 64.3,
+        "reaction_shot": 28.6
+      },
+      "total_face_detections": 7
+    },
+    "wc2BY6lFK68": {
+      "clip_id": "wc2BY6lFK68",
+      "channel": "tv9_kannada",
+      "event": "NEET UG Exam Controversy",
+      "language": "kn",
+      "total_duration_sec": 94.0,
+      "total_frames_sampled": 9,
+      "shot_type_counts": {
+        "close_up": 5,
+        "wide_shot": 1,
+        "reaction_shot": 3
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 52.22,
+        "wide_shot": 10.44,
+        "reaction_shot": 31.33
+      },
+      "shot_type_percentages": {
+        "close_up": 55.6,
+        "wide_shot": 11.1,
+        "reaction_shot": 33.3
+      },
+      "total_face_detections": 20
+    },
+    "KU6JgogErzM": {
+      "clip_id": "KU6JgogErzM",
+      "channel": "public_tv",
+      "event": "NEET UG Exam Controversy",
+      "language": "kn",
+      "total_duration_sec": 449.0,
+      "total_frames_sampled": 45,
+      "shot_type_counts": {
+        "close_up": 4,
+        "wide_shot": 8,
+        "reaction_shot": 33
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 39.91,
+        "wide_shot": 79.82,
+        "reaction_shot": 329.27
+      },
+      "shot_type_percentages": {
+        "close_up": 8.9,
+        "wide_shot": 17.8,
+        "reaction_shot": 73.3
+      },
+      "total_face_detections": 93
+    },
+    "g42EFTgNSos": {
+      "clip_id": "g42EFTgNSos",
+      "channel": "suvarna_news",
+      "event": "NEET UG Exam Controversy",
+      "language": "kn",
+      "total_duration_sec": 211.0,
+      "total_frames_sampled": 21,
+      "shot_type_counts": {
+        "close_up": 0,
+        "wide_shot": 13,
+        "reaction_shot": 8
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 0.0,
+        "wide_shot": 130.62,
+        "reaction_shot": 80.38
+      },
+      "shot_type_percentages": {
+        "close_up": 0.0,
+        "wide_shot": 61.9,
+        "reaction_shot": 38.1
+      },
+      "total_face_detections": 22
+    },
+    "U8WRRSOdAdE": {
+      "clip_id": "U8WRRSOdAdE",
+      "channel": "kasturi_news",
+      "event": "NEET UG Exam Controversy",
+      "language": "kn",
+      "total_duration_sec": 435.0,
+      "total_frames_sampled": 43,
+      "shot_type_counts": {
+        "close_up": 42,
+        "wide_shot": 1,
+        "reaction_shot": 0
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 424.88,
+        "wide_shot": 10.12,
+        "reaction_shot": 0.0
+      },
+      "shot_type_percentages": {
+        "close_up": 97.7,
+        "wide_shot": 2.3,
+        "reaction_shot": 0.0
+      },
+      "total_face_detections": 71
+    },
+    "dEvUrNfw1uc": {
+      "clip_id": "dEvUrNfw1uc",
+      "channel": "tv9_kannada",
+      "event": "Chandrayaan-3 Lunar Mission",
+      "language": "kn",
+      "total_duration_sec": 632.0,
+      "total_frames_sampled": 63,
+      "shot_type_counts": {
+        "close_up": 39,
+        "wide_shot": 22,
+        "reaction_shot": 2
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 391.24,
+        "wide_shot": 220.7,
+        "reaction_shot": 20.06
+      },
+      "shot_type_percentages": {
+        "close_up": 61.9,
+        "wide_shot": 34.9,
+        "reaction_shot": 3.2
+      },
+      "total_face_detections": 102
+    },
+    "7rXZnuiw1uM": {
+      "clip_id": "7rXZnuiw1uM",
+      "channel": "public_tv",
+      "event": "Chandrayaan-3 Lunar Mission",
+      "language": "kn",
+      "total_duration_sec": 224.0,
+      "total_frames_sampled": 22,
+      "shot_type_counts": {
+        "close_up": 7,
+        "wide_shot": 14,
+        "reaction_shot": 1
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 71.27,
+        "wide_shot": 142.55,
+        "reaction_shot": 10.18
+      },
+      "shot_type_percentages": {
+        "close_up": 31.8,
+        "wide_shot": 63.6,
+        "reaction_shot": 4.5
+      },
+      "total_face_detections": 9
+    },
+    "0m5nLicHBQI": {
+      "clip_id": "0m5nLicHBQI",
+      "channel": "suvarna_news",
+      "event": "Chandrayaan-3 Lunar Mission",
+      "language": "kn",
+      "total_duration_sec": 712.0,
+      "total_frames_sampled": 71,
+      "shot_type_counts": {
+        "close_up": 34,
+        "wide_shot": 27,
+        "reaction_shot": 10
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 340.96,
+        "wide_shot": 270.76,
+        "reaction_shot": 100.28
+      },
+      "shot_type_percentages": {
+        "close_up": 47.9,
+        "wide_shot": 38.0,
+        "reaction_shot": 14.1
+      },
+      "total_face_detections": 61
+    },
+    "YXlS8e6CEQA": {
+      "clip_id": "YXlS8e6CEQA",
+      "channel": "kasturi_news",
+      "event": "Chandrayaan-3 Lunar Mission",
+      "language": "kn",
+      "total_duration_sec": 698.0,
+      "total_frames_sampled": 70,
+      "shot_type_counts": {
+        "close_up": 17,
+        "wide_shot": 46,
+        "reaction_shot": 7
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 169.51,
+        "wide_shot": 458.69,
+        "reaction_shot": 69.8
+      },
+      "shot_type_percentages": {
+        "close_up": 24.3,
+        "wide_shot": 65.7,
+        "reaction_shot": 10.0
+      },
+      "total_face_detections": 39
+    },
+    "Dbtf-G2Z_gw": {
+      "clip_id": "Dbtf-G2Z_gw",
+      "channel": "tv9_kannada",
+      "event": "Karnataka Guarantees Scheme",
+      "language": "kn",
+      "total_duration_sec": 109.0,
+      "total_frames_sampled": 11,
+      "shot_type_counts": {
+        "close_up": 0,
+        "wide_shot": 10,
+        "reaction_shot": 1
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 0.0,
+        "wide_shot": 99.09,
+        "reaction_shot": 9.91
+      },
+      "shot_type_percentages": {
+        "close_up": 0.0,
+        "wide_shot": 90.9,
+        "reaction_shot": 9.1
+      },
+      "total_face_detections": 4
+    },
+    "tuwy4g6uHl4": {
+      "clip_id": "tuwy4g6uHl4",
+      "channel": "public_tv",
+      "event": "Karnataka Guarantees Scheme",
+      "language": "kn",
+      "total_duration_sec": 580.0,
+      "total_frames_sampled": 58,
+      "shot_type_counts": {
+        "close_up": 8,
+        "wide_shot": 42,
+        "reaction_shot": 8
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 80.0,
+        "wide_shot": 420.0,
+        "reaction_shot": 80.0
+      },
+      "shot_type_percentages": {
+        "close_up": 13.8,
+        "wide_shot": 72.4,
+        "reaction_shot": 13.8
+      },
+      "total_face_detections": 33
+    },
+    "tjx7UH0LtrQ": {
+      "clip_id": "tjx7UH0LtrQ",
+      "channel": "suvarna_news",
+      "event": "Karnataka Guarantees Scheme",
+      "language": "kn",
+      "total_duration_sec": 487.0,
+      "total_frames_sampled": 49,
+      "shot_type_counts": {
+        "close_up": 27,
+        "wide_shot": 9,
+        "reaction_shot": 13
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 268.35,
+        "wide_shot": 89.45,
+        "reaction_shot": 129.2
+      },
+      "shot_type_percentages": {
+        "close_up": 55.1,
+        "wide_shot": 18.4,
+        "reaction_shot": 26.5
+      },
+      "total_face_detections": 121
+    },
+    "ywU1qOnmJL8": {
+      "clip_id": "ywU1qOnmJL8",
+      "channel": "kasturi_news",
+      "event": "Karnataka Guarantees Scheme",
+      "language": "kn",
+      "total_duration_sec": 524.0,
+      "total_frames_sampled": 52,
+      "shot_type_counts": {
+        "close_up": 9,
+        "wide_shot": 33,
+        "reaction_shot": 10
+      },
+      "airtime_breakdown_sec": {
+        "close_up": 90.69,
+        "wide_shot": 332.54,
+        "reaction_shot": 100.77
+      },
+      "shot_type_percentages": {
+        "close_up": 17.3,
+        "wide_shot": 63.5,
+        "reaction_shot": 19.2
+      },
+      "total_face_detections": 26
+    }
+  }
+}

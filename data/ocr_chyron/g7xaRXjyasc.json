@@ -1,0 +1,33 @@
+{
+  "clip_id": "g7xaRXjyasc",
+  "language": "en",
+  "total_ticker_frames": 20,
+  "total_detected_entries": 4,
+  "full_chyron_text": "LIVE | FINANCE MINISTER PRESENTS BUDGET \nBUDGET BOOSTER SHOT FOR 2022 \nNEW DIGITAL CURRENCY SOON \nBUD",
+  "ticker_timeline": [
+    {
+      "crop_id": "crop_0001",
+      "timestamp_sec": 10.0,
+      "text": "LIVE | FINANCE MINISTER PRESENTS BUDGET",
+      "confidence": 0.83
+    },
+    {
+      "crop_id": "crop_0008",
+      "timestamp_sec": 80.0,
+      "text": "BUDGET BOOSTER SHOT FOR 2022",
+      "confidence": 0.87
+    },
+    {
+      "crop_id": "crop_0013",
+      "timestamp_sec": 130.0,
+      "text": "NEW DIGITAL CURRENCY SOON",
+      "confidence": 0.82
+    },
+    {
+      "crop_id": "crop_0018",
+      "timestamp_sec": 180.0,
+      "text": "BUD",
+      "confidence": 1.0
+    }
+  ]
+}

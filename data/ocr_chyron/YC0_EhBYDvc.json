@@ -1,0 +1,40 @@
+{
+  "clip_id": "YC0_EhBYDvc",
+  "language": "en",
+  "total_ticker_frames": 16,
+  "total_sampled_frames": 10,
+  "total_detected_entries": 5,
+  "full_chyron_text": "SUPPLY CUT TOmORROW AMID WATER TANKER PRICE \nBENGALURU TO FACE 24-HOUR WATER SUPPLY CUT \nAREAS OF GREATER BENGALURU AFFECTED \nKAVITHA | NOW_WITH RS 4000 TO SAVE | CANT AFFORD | AREAS OF GREATER BENGALURU AFFECTED \ndK SHIVAKUMAR KARNATAKA DEPUTY CM | BENGALURU To FACE 24-HOUR WATER SUPPLY CUT",
+  "ticker_timeline": [
+    {
+      "crop_id": "crop_0001",
+      "timestamp_sec": 10.0,
+      "text": "SUPPLY CUT TOmORROW AMID WATER TANKER PRICE",
+      "confidence": 0.57
+    },
+    {
+      "crop_id": "crop_0002",
+      "timestamp_sec": 20.0,
+      "text": "BENGALURU TO FACE 24-HOUR WATER SUPPLY CUT",
+      "confidence": 0.86
+    },
+    {
+      "crop_id": "crop_0004",
+      "timestamp_sec": 40.0,
+      "text": "AREAS OF GREATER BENGALURU AFFECTED",
+      "confidence": 0.66
+    },
+    {
+      "crop_id": "crop_0005",
+      "timestamp_sec": 50.0,
+      "text": "KAVITHA | NOW_WITH RS 4000 TO SAVE | CANT AFFORD | AREAS OF GREATER BENGALURU AFFECTED",
+      "confidence": 0.75
+    },
+    {
+      "crop_id": "crop_0013",
+      "timestamp_sec": 130.0,
+      "text": "dK SHIVAKUMAR KARNATAKA DEPUTY CM | BENGALURU To FACE 24-HOUR WATER SUPPLY CUT",
+      "confidence": 0.6
+    }
+  ]
+}

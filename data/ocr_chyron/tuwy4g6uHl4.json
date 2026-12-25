@@ -1,0 +1,34 @@
+{
+  "clip_id": "tuwy4g6uHl4",
+  "language": "kn",
+  "total_ticker_frames": 58,
+  "total_sampled_frames": 10,
+  "total_detected_entries": 4,
+  "full_chyron_text": "youtube comlpublictvnews | facebook comlpublictv \nyoutube comlpublictvnews | facebook compublictv \nyoutube comlpublictvnews | facebook com publictv \nyoutube.comlpublictvnews",
+  "ticker_timeline": [
+    {
+      "crop_id": "crop_0001",
+      "timestamp_sec": 10.0,
+      "text": "youtube comlpublictvnews | facebook comlpublictv",
+      "confidence": 0.63
+    },
+    {
+      "crop_id": "crop_0018",
+      "timestamp_sec": 180.0,
+      "text": "youtube comlpublictvnews | facebook compublictv",
+      "confidence": 0.68
+    },
+    {
+      "crop_id": "crop_0024",
+      "timestamp_sec": 240.0,
+      "text": "youtube comlpublictvnews | facebook com publictv",
+      "confidence": 0.71
+    },
+    {
+      "crop_id": "crop_0030",
+      "timestamp_sec": 300.0,
+      "text": "youtube.comlpublictvnews",
+      "confidence": 0.75
+    }
+  ]
+}

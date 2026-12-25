@@ -1,0 +1,22 @@
+{
+  "clip_id": "PWRnyWtYENw",
+  "language": "en",
+  "total_ticker_frames": 9,
+  "total_sampled_frames": 9,
+  "total_detected_entries": 2,
+  "full_chyron_text": "SOMAN \nDEEPAK BOPANNA",
+  "ticker_timeline": [
+    {
+      "crop_id": "crop_0001",
+      "timestamp_sec": 10.0,
+      "text": "SOMAN",
+      "confidence": 0.35
+    },
+    {
+      "crop_id": "crop_0004",
+      "timestamp_sec": 40.0,
+      "text": "DEEPAK BOPANNA",
+      "confidence": 0.74
+    }
+  ]
+}

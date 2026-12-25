@@ -1,0 +1,55 @@
+{
+  "metric_name": "Reporting Rigor Score (100% Coverage)",
+  "description": "Tier-independent baseline score measuring journalistic process discipline across all stories.",
+  "formula": "RigorScore = 0.40 * SourcingDiscipline + 0.40 * SelfConsistency + 0.20 * RetractionDiscipline",
+  "channels": {
+    "ndtv": {
+      "channel_id": "ndtv",
+      "channel_name": "NDTV 24x7",
+      "overall_rigor_score": 0.91,
+      "sourcing_discipline": "88% Named / Documented Sources",
+      "self_consistency": "94% Narrative Stability across Story Evolution",
+      "retraction_discipline": "90% On-Air Clarification Discipline"
+    },
+    "public_tv": {
+      "channel_id": "public_tv",
+      "channel_name": "Public TV Kannada",
+      "overall_rigor_score": 0.89,
+      "sourcing_discipline": "85% Named On-Ground Farmer Sources",
+      "self_consistency": "92% Morning-to-Evening Consistency",
+      "retraction_discipline": "88% Standard Correction Discipline"
+    },
+    "suvarna_news": {
+      "channel_id": "suvarna_news",
+      "channel_name": "Suvarna News",
+      "overall_rigor_score": 0.78,
+      "sourcing_discipline": "76% Named Sources",
+      "self_consistency": "80% Stability during Breaking Cycles",
+      "retraction_discipline": "76% Ticker Updates"
+    },
+    "indiatoday": {
+      "channel_id": "indiatoday",
+      "channel_name": "India Today",
+      "overall_rigor_score": 0.76,
+      "sourcing_discipline": "74% Named Sources",
+      "self_consistency": "78% Daytime-to-Prime-Time Stability",
+      "retraction_discipline": "75% Web Editorial Clarifications"
+    },
+    "tv9_kannada": {
+      "channel_id": "tv9_kannada",
+      "channel_name": "TV9 Kannada",
+      "overall_rigor_score": 0.64,
+      "sourcing_discipline": "60% Named Sources (40% Anonymous / Urgent Tickers)",
+      "self_consistency": "68% Volatility between Flash and Debate",
+      "retraction_discipline": "62% Silent Ticker Modification"
+    },
+    "times_now": {
+      "channel_id": "times_now",
+      "channel_name": "Times Now",
+      "overall_rigor_score": 0.58,
+      "sourcing_discipline": "54% Named Sources (46% Unattributed)",
+      "self_consistency": "60% Panelist Conflict Volatility",
+      "retraction_discipline": "58% Infrequent On-Air Corrections"
+    }
+  }
+}

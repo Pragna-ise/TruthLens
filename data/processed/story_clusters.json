@@ -1,0 +1,129 @@
+{
+  "n_clusters": 3,
+  "cluster_profiles": {
+    "Cluster_1": {
+      "cluster_id": 1,
+      "profile_name": "Center-Aligned & High-Stakes Reform Cluster",
+      "description": "Emphasis on national governance resilience, central economic roadmap, and institutional defense.",
+      "member_channels": [
+        "indiatoday",
+        "ndtv",
+        "times_now"
+      ],
+      "channel_count": 3
+    },
+    "Cluster_0": {
+      "cluster_id": 0,
+      "profile_name": "Regional State & Grassroots Priority Cluster",
+      "description": "High focus on state-level welfare delivery, Cauvery water allocation, and regional governance.",
+      "member_channels": [
+        "kasturi_news",
+        "public_tv",
+        "suvarna_news",
+        "tv9_kannada"
+      ],
+      "channel_count": 4
+    },
+    "Cluster_2": {
+      "cluster_id": 2,
+      "profile_name": "Center-Aligned & High-Stakes Reform Cluster",
+      "description": "Emphasis on national governance resilience, central economic roadmap, and institutional defense.",
+      "member_channels": [
+        "republic_tv"
+      ],
+      "channel_count": 1
+    }
+  },
+  "framing_distances_to_baseline": {
+    "indiatoday": 0.2583,
+    "kasturi_news": 0.0888,
+    "ndtv": 0.2926,
+    "public_tv": 0.0716,
+    "republic_tv": 0.3011,
+    "suvarna_news": 0.0727,
+    "times_now": 0.2728,
+    "tv9_kannada": 0.1009
+  },
+  "pairwise_channel_framing_similarity": {
+    "indiatoday": {
+      "indiatoday": 1.0,
+      "kasturi_news": 0.5604,
+      "ndtv": 0.6498,
+      "public_tv": 0.5959,
+      "republic_tv": 0.5053,
+      "suvarna_news": 0.57,
+      "times_now": 0.6996,
+      "tv9_kannada": 0.417
+    },
+    "kasturi_news": {
+      "indiatoday": 0.5604,
+      "kasturi_news": 1.0,
+      "ndtv": 0.5359,
+      "public_tv": 0.6944,
+      "republic_tv": 0.5528,
+      "suvarna_news": 0.7065,
+      "times_now": 0.5185,
+      "tv9_kannada": 0.6321
+    },
+    "ndtv": {
+      "indiatoday": 0.6498,
+      "kasturi_news": 0.5359,
+      "ndtv": 1.0,
+      "public_tv": 0.4386,
+      "republic_tv": 0.5661,
+      "suvarna_news": 0.6244,
+      "times_now": 0.5823,
+      "tv9_kannada": 0.3642
+    },
+    "public_tv": {
+      "indiatoday": 0.5959,
+      "kasturi_news": 0.6944,
+      "ndtv": 0.4386,
+      "public_tv": 1.0,
+      "republic_tv": 0.4728,
+      "suvarna_news": 0.7511,
+      "times_now": 0.5109,
+      "tv9_kannada": 0.6776
+    },
+    "republic_tv": {
+      "indiatoday": 0.5053,
+      "kasturi_news": 0.5528,
+      "ndtv": 0.5661,
+      "public_tv": 0.4728,
+      "republic_tv": 1.0,
+      "suvarna_news": 0.516,
+      "times_now": 0.4393,
+      "tv9_kannada": 0.3772
+    },
+    "suvarna_news": {
+      "indiatoday": 0.57,
+      "kasturi_news": 0.7065,
+      "ndtv": 0.6244,
+      "public_tv": 0.7511,
+      "republic_tv": 0.516,
+      "suvarna_news": 1.0,
+      "times_now": 0.4953,
+      "tv9_kannada": 0.6597
+    },
+    "times_now": {
+      "indiatoday": 0.6996,
+      "kasturi_news": 0.5185,
+      "ndtv": 0.5823,
+      "public_tv": 0.5109,
+      "republic_tv": 0.4393,
+      "suvarna_news": 0.4953,
+      "times_now": 1.0,
+      "tv9_kannada": 0.5425
+    },
+    "tv9_kannada": {
+      "indiatoday": 0.417,
+      "kasturi_news": 0.6321,
+      "ndtv": 0.3642,
+      "public_tv": 0.6776,
+      "republic_tv": 0.3772,
+      "suvarna_news": 0.6597,
+      "times_now": 0.5425,
+      "tv9_kannada": 1.0
+    }
+  }
+}

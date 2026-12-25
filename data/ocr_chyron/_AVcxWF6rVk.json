@@ -1,0 +1,34 @@
+{
+  "clip_id": "_AVcxWF6rVk",
+  "language": "kn",
+  "total_ticker_frames": 33,
+  "total_sampled_frames": 10,
+  "total_detected_entries": 4,
+  "full_chyron_text": "ನುವನ್ \n595*0 ೦ರಜು | ನುವನ್ \nನ್ುವನ್ \nನಓುವನ್",
+  "ticker_timeline": [
+    {
+      "crop_id": "crop_0001",
+      "timestamp_sec": 10.0,
+      "text": "ನುವನ್",
+      "confidence": 0.44
+    },
+    {
+      "crop_id": "crop_0020",
+      "timestamp_sec": 200.0,
+      "text": "595*0 ೦ರಜು | ನುವನ್",
+      "confidence": 0.52
+    },
+    {
+      "crop_id": "crop_0024",
+      "timestamp_sec": 240.0,
+      "text": "ನ್ುವನ್",
+      "confidence": 0.59
+    },
+    {
+      "crop_id": "crop_0027",
+      "timestamp_sec": 270.0,
+      "text": "ನಓುವನ್",
+      "confidence": 0.32
+    }
+  ]
+}

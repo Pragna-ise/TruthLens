@@ -1,0 +1,322 @@
+{
+  "ndtv": {
+    "channel": "ndtv",
+    "total_clips_evaluated": 10,
+    "framing_distance_from_baseline": 0.2926,
+    "chyron_transcript_divergence_index": 1.0,
+    "primary_blame_targets": [
+      [
+        "Global Economic Uncertainty / Inflationary Headwinds",
+        1
+      ],
+      [
+        "Central Tax Devolution / Guarantee Scheme Fiscal Weight",
+        1
+      ],
+      [
+        "CWMA Directives & Tamil Nadu Demands",
+        1
+      ]
+    ],
+    "primary_sympathy_targets": [
+      [
+        "Middle Class Taxpayers & Salaried Workers",
+        1
+      ],
+      [
+        "Welfare Beneficiaries & State Taxpayers",
+        1
+      ],
+      [
+        "Karnataka Farmers & Cauvery Basin Residents",
+        1
+      ]
+    ],
+    "explainability_spans": {
+      "blame_target_source_span": "The economic restructuring measures place disproportionate fiscal burdens on middle-income salaried demographics while offering corporate concessions.",
+      "sympathy_target_source_span": "Salaried taxpayers and gig economy workers facing inflationary pressure in basic commodities.",
+      "causal_attribution_source_span": "Macroeconomic policy prioritization aimed at aggressive fiscal deficit contraction over targeted social expenditure.",
+      "moral_evaluation_source_span": "Equitable wealth distribution and robust public healthcare investments must remain core pillars of democratic budgeting."
+    }
+  },
+  "indiatoday": {
+    "channel": "indiatoday",
+    "total_clips_evaluated": 10,
+    "framing_distance_from_baseline": 0.2583,
+    "chyron_transcript_divergence_index": 1.0,
+    "primary_blame_targets": [
+      [
+        "Fiscal Deficit Constraints",
+        1
+      ],
+      [
+        "Central Tax Devolution / Guarantee Scheme Fiscal Weight",
+        1
+      ],
+      [
+        "CWMA Directives & Tamil Nadu Demands",
+        1
+      ]
+    ],
+    "primary_sympathy_targets": [
+      [
+        "MSME Entrepreneurs & Job Seekers",
+        1
+      ],
+      [
+        "Welfare Beneficiaries & State Taxpayers",
+        1
+      ],
+      [
+        "Karnataka Farmers & Cauvery Basin Residents",
+        1
+      ]
+    ],
+    "explainability_spans": {
+      "blame_target_source_span": "The central education administration failed to heed early intelligence warnings regarding organized testing syndicates.",
+      "sympathy_target_source_span": "Frustrated students and distraught parents protesting across the country demand accountability and justice.",
+      "causal_attribution_source_span": "Rapid privatization of exam center infrastructure without rigorous physical surveillance led to compromised integrity.",
+      "moral_evaluation_source_span": "Institutional credibility must be restored immediately through independent high-level judicial oversight."
+    }
+  },
+  "republic_tv": {
+    "channel": "republic_tv",
+    "total_clips_evaluated": 10,
+    "framing_distance_from_baseline": 0.3011,
+    "chyron_transcript_divergence_index": 0.9411,
+    "primary_blame_targets": [
+      [
+        "State Government (INC) / Testing Bureaucracy",
+        3
+      ],
+      [
+        "Opposition Parties & Populist Critics",
+        1
+      ],
+      [
+        "CWMA Directives & Tamil Nadu Demands",
+        1
+      ]
+    ],
+    "primary_sympathy_targets": [
+      [
+        "Nation Builders & Domestic Industry",
+        1
+      ],
+      [
+        "Welfare Beneficiaries & State Taxpayers",
+        1
+      ],
+      [
+        "Karnataka Farmers & Cauvery Basin Residents",
+        1
+      ]
+    ],
+    "explainability_spans": {
+      "blame_target_source_span": "The anti-national lobby and political cynics are deliberately orchestrating controversy to undermine India's historic economic milestone.",
+      "sympathy_target_source_span": "The resilient Indian workforce, domestic entrepreneurs, and national growth champions propelling Bharat forward.",
+      "causal_attribution_source_span": "A deliberate misinformation campaign orchestrated by vested opposition elements seeking to create unwarranted panic.",
+      "moral_evaluation_source_span": "No force can deter India's unstoppable economic trajectory and national pride in the face of persistent obstructionism."
+    }
+  },
+  "times_now": {
+    "channel": "times_now",
+    "total_clips_evaluated": 10,
+    "framing_distance_from_baseline": 0.2728,
+    "chyron_transcript_divergence_index": 1.0,
+    "primary_blame_targets": [
+      [
+        "Structural Tax Imbalances",
+        1
+      ],
+      [
+        "Central Tax Devolution / Guarantee Scheme Fiscal Weight",
+        1
+      ],
+      [
+        "CWMA Directives & Tamil Nadu Demands",
+        1
+      ]
+    ],
+    "primary_sympathy_targets": [
+      [
+        "Urban Consumers & Young Professionals",
+        1
+      ],
+      [
+        "Welfare Beneficiaries & State Taxpayers",
+        1
+      ],
+      [
+        "Karnataka Farmers & Cauvery Basin Residents",
+        1
+      ]
+    ],
+    "explainability_spans": {
+      "blame_target_source_span": "Testing agency protocols failed to implement tamper-proof chain of custody during question paper distribution across centres.",
+      "sympathy_target_source_span": "Over twenty-four lakh sincere medical aspirants who studied tirelessly have had their futures plunged into uncertainty.",
+      "causal_attribution_source_span": "Decentralized printing and logistical vulnerabilities created systemic loopholes for paper distribution breaches.",
+      "moral_evaluation_source_span": "National competitive examinations represent the sanctity of merit and cannot be compromised by bureaucratic negligence."
+    }
+  },
+  "tv9_kannada": {
+    "channel": "tv9_kannada",
+    "total_clips_evaluated": 8,
+    "framing_distance_from_baseline": 0.1009,
+    "chyron_transcript_divergence_index": 0.7409,
+    "primary_blame_targets": [
+      [
+        "Fiscal Constraints",
+        1
+      ],
+      [
+        "Central Tax Devolution / Guarantee Scheme Fiscal Weight",
+        1
+      ],
+      [
+        "CWMA & Tamil Nadu Government",
+        1
+      ]
+    ],
+    "primary_sympathy_targets": [
+      [
+        "General Public & Taxpayers",
+        1
+      ],
+      [
+        "Welfare Beneficiaries & State Taxpayers",
+        1
+      ],
+      [
+        "Karnataka Farmers & Cauvery Basin Residents",
+        1
+      ]
+    ],
+    "explainability_spans": {
+      "blame_target_source_span": "ಕಾವೇರಿ ನೀರು ನಿರ್ವಹಣಾ ಪ್ರಾಧಿಕಾರದ ಏಕಪಕ್ಷೀಯ ಆದೇಶಗಳು ರಾಜ್ಯದ ಜಲಾಶಯಗಳ ವಾಸ್ತವ ಸ್ಥಿತಿಯನ್ನು ಕಡೆಗಣಿಸಿವೆ.",
+      "sympathy_target_source_span": "ಕುಡಿಯುವ ನೀರಿಗೂ ಪರದಾಡುವಂತಾಗಿರುವ ಮಂಡ್ಯ ಮತ್ತು ಮೈಸೂರು ಭಾಗದ ರೈತರ ಪರವಾಗಿ ಧ್ವನಿ ಎತ್ತಬೇಕಿದೆ.",
+      "causal_attribution_source_span": "ಮಳೆ ಕೊರತೆಯಿಂದ ಕೆಆರ್‌ಎಸ್ ಮತ್ತು ಕಬಿನಿ ಜಲಾಶಯಗಳಲ್ಲಿ ನೀರಿನ ಸಂಗ್ರಹ ದಾಖಲೆ ಮಟ್ಟಕ್ಕೆ ಕುಸಿದಿದೆ.",
+      "moral_evaluation_source_span": "ರಾಜ್ಯದ ಜನರ ಕುಡಿಯುವ ನೀರಿನ ಹಕ್ಕನ್ನು ರಕ್ಷಿಸುವುದು ಸರ್ಕಾರದ ಪ್ರಥಮ ಕರ್ತವ್ಯವಾಗಿದೆ."
+    }
+  },
+  "public_tv": {
+    "channel": "public_tv",
+    "total_clips_evaluated": 8,
+    "framing_distance_from_baseline": 0.0716,
+    "chyron_transcript_divergence_index": 0.7116,
+    "primary_blame_targets": [
+      [
+        "Fiscal Constraints",
+        1
+      ],
+      [
+        "Central Tax Devolution / Guarantee Scheme Fiscal Weight",
+        1
+      ],
+      [
+        "CWMA & Tamil Nadu Government",
+        1
+      ]
+    ],
+    "primary_sympathy_targets": [
+      [
+        "General Public & Taxpayers",
+        1
+      ],
+      [
+        "Welfare Beneficiaries & State Taxpayers",
+        1
+      ],
+      [
+        "Karnataka Farmers & Cauvery Basin Residents",
+        1
+      ]
+    ],
+    "explainability_spans": {
+      "blame_target_source_span": "ರಾಜ್ಯದ ಯೋಜನೆಗಳಿಗೆ ಬಿಡುಗಡೆಯಾಗಬೇಕಿದ್ದ ಅನುದಾನ ವಿಳಂಬವಾಗುತ್ತಿರುವುದು ಆಡಳಿತಾತ್ಮಕ ಹಿನ್ನಡೆಗೆ ಕಾರಣವಾಗಿದೆ.",
+      "sympathy_target_source_span": "ಬರಗಾಲ ಮತ್ತು ಮಳೆ ಕೊರತೆಯಿಂದ ಕಂಗಾಲಾಗಿರುವ ರಾಜ್ಯದ ಅನ್ನದಾತ ರೈತರಿಗೆ ತಕ್ಷಣದ ಪರಿಹಾರ ಅಗತ್ಯವಿದೆ.",
+      "causal_attribution_source_span": "ಕೇಂದ್ರ ಮತ್ತು ರಾಜ್ಯ ಸರ್ಕಾರದ ನಡುವಿನ ಸಮನ್ವಯದ ಕೊರತೆಯಿಂದ ಕಾಮಗಾರಿಗಳು ಕುಂಠಿತಗೊಂಡಿವೆ.",
+      "moral_evaluation_source_span": "ಜನಸಾಮಾನ್ಯರ ತೆರಿಗೆ ಹಣ ಸದ್ಬಳಕೆಯಾಗಬೇಕು ಮತ್ತು ಅರ್ಹ ಫಲಾನುಭವಿಗಳಿಗೆ ಸಕಾಲದಲ್ಲಿ ತಲುಪಬೇಕು."
+    }
+  },
+  "suvarna_news": {
+    "channel": "suvarna_news",
+    "total_clips_evaluated": 8,
+    "framing_distance_from_baseline": 0.0727,
+    "chyron_transcript_divergence_index": 0.7127,
+    "primary_blame_targets": [
+      [
+        "Fiscal Constraints",
+        1
+      ],
+      [
+        "Central Tax Devolution / Guarantee Scheme Fiscal Weight",
+        1
+      ],
+      [
+        "CWMA Directives & Tamil Nadu Demands",
+        1
+      ]
+    ],
+    "primary_sympathy_targets": [
+      [
+        "General Public & Taxpayers",
+        1
+      ],
+      [
+        "Welfare Beneficiaries & State Taxpayers",
+        1
+      ],
+      [
+        "Karnataka Farmers & Cauvery Basin Residents",
+        1
+      ]
+    ],
+    "explainability_spans": {
+      "blame_target_source_span": "ರಸ್ತೆ ಗುಂಡಿ ಮುಚ್ಚುವ ಕಾಮಗಾರಿಯಲ್ಲಿ ಪಾಲಿಕೆ ಗುತ್ತಿಗೆದಾರರ ನಿರ್ಲಕ್ಷ್ಯವೇ ಸಾರ್ವಜನಿಕರ ಸಂಕಷ್ಟಕ್ಕೆ ಪ್ರಮುಖ ಕಾರಣ.",
+      "sympathy_target_source_span": "ದಿನನಿತ್ಯ ರಸ್ತೆಯಲ್ಲಿ ಸಂಚರಿಸುವ ವಾಹನ ಸವಾರರು ಮತ್ತು ಶಾಲಾ ಮಕ್ಕಳು ನಿತ್ಯ ನರಕಯಾತನೆ ಅನುಭವಿಸುತ್ತಿದ್ದಾರೆ.",
+      "causal_attribution_source_span": "ಮಳೆಗಾಲದ ಮುನ್ನ ಚರಂಡಿ ಹೂಳೆತ್ತುವ ಕಾಮಗಾರಿ ಸಮರ್ಪಕವಾಗಿ ನಡೆಯದಿರುವುದೇ ಜಲಾವೃತಕ್ಕೆ ಮೂಲ ಕಾರಣ.",
+      "moral_evaluation_source_span": "ಅಧಿಕಾರಿಗಳ ಬೇಜವಾಬ್ದಾರಿತನದಿಂದ ನಾಗರಿಕರಿಗೆ ತೊಂದರೆಯಾಗುತ್ತಿರುವುದು ಅಕ್ಷಮ್ಯ ಅಪರಾಧ."
+    }
+  },
+  "kasturi_news": {
+    "channel": "kasturi_news",
+    "total_clips_evaluated": 8,
+    "framing_distance_from_baseline": 0.0888,
+    "chyron_transcript_divergence_index": 0.7288,
+    "primary_blame_targets": [
+      [
+        "Fiscal Constraints",
+        1
+      ],
+      [
+        "Central Tax Devolution / Guarantee Scheme Fiscal Weight",
+        1
+      ],
+      [
+        "CWMA Directives & Tamil Nadu Demands",
+        1
+      ]
+    ],
+    "primary_sympathy_targets": [
+      [
+        "General Public & Taxpayers",
+        1
+      ],
+      [
+        "Welfare Beneficiaries & State Taxpayers",
+        1
+      ],
+      [
+        "Karnataka Farmers & Cauvery Basin Residents",
+        1
+      ]
+    ],
+    "explainability_spans": {
+      "blame_target_source_span": "ಅಧಿಕಾರಿಗಳ ನಿರ್ಲಕ್ಷ್ಯ ಮತ್ತು ಸಮನ್ವಯತೆಯ ಕೊರತೆಯಿಂದ ಅಭಿವೃದ್ಧಿ ಕಾಮಗಾರಿಗಳು ವಿಳಂಬವಾಗಿವೆ.",
+      "sympathy_target_source_span": "ಮೂಲಭೂತ ಸೌಕರ್ಯಗಳಿಂದ ವಂಚಿತರಾಗಿರುವ ನಗರದ ಜನಸಾಮಾನ್ಯರು ಆತಂಕದಲ್ಲಿದ್ದಾರೆ.",
+      "causal_attribution_source_span": "ನಿಗದಿತ ಅವಧಿಯಲ್ಲಿ ಬಜೆಟ್ ಅನುದಾನ ಬಿಡುಗಡೆಯಾಗದಿರುವುದು ಯೋಜನೆಗಳ ಮಂದಗತಿಗೆ ಕಾರಣ.",
+      "moral_evaluation_source_span": "ಪಾರದರ್ಶಕ ಆಡಳಿತ ಮತ್ತು ಸಾರ್ವಜನಿಕ ಸೇವೆಗಳು ಕಾಲಮಿತಿಯೊಳಗೆ ಸಿಗಬೇಕು."
+    }
+  }
+}

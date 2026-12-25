@@ -1,0 +1,58 @@
+{
+  "clip_id": "wc2BY6lFK68",
+  "language": "kn",
+  "total_ticker_frames": 9,
+  "total_sampled_frames": 9,
+  "total_detected_entries": 8,
+  "full_chyron_text": "ಸಿನಿಮಾಗಳ ಸೆನ್ಲಂಪನಲ್ ಸುಣ್ತಗಳ ಹೂರಣ \nಐುಮ್ಮೆನ್ನಿಸುವ ದೃಶ್ಯಯ ಕರುಳು ಹಿಂಡುವ ಕಥೆ \n[NSIDE | ರಾಜಕೀಯ ಸುಣ್ದಿ | ನಿಐರ ವಿಶ್ಲೇಷಣೆ \nಸೂಪರ್ ಸೆಷಲ್ | 7.30 \nಸಾಪರ್ \nನಿವು ನೋಸ್ರೂಂ | ರಾತಿ \nTILE ADHESIVE | ಲಂಕದ ಅನಾವರಣ | ರಾಜ್ಞಲ \nTILE ADHESIVE | ಹೀಗೂ | ಂಟೆ",
+  "ticker_timeline": [
+    {
+      "crop_id": "crop_0001",
+      "timestamp_sec": 10.0,
+      "text": "ಸಿನಿಮಾಗಳ ಸೆನ್ಲಂಪನಲ್ ಸುಣ್ತಗಳ ಹೂರಣ",
+      "confidence": 0.68
+    },
+    {
+      "crop_id": "crop_0002",
+      "timestamp_sec": 20.0,
+      "text": "ಐುಮ್ಮೆನ್ನಿಸುವ ದೃಶ್ಯಯ ಕರುಳು ಹಿಂಡುವ ಕಥೆ",
+      "confidence": 0.37
+    },
+    {
+      "crop_id": "crop_0003",
+      "timestamp_sec": 30.0,
+      "text": "[NSIDE | ರಾಜಕೀಯ ಸುಣ್ದಿ | ನಿಐರ ವಿಶ್ಲೇಷಣೆ",
+      "confidence": 0.6
+    },
+    {
+      "crop_id": "crop_0004",
+      "timestamp_sec": 40.0,
+      "text": "ಸೂಪರ್ ಸೆಷಲ್ | 7.30",
+      "confidence": 0.65
+    },
+    {
+      "crop_id": "crop_0006",
+      "timestamp_sec": 60.0,
+      "text": "ಸಾಪರ್",
+      "confidence": 0.69
+    },
+    {
+      "crop_id": "crop_0007",
+      "timestamp_sec": 70.0,
+      "text": "ನಿವು ನೋಸ್ರೂಂ | ರಾತಿ",
+      "confidence": 0.55
+    },
+    {
+      "crop_id": "crop_0008",
+      "timestamp_sec": 80.0,
+      "text": "TILE ADHESIVE | ಲಂಕದ ಅನಾವರಣ | ರಾಜ್ಞಲ",
+      "confidence": 0.65
+    },
+    {
+      "crop_id": "crop_0009",
+      "timestamp_sec": 90.0,
+      "text": "TILE ADHESIVE | ಹೀಗೂ | ಂಟೆ",
+      "confidence": 0.96
+    }
+  ]
+}

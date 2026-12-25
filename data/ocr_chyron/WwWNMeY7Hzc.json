@@ -1,0 +1,22 @@
+{
+  "clip_id": "WwWNMeY7Hzc",
+  "language": "en",
+  "total_ticker_frames": 38,
+  "total_sampled_frames": 10,
+  "total_detected_entries": 2,
+  "full_chyron_text": "3ol ej306 \n3o1 2303056",
+  "ticker_timeline": [
+    {
+      "crop_id": "crop_0001",
+      "timestamp_sec": 10.0,
+      "text": "3ol ej306",
+      "confidence": 0.46
+    },
+    {
+      "crop_id": "crop_0004",
+      "timestamp_sec": 40.0,
+      "text": "3o1 2303056",
+      "confidence": 0.32
+    }
+  ]
+}

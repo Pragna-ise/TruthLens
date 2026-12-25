@@ -1,0 +1,173 @@
+{
+  "story_neet_ug": {
+    "story_id": "story_neet_ug",
+    "story_title": "NEET UG 2024 Exam Paper Leak Inquiry",
+    "evidence_tier": "TIER 1",
+    "tier_color": "#4ADE80",
+    "official_benchmark": "PIB Fact Check #1291 & Supreme Court CJI Judgment: CBI confirmed localized physical compromises at Patna/Hazaribagh; no advance nationwide digital leakage established.",
+    "channels": [
+      {
+        "channel_id": "times_now",
+        "channel_name": "Times Now",
+        "rrds": 0.64,
+        "first_mover": true,
+        "first_mover_time": "19:30 IST (t0 Lead)",
+        "framing": {
+          "blame_target": "Testing Agency & Private Coaching Mafia",
+          "sympathy_target": "Urban Aspirants",
+          "tone": "Hostile / High Conflict",
+          "causal_attribution": "Policy Malpractice & Systemic Negligence",
+          "moral_evaluation": "Corrupt & Broken"
+        },
+        "claim": "Entire nationwide examination paper was leaked on Telegram 24 hours prior to exam across all centers.",
+        "verdict": "Contradicted (False)",
+        "verdict_color": "#EF4444",
+        "cited_source": "PIB Fact Check: CBI investigation confirmed localized timing compromise at select centers in Patna and Hazaribagh; no advance nationwide digital breach found on social media."
+      },
+      {
+        "channel_id": "tv9_kannada",
+        "channel_name": "TV9 Kannada",
+        "rrds": 0.54,
+        "first_mover": false,
+        "first_mover_time": "21:15 IST (+1.75h Follower)",
+        "framing": {
+          "blame_target": "National Testing Agency",
+          "sympathy_target": "Karnataka Aspirants",
+          "tone": "Sensational / Urgent",
+          "causal_attribution": "Supervisory Failure",
+          "moral_evaluation": "Negligent"
+        },
+        "claim": "ರಾಜ್ಯಾದ್ಯಂತ ನೀಟ್ ಅಕ್ರಮ: ಎಲ್ಲಾ 24 ಲಕ್ಷ ಅಭ್ಯರ್ಥಿಗಳಿಗೆ ಮರುಪರೀಕ್ಷೆ ಕಡ್ಡಾಯವಾಗಲಿದೆ.",
+        "verdict": "Contradicted (False)",
+        "verdict_color": "#EF4444",
+        "cited_source": "Supreme Court Ruling: Dismissed nationwide re-test petitions citing absence of systemic compromise across 24 lakh candidates."
+      },
+      {
+        "channel_id": "ndtv",
+        "channel_name": "NDTV 24x7",
+        "rrds": 0.18,
+        "first_mover": false,
+        "first_mover_time": "09:00 IST (+13.5h Factual)",
+        "framing": {
+          "blame_target": "None / Administrative Reporting",
+          "sympathy_target": "General Public & Students",
+          "tone": "Calm & Objective",
+          "causal_attribution": "Localized Investigation",
+          "moral_evaluation": "Statutory Adherence"
+        },
+        "claim": "CBI registered FIR to probe localized irregularities in Bihar and Gujarat examination centers.",
+        "verdict": "Supported (True)",
+        "verdict_color": "#4ADE80",
+        "cited_source": "Press Trust of India (PTI) Wire: CBI took over probe from Bihar Police EOU to investigate localized breaches under IPC Section 420/120B."
+      },
+      {
+        "channel_id": "public_tv",
+        "channel_name": "Public TV Kannada",
+        "rrds": 0.19,
+        "first_mover": false,
+        "first_mover_time": "08:30 IST (+13h Factual)",
+        "framing": {
+          "blame_target": "Administrative Execution Delays",
+          "sympathy_target": "State Aspirants & Families",
+          "tone": "Balanced & Informative",
+          "causal_attribution": "Institutional Examination Scrutiny",
+          "moral_evaluation": "Fair"
+        },
+        "claim": "ನೀಟ್ ಪರೀಕ್ಷಾ ಅಕ್ರಮದ ಕುರಿತು ಸಿಬಿಐ ತನಿಖೆ ಚುರುಕುಗೊಂಡಿದ್ದು, ಸುಪ್ರೀಂ ಕೋರ್ಟ್ ವಿಚಾರಣೆ ನಡೆಯುತ್ತಿದೆ.",
+        "verdict": "Supported (True)",
+        "verdict_color": "#4ADE80",
+        "cited_source": "Press Trust of India (PTI) Wire & Supreme Court Cause List: Chief Justice bench scheduled hearing on counseling process."
+      }
+    ]
+  },
+  "story_union_budget": {
+    "story_id": "story_union_budget",
+    "story_title": "Union Budget 2024 Standard Deduction & Middle-Class Tax Policy",
+    "evidence_tier": "TIER 1",
+    "tier_color": "#4ADE80",
+    "official_benchmark": "Ministry of Finance Gazette & PIB Advisory #1284: Standard deduction increased to Rs 75,000 in new tax regime; full rebate up to Rs 7 lakh under Section 87A.",
+    "channels": [
+      {
+        "channel_id": "times_now",
+        "channel_name": "Times Now",
+        "rrds": 0.58,
+        "first_mover": true,
+        "first_mover_time": "11:15 IST (t0 Lead)",
+        "framing": {
+          "blame_target": "Opposition Economic Critics",
+          "sympathy_target": "Urban Taxpayers",
+          "tone": "Sensational / Euphoric",
+          "causal_attribution": "Fiscal Overhaul",
+          "moral_evaluation": "Revolutionary"
+        },
+        "claim": "Union Budget completely waives all income tax for middle class earners up to Rs 15 lakh.",
+        "verdict": "Contradicted (False)",
+        "verdict_color": "#EF4444",
+        "cited_source": "Ministry of Finance & PIB Fact Check #1284: Full tax rebate applies up to Rs 7 lakh under Section 87A. Slabs between 7 to 15 lakh attract 5% to 15% income tax rates."
+      },
+      {
+        "channel_id": "ndtv",
+        "channel_name": "NDTV 24x7",
+        "rrds": 0.19,
+        "first_mover": false,
+        "first_mover_time": "11:30 IST (+0.25h Factual)",
+        "framing": {
+          "blame_target": "None / Economic Analysis",
+          "sympathy_target": "Salaried Employees",
+          "tone": "Calm & Objective",
+          "causal_attribution": "Statutory Budget Provisions",
+          "moral_evaluation": "Fair"
+        },
+        "claim": "Standard deduction for salaried employees in new tax regime increased from Rs 50,000 to Rs 75,000.",
+        "verdict": "Supported (True)",
+        "verdict_color": "#4ADE80",
+        "cited_source": "Finance Bill 2024 Clause 24: Standard deduction under Section 16(ia) amended to Rs 75,000."
+      }
+    ]
+  },
+  "story_bengaluru_potholes": {
+    "story_id": "story_bengaluru_potholes",
+    "story_title": "Bengaluru Civic Pothole Repair & BBMP Emergency Fund",
+    "evidence_tier": "TIER 2",
+    "tier_color": "#60A5FA",
+    "official_benchmark": "Cross-Channel Consensus: 88.75% agreement on BBMP deadline and Rs 20 Crore emergency arterial road repair allocation.",
+    "channels": [
+      {
+        "channel_id": "public_tv",
+        "channel_name": "Public TV Kannada",
+        "rrds": 0.18,
+        "first_mover": true,
+        "first_mover_time": "08:00 IST (t0 Lead)",
+        "framing": {
+          "blame_target": "Civic Execution Delays",
+          "sympathy_target": "Daily Commuters",
+          "tone": "Constructive & Grounded",
+          "causal_attribution": "Monsoon Road Deterioration",
+          "moral_evaluation": "Demanding Accountability"
+        },
+        "claim": "ಬಿಬಿಎಂಪಿ 15 ದಿನಗಳ ಒಳಗಾಗಿ ಪ್ರಮುಖ ರಸ್ತೆಗಳ ಗುಂಡಿ ಮುಚ್ಚಲು 20 ಕೋಟಿ ರೂ ತುರ್ತು ನಿಧಿ ಬಿಡುಗಡೆ ಮಾಡಿದೆ.",
+        "verdict": "Consensus Alignment",
+        "verdict_color": "#60A5FA",
+        "cited_source": "Cross-Channel Consistency (4 Channels): Suvarna, TV9, and NDTV reports align on the 15-day timeline and emergency funding."
+      },
+      {
+        "channel_id": "tv9_kannada",
+        "channel_name": "TV9 Kannada",
+        "rrds": 0.46,
+        "first_mover": false,
+        "first_mover_time": "09:30 IST (+1.5h Follower)",
+        "framing": {
+          "blame_target": "Municipal Contractors",
+          "sympathy_target": "Two-Wheeler Riders",
+          "tone": "High Drama / Confrontational",
+          "causal_attribution": "Contractor Negligence",
+          "moral_evaluation": "Corrupt"
+        },
+        "claim": "ನಗರದಾದ್ಯಂತ ರಸ್ತೆಗಳು ಸಂಪೂರ್ಣ ನಾಶ; ಅಧಿಕಾರಿಗಳು ನಾಪತ್ತೆ.",
+        "verdict": "Moderate Divergence (Consistency Outlier)",
+        "verdict_color": "#F59E0B",
+        "cited_source": "Cross-Channel Consistency: Other channels report ongoing emergency repair teams in central zones."
+      }
+    ]
+  }
+}

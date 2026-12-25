@@ -1,0 +1,40 @@
+{
+  "clip_id": "mdBPeZL_lj4",
+  "language": "kn",
+  "total_ticker_frames": 17,
+  "total_sampled_frames": 10,
+  "total_detected_entries": 5,
+  "full_chyron_text": "7.80ತೆ \nನಾರ್ಕೂಂ | ವಿದೇಶಗಳ ಮಹಾಸುದ್ದಿ \nಅತಿದೊಡ್ಡ ಸಮಾಚಾರದ ಸರಳ ವಿಸ್ತೃತ ವಿವರ \nಜುಮ್ಮೆನ್ನಿಸುವ ದೃಶ್ಯ | ಕರುಳು ಹಿಂಡುವ ಕಥೆೈ \nCOMING UP ನಮೂರು | 151",
+  "ticker_timeline": [
+    {
+      "crop_id": "crop_0004",
+      "timestamp_sec": 40.0,
+      "text": "7.80ತೆ",
+      "confidence": 0.59
+    },
+    {
+      "crop_id": "crop_0006",
+      "timestamp_sec": 60.0,
+      "text": "ನಾರ್ಕೂಂ | ವಿದೇಶಗಳ ಮಹಾಸುದ್ದಿ",
+      "confidence": 0.6
+    },
+    {
+      "crop_id": "crop_0007",
+      "timestamp_sec": 70.0,
+      "text": "ಅತಿದೊಡ್ಡ ಸಮಾಚಾರದ ಸರಳ ವಿಸ್ತೃತ ವಿವರ",
+      "confidence": 0.43
+    },
+    {
+      "crop_id": "crop_0011",
+      "timestamp_sec": 110.0,
+      "text": "ಜುಮ್ಮೆನ್ನಿಸುವ ದೃಶ್ಯ | ಕರುಳು ಹಿಂಡುವ ಕಥೆೈ",
+      "confidence": 0.56
+    },
+    {
+      "crop_id": "crop_0014",
+      "timestamp_sec": 140.0,
+      "text": "COMING UP ನಮೂರು | 151",
+      "confidence": 0.71
+    }
+  ]
+}

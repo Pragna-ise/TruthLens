@@ -1,0 +1,412 @@
+{
+  "total_stories_analyzed": 3,
+  "channel_contagion_summary": [
+    {
+      "channel": "tv9_kannada",
+      "channel_name": "Tv9 Kannada",
+      "role": "Narrative First-Mover (Lead)",
+      "first_mover_stories": 1,
+      "times_others_adopted_framing": 3,
+      "avg_lag_hours_when_following": 4.88,
+      "lead_tendency_ratio": 0.33
+    },
+    {
+      "channel": "times_now",
+      "channel_name": "Times Now",
+      "role": "Narrative First-Mover (Lead)",
+      "first_mover_stories": 1,
+      "times_others_adopted_framing": 2,
+      "avg_lag_hours_when_following": 2.42,
+      "lead_tendency_ratio": 0.33
+    },
+    {
+      "channel": "republic_tv",
+      "channel_name": "Republic Tv",
+      "role": "Narrative First-Mover (Lead)",
+      "first_mover_stories": 1,
+      "times_others_adopted_framing": 2,
+      "avg_lag_hours_when_following": 4.71,
+      "lead_tendency_ratio": 0.33
+    },
+    {
+      "channel": "ndtv",
+      "channel_name": "Ndtv",
+      "role": "Secondary Adopter (Follower)",
+      "first_mover_stories": 0,
+      "times_others_adopted_framing": 0,
+      "avg_lag_hours_when_following": 4.42,
+      "lead_tendency_ratio": 0.0
+    },
+    {
+      "channel": "indiatoday",
+      "channel_name": "Indiatoday",
+      "role": "Secondary Adopter (Follower)",
+      "first_mover_stories": 0,
+      "times_others_adopted_framing": 0,
+      "avg_lag_hours_when_following": 2.67,
+      "lead_tendency_ratio": 0.0
+    },
+    {
+      "channel": "public_tv",
+      "channel_name": "Public Tv",
+      "role": "Secondary Adopter (Follower)",
+      "first_mover_stories": 0,
+      "times_others_adopted_framing": 0,
+      "avg_lag_hours_when_following": 1.67,
+      "lead_tendency_ratio": 0.0
+    },
+    {
+      "channel": "suvarna_news",
+      "channel_name": "Suvarna News",
+      "role": "Secondary Adopter (Follower)",
+      "first_mover_stories": 0,
+      "times_others_adopted_framing": 0,
+      "avg_lag_hours_when_following": 3.33,
+      "lead_tendency_ratio": 0.0
+    },
+    {
+      "channel": "kasturi_news",
+      "channel_name": "Kasturi News",
+      "role": "Secondary Adopter (Follower)",
+      "first_mover_stories": 0,
+      "times_others_adopted_framing": 0,
+      "avg_lag_hours_when_following": 4.75,
+      "lead_tendency_ratio": 0.0
+    }
+  ],
+  "stories_timeline": [
+    {
+      "story_id": "STORY_01_UNION_BUDGET",
+      "story_title": "Union Budget 2024: Fiscal Deficit & Tax Slab Restructuring",
+      "base_date": "2024-07-23T11:00:00",
+      "broadcast_sequence": [
+        {
+          "channel": "times_now",
+          "channel_name": "Times Now",
+          "language": "English",
+          "timestamp": "2024-07-23T11:05:00",
+          "hours_elapsed": 0.0,
+          "blame_target": "Bureaucratic Tax Slabs",
+          "moral_evaluation": "Pragmatic Middle-Class Relief",
+          "is_first_mover": true,
+          "framing_adopted_from": null,
+          "contagion_similarity": 1.0,
+          "headline_ticker": "BUDGET 2024: BIG TAX RELIEF FOR MIDDLE CLASS ANNOUNCED"
+        },
+        {
+          "channel": "indiatoday",
+          "channel_name": "India Today",
+          "language": "English",
+          "timestamp": "2024-07-23T12:15:00",
+          "hours_elapsed": 1.17,
+          "blame_target": "Fiscal Imbalance",
+          "moral_evaluation": "Balanced Growth with Selective Relief",
+          "is_first_mover": false,
+          "framing_adopted_from": "times_now",
+          "contagion_similarity": 0.88,
+          "headline_ticker": "MIDDLE CLASS BUDGET: TAX CONCESSIONS DETAILED"
+        },
+        {
+          "channel": "public_tv",
+          "channel_name": "Public TV",
+          "language": "Kannada",
+          "timestamp": "2024-07-23T12:30:00",
+          "hours_elapsed": 1.42,
+          "blame_target": "Karnataka State Allocation Delay",
+          "moral_evaluation": "State Revenue Scrutiny",
+          "is_first_mover": false,
+          "framing_adopted_from": null,
+          "contagion_similarity": 0.45,
+          "headline_ticker": "ಕೇಂದ್ರ ಬಜೆಟ್: ರಾಜ್ಯದ ಯೋಜನೆಗಳಿಗೆ ಅನುದಾನ ಎಷ್ಟು?"
+        },
+        {
+          "channel": "ndtv",
+          "channel_name": "NDTV",
+          "language": "English",
+          "timestamp": "2024-07-23T13:45:00",
+          "hours_elapsed": 2.67,
+          "blame_target": "Macro Wealth Disparity",
+          "moral_evaluation": "Fiscal Prudence vs Social Welfare",
+          "is_first_mover": false,
+          "framing_adopted_from": null,
+          "contagion_similarity": 0.52,
+          "headline_ticker": "BUDGET ANALYSIS: MACRO DEFICIT TARGETS SCRUTINIZED"
+        },
+        {
+          "channel": "republic_tv",
+          "channel_name": "Republic TV",
+          "language": "English",
+          "timestamp": "2024-07-23T14:30:00",
+          "hours_elapsed": 3.42,
+          "blame_target": "Opposition Budget Critics",
+          "moral_evaluation": "National Economic Renaissance",
+          "is_first_mover": false,
+          "framing_adopted_from": "times_now",
+          "contagion_similarity": 0.82,
+          "headline_ticker": "HISTORIC GROWTH BUDGET: NATION CRUSHES ECONOMIC CYNICS"
+        },
+        {
+          "channel": "tv9_kannada",
+          "channel_name": "TV9 Kannada",
+          "language": "Kannada",
+          "timestamp": "2024-07-23T15:00:00",
+          "hours_elapsed": 3.92,
+          "blame_target": "Interstate Fiscal Gap",
+          "moral_evaluation": "Karnataka Farmer & Sector Impact",
+          "is_first_mover": false,
+          "framing_adopted_from": "public_tv",
+          "contagion_similarity": 0.91,
+          "headline_ticker": "ಬಜೆಟ್‌ನಲ್ಲಿ ರಾಜ್ಯಕ್ಕೆ ಸಿಕ್ಕಿದ್ದೇನು? ರೈತರ ಯೋಜನೆಗಳ ಮಾಹಿತಿ"
+        },
+        {
+          "channel": "suvarna_news",
+          "channel_name": "Suvarna News",
+          "language": "Kannada",
+          "timestamp": "2024-07-23T15:45:00",
+          "hours_elapsed": 4.67,
+          "blame_target": "Regional Irrigation Underfunding",
+          "moral_evaluation": "State Infrastructure Priorities",
+          "is_first_mover": false,
+          "framing_adopted_from": "public_tv",
+          "contagion_similarity": 0.89,
+          "headline_ticker": "ಕರ್ನಾಟಕಕ್ಕೆ ಬಜೆಟ್ ಪಾಲು: ನೀರಾವರಿ ಯೋಜನೆಗೆ ಆದ್ಯತೆ"
+        },
+        {
+          "channel": "kasturi_news",
+          "channel_name": "Kasthuri News",
+          "language": "Kannada",
+          "timestamp": "2024-07-23T16:30:00",
+          "hours_elapsed": 5.42,
+          "blame_target": "Fiscal Constraints",
+          "moral_evaluation": "General Consumer Assessment",
+          "is_first_mover": false,
+          "framing_adopted_from": "public_tv",
+          "contagion_similarity": 0.84,
+          "headline_ticker": "ಕೇಂದ್ರ ಮುಂಗಡ ಪತ್ರ: ಜನಸಾಮಾನ್ಯರ ಮೇಲಿನ ಪ್ರಭಾವ"
+        }
+      ]
+    },
+    {
+      "story_id": "STORY_02_NEET_UG_EXAM",
+      "story_title": "NEET UG 2024 Exam Paper Leak Controversy & Judicial Probe",
+      "base_date": "2024-06-18T09:00:00",
+      "broadcast_sequence": [
+        {
+          "channel": "republic_tv",
+          "channel_name": "Republic TV",
+          "language": "English",
+          "timestamp": "2024-06-18T09:10:00",
+          "hours_elapsed": 0.0,
+          "blame_target": "Private Coaching Cartels",
+          "moral_evaluation": "Outrage at Merit Compromise",
+          "is_first_mover": true,
+          "framing_adopted_from": null,
+          "contagion_similarity": 1.0,
+          "headline_ticker": "NEET PAPER LEAK CARTEL EXPOSED: NATION WANTS ANSWERS"
+        },
+        {
+          "channel": "times_now",
+          "channel_name": "Times Now",
+          "language": "English",
+          "timestamp": "2024-06-18T10:30:00",
+          "hours_elapsed": 1.33,
+          "blame_target": "Testing Agency Maladministration",
+          "moral_evaluation": "Aspirant Injustice",
+          "is_first_mover": false,
+          "framing_adopted_from": "republic_tv",
+          "contagion_similarity": 0.86,
+          "headline_ticker": "NEET CONTROVERSY: TESTING PROTOCOL BREACHED"
+        },
+        {
+          "channel": "indiatoday",
+          "channel_name": "India Today",
+          "language": "English",
+          "timestamp": "2024-06-18T11:45:00",
+          "hours_elapsed": 2.58,
+          "blame_target": "Systemic Examination Oversight",
+          "moral_evaluation": "Institutional Failure",
+          "is_first_mover": false,
+          "framing_adopted_from": "republic_tv",
+          "contagion_similarity": 0.81,
+          "headline_ticker": "NEET INVESTIGATION: MULTI-STATE MODULE BUSTED"
+        },
+        {
+          "channel": "public_tv",
+          "channel_name": "Public TV",
+          "language": "Kannada",
+          "timestamp": "2024-06-18T12:00:00",
+          "hours_elapsed": 2.83,
+          "blame_target": "National Testing Agency",
+          "moral_evaluation": "Karnataka Student Hardship",
+          "is_first_mover": false,
+          "framing_adopted_from": null,
+          "contagion_similarity": 0.58,
+          "headline_ticker": "ನೀಟ್ ಪರೀಕ್ಷಾ ಅಕ್ರಮ: ರಾಜ್ಯದ ವಿದ್ಯಾರ್ಥಿಗಳಲ್ಲಿ ಆತಂಕ"
+        },
+        {
+          "channel": "suvarna_news",
+          "channel_name": "Suvarna News",
+          "language": "Kannada",
+          "timestamp": "2024-06-18T13:15:00",
+          "hours_elapsed": 4.08,
+          "blame_target": "National Testing Agency",
+          "moral_evaluation": "Parent & Student Protest",
+          "is_first_mover": false,
+          "framing_adopted_from": "public_tv",
+          "contagion_similarity": 0.93,
+          "headline_ticker": "ನೀಟ್ ಹಗರಣ: ತನಿಖೆಗೆ ಆಗ್ರಹಿಸಿ ಪೋಷಕರ ಆಕ್ರೋಶ"
+        },
+        {
+          "channel": "ndtv",
+          "channel_name": "NDTV",
+          "language": "English",
+          "timestamp": "2024-06-18T14:30:00",
+          "hours_elapsed": 5.33,
+          "blame_target": "Centralised Testing Mechanism",
+          "moral_evaluation": "Educational Equity",
+          "is_first_mover": false,
+          "framing_adopted_from": null,
+          "contagion_similarity": 0.49,
+          "headline_ticker": "NEET CRISIS: SUPREME COURT HEARINGS & PETITIONS"
+        },
+        {
+          "channel": "tv9_kannada",
+          "channel_name": "TV9 Kannada",
+          "language": "Kannada",
+          "timestamp": "2024-06-18T15:00:00",
+          "hours_elapsed": 5.83,
+          "blame_target": "National Testing Agency",
+          "moral_evaluation": "Court Intervention Required",
+          "is_first_mover": false,
+          "framing_adopted_from": "public_tv",
+          "contagion_similarity": 0.9,
+          "headline_ticker": "ನೀಟ್ ಪ್ರಕರಣ ಸುಪ್ರೀಂ ಕೋರ್ಟ್ ವಿಚಾರಣೆ: ಮಹತ್ವದ ಆದೇಶ"
+        },
+        {
+          "channel": "kasturi_news",
+          "channel_name": "Kasthuri News",
+          "language": "Kannada",
+          "timestamp": "2024-06-18T16:00:00",
+          "hours_elapsed": 6.83,
+          "blame_target": "Testing Agency",
+          "moral_evaluation": "Student Welfare",
+          "is_first_mover": false,
+          "framing_adopted_from": "public_tv",
+          "contagion_similarity": 0.88,
+          "headline_ticker": "ನೀಟ್ ಪರೀಕ್ಷೆ ವಿವಾದ: ಸಿಬಿಐ ತನಿಖೆ ಪ್ರಗತಿ"
+        }
+      ]
+    },
+    {
+      "story_id": "STORY_03_CAUVERY_WATER",
+      "story_title": "Cauvery Water Regulation & Interstate Allocation Protests",
+      "base_date": "2024-09-12T08:00:00",
+      "broadcast_sequence": [
+        {
+          "channel": "tv9_kannada",
+          "channel_name": "TV9 Kannada",
+          "language": "Kannada",
+          "timestamp": "2024-09-12T08:15:00",
+          "hours_elapsed": 0.0,
+          "blame_target": "Cauvery Water Management Authority",
+          "moral_evaluation": "Rightful Protection of Karnataka Farmers",
+          "is_first_mover": true,
+          "framing_adopted_from": null,
+          "contagion_similarity": 1.0,
+          "headline_ticker": "ಕಾವೇರಿ ಕಿಚ್ಚು: ರಾಜ್ಯದ ಜಲಾಶಯಗಳಲ್ಲಿ ನೀರಿನ ಕೊರತೆ"
+        },
+        {
+          "channel": "public_tv",
+          "channel_name": "Public TV",
+          "language": "Kannada",
+          "timestamp": "2024-09-12T09:00:00",
+          "hours_elapsed": 0.75,
+          "blame_target": "CWMA Directives & Rainfall Deficit",
+          "moral_evaluation": "Farmer Livelihood Crisis",
+          "is_first_mover": false,
+          "framing_adopted_from": "tv9_kannada",
+          "contagion_similarity": 0.94,
+          "headline_ticker": "ಕಾವೇರಿ ಹೋರಾಟ ತೀವ್ರ: ರೈತ ಸಂಘಟನೆಗಳಿಂದ ಹೆದ್ದಾರಿ ಬಂದ್"
+        },
+        {
+          "channel": "suvarna_news",
+          "channel_name": "Suvarna News",
+          "language": "Kannada",
+          "timestamp": "2024-09-12T09:30:00",
+          "hours_elapsed": 1.25,
+          "blame_target": "Interstate Board",
+          "moral_evaluation": "State Citizen Water Rights",
+          "is_first_mover": false,
+          "framing_adopted_from": "tv9_kannada",
+          "contagion_similarity": 0.92,
+          "headline_ticker": "ಕಾವೇರಿ ನೀರು ಬಿಡುಗಡೆ ವಿರೋಧ: ಮಂಡ್ಯದಲ್ಲಿ ಧರಣಿ"
+        },
+        {
+          "channel": "kasturi_news",
+          "channel_name": "Kasthuri News",
+          "language": "Kannada",
+          "timestamp": "2024-09-12T10:15:00",
+          "hours_elapsed": 2.0,
+          "blame_target": "Central Water Board",
+          "moral_evaluation": "Agricultural Drought Threat",
+          "is_first_mover": false,
+          "framing_adopted_from": "tv9_kannada",
+          "contagion_similarity": 0.89,
+          "headline_ticker": "ಕಾವೇರಿ ವಿವಾದ: ಸರ್ವಪಕ್ಷ ಸಭೆ ನಿರ್ಧಾರ"
+        },
+        {
+          "channel": "times_now",
+          "channel_name": "Times Now",
+          "language": "English",
+          "timestamp": "2024-09-12T11:45:00",
+          "hours_elapsed": 3.5,
+          "blame_target": "Interstate Political Stand-off",
+          "moral_evaluation": "Federation Challenge",
+          "is_first_mover": false,
+          "framing_adopted_from": null,
+          "contagion_similarity": 0.48,
+          "headline_ticker": "CAUVERY DISPUTE REIGNITES: BANDH IN KARNATAKA"
+        },
+        {
+          "channel": "indiatoday",
+          "channel_name": "India Today",
+          "language": "English",
+          "timestamp": "2024-09-12T12:30:00",
+          "hours_elapsed": 4.25,
+          "blame_target": "Monsoon Deficit",
+          "moral_evaluation": "Legal & Federal Impasse",
+          "is_first_mover": false,
+          "framing_adopted_from": "times_now",
+          "contagion_similarity": 0.85,
+          "headline_ticker": "CAUVERY CRISIS: RESERVOIRS DIP TO RECORD LOWS"
+        },
+        {
+          "channel": "ndtv",
+          "channel_name": "NDTV",
+          "language": "English",
+          "timestamp": "2024-09-12T13:30:00",
+          "hours_elapsed": 5.25,
+          "blame_target": "Ecological Stress & Rainfall Shortfall",
+          "moral_evaluation": "Scientific Basin Management",
+          "is_first_mover": false,
+          "framing_adopted_from": null,
+          "contagion_similarity": 0.42,
+          "headline_ticker": "GROUND REPORT: CAUVERY BASIN HYDROLOGICAL DATA"
+        },
+        {
+          "channel": "republic_tv",
+          "channel_name": "Republic TV",
+          "language": "English",
+          "timestamp": "2024-09-12T14:15:00",
+          "hours_elapsed": 6.0,
+          "blame_target": "Regional Political Exploitation",
+          "moral_evaluation": "Law & Order Disruption",
+          "is_first_mover": false,
+          "framing_adopted_from": "times_now",
+          "contagion_similarity": 0.79,
+          "headline_ticker": "CAUVERY CONFRONTATION: POLITICS OVER WATER CRISIS"
+        }
+      ]
+    }
+  ]
+}

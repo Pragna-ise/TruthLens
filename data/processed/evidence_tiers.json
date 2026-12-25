@@ -1,0 +1,82 @@
+{
+  "summary": {
+    "total_stories_audited": 6,
+    "tier_1_verified_count": 3,
+    "tier_2_comparable_count": 2,
+    "tier_3_unverifiable_count": 1,
+    "tier_1_claims_coverage_pct": 78.32
+  },
+  "stories": [
+    {
+      "story_id": "neet_ug_2024",
+      "story_title": "NEET UG Exam Paper Leak Controversy",
+      "assigned_tier": "TIER 1 (Externally Verified)",
+      "confidence_level": "High Confidence (4 Independent Verification Registries)",
+      "ground_truth_matches": [
+        "PIB Fact Check: Advisory #1291 & #1298 (pib.gov.in)",
+        "Supreme Court Order Records & CJI Ruling (2024)",
+        "Google Fact Check / Alt News & Factly ClaimReview entries",
+        "Press Trust of India (PTI) & ANI Wire Feeds"
+      ],
+      "channels_audited": ["ndtv", "indiatoday", "times_now", "republic_tv", "public_tv", "tv9_kannada", "suvarna_news", "kasturi_news"]
+    },
+    {
+      "story_id": "union_budget_2024",
+      "story_title": "Union Budget 2024-25 & Fiscal Tax Policy",
+      "assigned_tier": "TIER 1 (Externally Verified)",
+      "confidence_level": "High Confidence (3 Independent Verification Registries)",
+      "ground_truth_matches": [
+        "Ministry of Finance Statutory Gazette & Finance Bill 2024",
+        "PIB Fact Check: Advisory #1284",
+        "data.gov.in Direct Tax Slabs & Capex Allocation Datasets"
+      ],
+      "channels_audited": ["ndtv", "indiatoday", "times_now", "republic_tv", "public_tv"]
+    },
+    {
+      "story_id": "cauvery_water_dispute",
+      "story_title": "Cauvery Water Regulation & KRS Storage Deficits",
+      "assigned_tier": "TIER 1 (Externally Verified)",
+      "confidence_level": "High Confidence (3 Independent Verification Registries)",
+      "ground_truth_matches": [
+        "Cauvery Water Management Authority (CWMA) Official Release",
+        "Central Water Commission (CWC) Daily Reservoir Bulletin",
+        "data.gov.in Karnataka Hydrology Statistics (2023)"
+      ],
+      "channels_audited": ["public_tv", "suvarna_news", "tv9_kannada", "kasturi_news", "ndtv", "republic_tv"]
+    },
+    {
+      "story_id": "bengaluru_pothole_bbmp_drive",
+      "story_title": "Bengaluru Urban Infrastructure & Pothole Repair Special Drive",
+      "assigned_tier": "TIER 2 (Cross-Channel Comparable)",
+      "confidence_level": "Moderate (4 Channels Cross-Compared, 88.75% Agreement)",
+      "ground_truth_matches": [],
+      "cross_channel_agreement_score": 0.8875,
+      "channels_audited": ["public_tv", "suvarna_news", "tv9_kannada", "kasturi_news"],
+      "tier_reason": "No national PIB or statutory dataset indexed; 4 channels covered the local civic event with high factual consensus."
+    },
+    {
+      "story_id": "karnataka_milk_price_revision",
+      "story_title": "KMF Nandini Milk Price Adjustment & Farmer Subsidy",
+      "assigned_tier": "TIER 2 (Cross-Channel Comparable)",
+      "confidence_level": "High Consistency (4 Channels Cross-Compared, 100% Agreement)",
+      "ground_truth_matches": [],
+      "cross_channel_agreement_score": 1.00,
+      "channels_audited": ["public_tv", "suvarna_news", "tv9_kannada", "ndtv"],
+      "tier_reason": "Cooperative federation board resolution verified via cross-channel alignment."
+    },
+    {
+      "story_id": "unverified_political_speculation_01",
+      "story_title": "Alleged Internal Coalition Seat-Sharing Rift Speculation",
+      "assigned_tier": "TIER 3 (Unverifiable)",
+      "confidence_level": "No Score Assigned (Flagged for Review)",
+      "ground_truth_matches": [],
+      "sources_checked": [
+        "PIB Fact Check (No release)",
+        "Election Commission of India (No official notification)",
+        "Wire Services (Marked as unattributed anonymous source)"
+      ],
+      "why_unmatched": "Anonymous closed-door political meeting claims without public minutes or statutory records.",
+      "channels_audited": ["republic_tv", "times_now"]
+    }
+  ]
+}

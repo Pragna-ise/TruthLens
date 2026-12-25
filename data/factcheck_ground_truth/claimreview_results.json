@@ -1,0 +1,102 @@
+[
+  {
+    "id": "CR-2024-001",
+    "claim": "Full NEET UG question paper was circulating on dark web forums 3 days before exam date.",
+    "claimant": "Social Media Posts & Prime-time TV Panelists",
+    "claimDate": "2024-06-12",
+    "claimReview": [
+      {
+        "publisher": {
+          "name": "Alt News",
+          "site": "altnews.in"
+        },
+        "url": "https://www.altnews.in/neet-ug-paper-leak-claim-fact-check/",
+        "title": "Fact Check: Fabricated Telegram video claiming 3-day advance NEET leak debunked",
+        "reviewDate": "2024-06-14",
+        "textualRating": "False",
+        "languageCode": "en",
+        "details": "Digital forensics confirmed video timestamp was edited post-exam after 5:30 PM on May 5, 2024. No prior dark web index found."
+      }
+    ]
+  },
+  {
+    "id": "CR-2024-002",
+    "claim": "Finance Ministry eliminated all tax exemptions under old tax regime in Union Budget 2024.",
+    "claimant": "Television Debate Chyron",
+    "claimDate": "2024-07-23",
+    "claimReview": [
+      {
+        "publisher": {
+          "name": "BOOM Live",
+          "site": "boomlive.in"
+        },
+        "url": "https://www.boomlive.in/fact-check/union-budget-tax-regime-old-new-false-claim-25890",
+        "title": "Union Budget 2024: Old Tax Regime Slabs Left Unchanged; Claims of Total Abolition False",
+        "reviewDate": "2024-07-24",
+        "textualRating": "False",
+        "languageCode": "en",
+        "details": "Section 80C, 80D, and home loan interest deductions remain operational for taxpayers choosing the old tax regime."
+      }
+    ]
+  },
+  {
+    "id": "CR-2024-003",
+    "claim": "Supreme Court ordered immediate re-test of NEET UG for all 24 lakh candidates.",
+    "claimant": "Viral WhatsApp Forward & Broadcast Bulletin",
+    "claimDate": "2024-07-23",
+    "claimReview": [
+      {
+        "publisher": {
+          "name": "Factly",
+          "site": "factly.in"
+        },
+        "url": "https://factly.in/supreme-court-did-not-order-neet-ug-2024-re-exam-for-all-candidates/",
+        "title": "Supreme Court Refuses Complete NEET-UG 2024 Re-Test; Cites Lack of Systemic Breach",
+        "reviewDate": "2024-07-24",
+        "textualRating": "False",
+        "languageCode": "en",
+        "details": "Chief Justice bench concluded cancellation of exam across 24 lakh candidates was not justified based on CBI data showing localized breach."
+      }
+    ]
+  },
+  {
+    "id": "CR-2024-004",
+    "claim": "ಕಾವೇರಿ ಜಲಾಶಯಗಳಿಂದ ತಮಿಳುನಾಡಿಗೆ ದಿನಕ್ಕೆ 30,000 ಕ್ಯೂಸೆಕ್ ನೀರು ಕಡ್ಡಾಯವಾಗಿ ಹರಿಸಲು ಕೇಂದ್ರ ಆದೇಶಿಸಿದೆ.",
+    "claimant": "Regional TV Breaking Flash",
+    "claimDate": "2023-09-20",
+    "claimReview": [
+      {
+        "publisher": {
+          "name": "Vishvas News Kannada",
+          "site": "vishvasnews.com/kannada"
+        },
+        "url": "https://www.vishvasnews.com/kannada/fact-check/cauvery-water-release-cwma-order-verification/",
+        "title": "ಫ್ಯಾಕ್ಟ್ ಚೆಕ್: ಕಾವೇರಿ ಪ್ರಾಧಿಕಾರ 30,000 ಕ್ಯೂಸೆಕ್ ನೀರು ಹರಿಸಲು ಆದೇಶಿಸಿಲ್ಲ",
+        "reviewDate": "2023-09-21",
+        "textualRating": "Misleading",
+        "languageCode": "kn",
+        "details": "CWMA ಆದೇಶದಲ್ಲಿ 5,000 ಕ್ಯೂಸೆಕ್ ನೀರು ಬಿಡಲು ಮಾತ್ರ ಸೂಚಿಸಲಾಗಿತ್ತು. 30,000 ಕ್ಯೂಸೆಕ್ ಎಂಬುದು ಸುಳ್ಳು ಸಂಖ್ಯೆ."
+      }
+    ]
+  },
+  {
+    "id": "CR-2024-005",
+    "claim": "Central Government cancelled all state drought relief funds for Karnataka taluks in 2024.",
+    "claimant": "Political Spokesperson on Live Panel",
+    "claimDate": "2024-04-28",
+    "claimReview": [
+      {
+        "publisher": {
+          "name": "Newschecker",
+          "site": "newschecker.in"
+        },
+        "url": "https://newschecker.in/fact-check/karnataka-drought-relief-ndrf-funds-claim-fact-check",
+        "title": "Fact Check: Central Ministry Released Rs 3,454 Crore NDRF Drought Assistance to Karnataka",
+        "reviewDate": "2024-04-30",
+        "textualRating": "False",
+        "languageCode": "en",
+        "details": "Following High Court and inter-ministerial assessment, Union Ministry of Home Affairs disbursed Rs 3,454.22 crore from NDRF."
+      }
+    ]
+  }
+]

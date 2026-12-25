@@ -1,0 +1,15 @@
+{
+  "title": "Cauvery Basin Inflow and Release Quotas",
+  "source": "Cauvery Water Management Authority (CWMA) & WRD Karnataka",
+  "year": "2023-2024",
+  "metrics": {
+    "krs_dam_gross_capacity_tmc": 49.45,
+    "kabini_dam_gross_capacity_tmc": 19.52,
+    "harangi_dam_gross_capacity_tmc": 8.5,
+    "hemavathi_dam_gross_capacity_tmc": 37.1,
+    "deficit_rainfall_cauvery_basin_percent": 34.2,
+    "cwrc_recommended_daily_release_cusecs": 5000,
+    "cwma_final_adjusted_daily_release_cusecs": 3000,
+    "biligundlu_cumulative_flow_tmc": 68.5
+  }
+}

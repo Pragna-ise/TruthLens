@@ -1,0 +1,33 @@
+{
+  "clip_id": "lV9dq6HtXyA",
+  "language": "en",
+  "total_ticker_frames": 22,
+  "total_detected_entries": 4,
+  "full_chyron_text": "MICRO , SMALL & MEDIUM ENTERPRISES \nFM SITHARAMAN PRESENTS BUDGET 2026 \nTAX-PENALTIES SIMPLIFIED; INFRA PUSH \nNEW BUDGET FOCUSED ON VIKASIT BHARAT",
+  "ticker_timeline": [
+    {
+      "crop_id": "crop_0003",
+      "timestamp_sec": 30.0,
+      "text": "MICRO , SMALL & MEDIUM ENTERPRISES",
+      "confidence": 0.94
+    },
+    {
+      "crop_id": "crop_0004",
+      "timestamp_sec": 40.0,
+      "text": "FM SITHARAMAN PRESENTS BUDGET 2026",
+      "confidence": 0.97
+    },
+    {
+      "crop_id": "crop_0006",
+      "timestamp_sec": 60.0,
+      "text": "TAX-PENALTIES SIMPLIFIED; INFRA PUSH",
+      "confidence": 0.91
+    },
+    {
+      "crop_id": "crop_0014",
+      "timestamp_sec": 140.0,
+      "text": "NEW BUDGET FOCUSED ON VIKASIT BHARAT",
+      "confidence": 0.83
+    }
+  ]
+}

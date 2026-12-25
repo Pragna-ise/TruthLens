@@ -1,0 +1,22 @@
+{
+  "clip_id": "YXlS8e6CEQA",
+  "language": "kn",
+  "total_ticker_frames": 70,
+  "total_sampled_frames": 10,
+  "total_detected_entries": 2,
+  "full_chyron_text": "SCANS ARE RELAYED 1T0 | VIKRAM & THEN EARTH \nಇ್ಲ",
+  "ticker_timeline": [
+    {
+      "crop_id": "crop_0029",
+      "timestamp_sec": 290.0,
+      "text": "SCANS ARE RELAYED 1T0 | VIKRAM & THEN EARTH",
+      "confidence": 0.76
+    },
+    {
+      "crop_id": "crop_0043",
+      "timestamp_sec": 430.0,
+      "text": "ಇ್ಲ",
+      "confidence": 0.31
+    }
+  ]
+}

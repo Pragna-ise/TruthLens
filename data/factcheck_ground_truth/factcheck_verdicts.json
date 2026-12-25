@@ -1,0 +1,52 @@
+[
+  {
+    "id": "BOOM-2024-089",
+    "claim": "Video of water overflowing in KRS dam in Mandya shows dams are full and Karnataka government is deliberately refusing to give water to Bengaluru residents.",
+    "organization": "BOOM Live",
+    "verdict": "MISLEADING",
+    "debunk_summary": "Archived video from July 2022 during monsoon floods was reshared in March 2024 when KRS live storage was at only 20% capacity.",
+    "source_url": "https://www.boomlive.in/fact-check/karnataka-bengaluru-krs-dam-water-crisis-video-fact-check-24510",
+    "publish_date": "2024-03-15",
+    "related_event": "Bengaluru Water Crisis"
+  },
+  {
+    "id": "ALT-2024-112",
+    "claim": "NTA DG admitted on live television that the NEET question paper was sold for Rs 50 lakh to thousands of students in Rajasthan.",
+    "organization": "Alt News",
+    "verdict": "FALSE",
+    "debunk_summary": "A clipped video of a news debate anchor was falsely attributed as a confession from the NTA Director General.",
+    "source_url": "https://www.altnews.in/fact-check-neet-ug-nta-paper-leak-viral-video-clipped/",
+    "publish_date": "2024-06-18",
+    "related_event": "NEET UG Exam Controversy"
+  },
+  {
+    "id": "BOOM-2024-145",
+    "claim": "Karnataka Government has cancelled free bus travel for women under the Shakti Scheme after Lok Sabha election results.",
+    "organization": "BOOM Live",
+    "verdict": "FALSE",
+    "debunk_summary": "Transport Minister Ramalinga Reddy and KSRTC Managing Director clarified the Shakti scheme is an ongoing budgetary commitment and remains active across all four state transport corporations.",
+    "source_url": "https://www.boomlive.in/fact-check/karnataka-shakti-scheme-free-bus-travel-women-cancelled-fact-check-25421",
+    "publish_date": "2024-06-25",
+    "related_event": "Karnataka Guarantees Scheme"
+  },
+  {
+    "id": "ALT-2024-159",
+    "claim": "Graphic showing 25% inheritance tax and 50% estate tax introduced in the 2024 Union Budget presented by Nirmala Sitharaman.",
+    "organization": "Alt News",
+    "verdict": "FALSE",
+    "debunk_summary": "A mock infographic circulated during election campaign debates was falsely shared as an official Union Budget 2024 clause.",
+    "source_url": "https://www.altnews.in/inheritance-tax-estate-duty-union-budget-2024-fact-check/",
+    "publish_date": "2024-07-25",
+    "related_event": "Union Budget"
+  },
+  {
+    "id": "BOOM-2024-167",
+    "claim": "Kerala government diverted central disaster relief funds meant for Wayanad to other general state administrative expenses.",
+    "verdict": "UNVERIFIABLE",
+    "organization": "BOOM Live",
+    "debunk_summary": "State Disaster Response Fund (SDRF) disbursements follow statutory CAG and Ministry of Home Affairs audit guidelines; central assistance memoranda were under formal inter-ministerial assessment.",
+    "source_url": "https://www.boomlive.in/fact-check/wayanad-landslide-disaster-relief-fund-sdrf-claims-fact-check-25890",
+    "publish_date": "2024-08-08",
+    "related_event": "Wayanad Landslide Tragedy"
+  }
+]

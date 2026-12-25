@@ -1,0 +1,16 @@
+{
+  "clip_id": "HHd95HxoT-g",
+  "language": "en",
+  "total_ticker_frames": 17,
+  "total_sampled_frames": 10,
+  "total_detected_entries": 1,
+  "full_chyron_text": "TIMES | Now",
+  "ticker_timeline": [
+    {
+      "crop_id": "crop_0001",
+      "timestamp_sec": 10.0,
+      "text": "TIMES | Now",
+      "confidence": 0.77
+    }
+  ]
+}

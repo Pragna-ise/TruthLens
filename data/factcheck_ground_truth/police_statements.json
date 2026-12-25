@@ -1,0 +1,26 @@
+[
+  {
+    "id": "POLICE-BLR-2024-001",
+    "issuing_authority": "Karnataka Criminal Investigation Department (CID) / DG & IGP Office",
+    "press_release_date": "2024-05-10",
+    "subject": "Press Note: Supplementary Chargesheet in 545 PSI Recruitment Irregularities Case",
+    "verified_clauses": [
+      "Final supplementary chargesheet filed against 52 named accused under IPC 120B, 420, 465, 468, 471, and Prevention of Corruption Act.",
+      "Investigation established tampering in OMR answer sheets at select examination centers in Kalaburagi and Bengaluru.",
+      "No systemic statewide server database compromise established."
+    ],
+    "source_url": "https://ksp.karnataka.gov.in/press-releases/psi-case-update-may2024.pdf"
+  },
+  {
+    "id": "POLICE-BIHAR-2024-002",
+    "issuing_authority": "Economic Offences Unit (EOU), Bihar Police / Central Bureau of Investigation (CBI)",
+    "press_release_date": "2024-06-23",
+    "subject": "Press Briefing: Handover of NEET-UG Paper Compromise Case to CBI",
+    "verified_clauses": [
+      "EOU arrested 13 individuals in Patna and recovered burnt question paper remnants matching series code.",
+      "Breach occurred on morning of exam (May 5, 2024) at Oasis School center, Hazaribagh.",
+      "No evidence found of 3-day advance digital compromise on social media platforms."
+    ],
+    "source_url": "https://cbi.gov.in/press-releases/rc0222024e0003-neet-probe.html"
+  }
+]

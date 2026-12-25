@@ -1,0 +1,34 @@
+{
+  "clip_id": "ur_N85ys_a4",
+  "language": "en",
+  "total_ticker_frames": 24,
+  "total_sampled_frames": 10,
+  "total_detected_entries": 4,
+  "full_chyron_text": "MEWS REPORT | #HMNEWS | WHY IS BENGALURU FACING A WATER CRISIS? \nMEWS REPORT | #HWNEWS | WHY IS BENGALURU FACING | WATER CRISIS? \nMEWS REPORT | #HWNEWS | WHY IS BENGALURU FACING A WATER CRISIS? \nGoogle play | 2020",
+  "ticker_timeline": [
+    {
+      "crop_id": "crop_0001",
+      "timestamp_sec": 10.0,
+      "text": "MEWS REPORT | #HMNEWS | WHY IS BENGALURU FACING A WATER CRISIS?",
+      "confidence": 0.82
+    },
+    {
+      "crop_id": "crop_0003",
+      "timestamp_sec": 30.0,
+      "text": "MEWS REPORT | #HWNEWS | WHY IS BENGALURU FACING | WATER CRISIS?",
+      "confidence": 0.7
+    },
+    {
+      "crop_id": "crop_0010",
+      "timestamp_sec": 100.0,
+      "text": "MEWS REPORT | #HWNEWS | WHY IS BENGALURU FACING A WATER CRISIS?",
+      "confidence": 0.74
+    },
+    {
+      "crop_id": "crop_0022",
+      "timestamp_sec": 220.0,
+      "text": "Google play | 2020",
+      "confidence": 0.84
+    }
+  ]
+}

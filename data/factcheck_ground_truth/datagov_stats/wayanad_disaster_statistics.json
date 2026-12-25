@@ -1,0 +1,20 @@
+{
+  "title": "Wayanad Landslides Disaster Impact & Relief Statistics",
+  "source": "Kerala State Disaster Management Authority (KSDMA) & NDRF",
+  "year": "2024",
+  "metrics": {
+    "rainfall_recorded_48h_mm": 572,
+    "affected_villages": [
+      "Punchirimattam",
+      "Chooralmala",
+      "Attamala",
+      "Meppadi"
+    ],
+    "confirmed_fatalities": 231,
+    "missing_persons_reported": 128,
+    "relief_camps_opened": 87,
+    "displaced_people_sheltered": 9560,
+    "army_engineering_bailey_bridge_length_ft": 190,
+    "rescue_personnel_deployed": 1200
+  }
+}

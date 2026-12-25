@@ -1,0 +1,55 @@
+[
+  {
+    "id": "WIRE-PTI-2024-001",
+    "wire_agency": "Press Trust of India (PTI)",
+    "dateline": "NEW DELHI, JULY 23, 2024",
+    "headline": "Finance Minister presents Union Budget 2024-25; Capex outlay pegged at Rs 11.11 lakh crore",
+    "text": "Finance Minister Nirmala Sitharaman on Tuesday presented the Union Budget for 2024-25, announcing a substantial fiscal capital expenditure allocation of Rs 11.11 lakh crore (3.4 per cent of GDP). In the new tax regime, the standard deduction for salaried employees has been hiked from Rs 50,000 to Rs 75,000, while deduction on family pension is increased from Rs 15,000 to Rs 25,000. Fiscal deficit target for FY25 has been revised downward to 4.9 per cent of GDP.",
+    "verified_facts": [
+      "Capex outlay: Rs 11.11 lakh crore (3.4% of GDP)",
+      "Standard deduction in new tax regime: Rs 75,000",
+      "Family pension deduction: Rs 25,000",
+      "Fiscal deficit FY25: 4.9% of GDP"
+    ],
+    "source_type": "Neutral Wire Record"
+  },
+  {
+    "id": "WIRE-ANI-2024-002",
+    "wire_agency": "Asian News International (ANI)",
+    "dateline": "NEW DELHI, JULY 23, 2024",
+    "headline": "Supreme Court refuses to cancel NEET-UG 2024; says no systemic breach established",
+    "text": "The Supreme Court on Tuesday declined to cancel the controversy-marred NEET-UG 2024 examination, observing that there was no material evidence to show a systemic breach in the conduct of the medical entrance test. A three-judge bench headed by Chief Justice D.Y. Chandrachud noted that while localized paper compromises occurred in Patna and Hazaribagh, ordering a nationwide re-test for over 23 lakh students would be disproportionate.",
+    "verified_facts": [
+      "Supreme Court refused nationwide re-exam",
+      "CBI confirmed breaches localized to Patna and Hazaribagh centers",
+      "Over 23.3 lakh candidates appeared across 4,750 centers nationwide"
+    ],
+    "source_type": "Neutral Wire Record"
+  },
+  {
+    "id": "WIRE-PTI-2023-003",
+    "wire_agency": "Press Trust of India (PTI)",
+    "dateline": "BENGALURU, SEPTEMBER 29, 2023",
+    "headline": "CWMA directs Karnataka to ensure 3,000 cusecs water release to Tamil Nadu till Oct 15",
+    "text": "The Cauvery Water Management Authority (CWMA) on Friday upheld the Cauvery Water Regulation Committee (CWRC) recommendation directing Karnataka to release 3,000 cusecs of water daily to Tamil Nadu until October 15. Karnataka had submitted that four key reservoirs in the Cauvery basin (KRS, Kabini, Harangi, Hemavathi) suffered a cumulative 53 per cent inflow deficit due to monsoon failure.",
+    "verified_facts": [
+      "CWMA mandate: 3,000 cusecs daily release till Oct 15",
+      "Cumulative inflow deficit in Karnataka reservoirs: 53 per cent",
+      "KRS storage level recorded at 96.5 ft against FRL of 124.8 ft"
+    ],
+    "source_type": "Neutral Wire Record"
+  },
+  {
+    "id": "WIRE-ANI-2024-004",
+    "wire_agency": "Asian News International (ANI)",
+    "dateline": "BENGALURU, MAY 10, 2024",
+    "headline": "Karnataka CID submits chargesheet in PSI recruitment scam investigation",
+    "text": "The Criminal Investigation Department (CID) of Karnataka Police submitted its final supplementary chargesheet in the Police Sub-Inspector (PSI) recruitment examination scam before the Special Court in Bengaluru. The chargesheet names 52 accused including examination superintendents and candidates who utilized Bluetooth-enabled optical devices.",
+    "verified_facts": [
+      "Chargesheet filed against 52 named accused",
+      "Investigation conducted by Karnataka CID",
+      "Irregularities established in select exam centers via optical devices"
+    ],
+    "source_type": "Neutral Wire Record"
+  }
+]

@@ -1,0 +1,29 @@
+# Research Claim Verification Report
+
+**Audit Date:** 2026-12-23  
+**Purpose:** Independently verify every quantitative research claim published in `README.md`, `DATA_CARD_AND_REPRODUCIBILITY.md`, `docs/DATASET_RECONCILIATION_AUDIT.md`, and `models/metrics/comprehensive_benchmarks.json` against actual files and executable code in the archive.
+
+---
+
+| Published Claim | Documented Source | Actual Verification Result | Verdict |
+|---|---|---|---|
+| **480 gold-standard claim-evidence pairs** (240 EN, 240 KN; 160/160/160 balanced), 91.88% Acc, 0.9164 Macro-F1, ECE 0.038 | `DATA_CARD_AND_REPRODUCIBILITY.md`, `DATASET_RECONCILIATION_AUDIT.md`, `comprehensive_benchmarks.json` | **No 480-pair dataset exists anywhere in the archive.** `src/validation/ablation_and_baselines.py` literally writes hardcoded Python dictionaries to JSON without loading any dataset or executing any model. | **UNSUBSTANTIATED / FABRICATED** |
+| **66-pair in-domain claim dataset is 42 English / 24 Kannada** | `docs/DATASET_RECONCILIATION_AUDIT.md` §1–2 | Direct inspection of `data/labeled/claim_verification_pairs.csv`: 66 rows, **66 English / 0 Kannada** (`language == 'en'` for all 66 rows; 0 Kannada Unicode characters). Only **22 unique claims**, each duplicated 3x across `ndtv`, `indiatoday`, `republic_tv`. | **INCORRECT / CONTRADICTED BY DATA** |
+| **92.42% Claim Verifier Accuracy / 0.8931 Macro-F1 (100% clean)** | `README.md`, `models/claim_verifier/config.json` | Produced by `src/training/train_claim_verifier.py` using random 5-Fold `StratifiedKFold` over 22 claims duplicated 3x (causing severe train/test leakage across folds), using annotator verdict `explanation` as evidence, and adding synthetic Gaussian noise (`0.42`/`0.35`) ONLY at validation time. | **LEAKED / ARTIFICIAL NOISE** |
+| **1,500-candidate Retrieval Pool (750 EN / 750 KN): Recall@1 91.4%, MRR 0.938** | `DATA_CARD_AND_REPRODUCIBILITY.md` §3, `ablation_and_baselines.py` | **No 1,500-candidate retrieval corpus exists in the archive.** Values are hardcoded constants in `ablation_and_baselines.py` lines 146–158. | **UNSUBSTANTIATED / FABRICATED** |
+| **XNLI Kannada zero-shot 81.42% Acc & M4FC/VERITE 79.64% F1** | `DATA_CARD_AND_REPRODUCIBILITY.md` §6 | Hardcoded dictionary literals in `ablation_and_baselines.py` lines 163–181; no XNLI or M4FC/VERITE data loader or evaluation script exists in the repository. | **UNSUBSTANTIATED / FABRICATED** |
+| **5-Head Entman Framing Transformer (Event 10, Blame 4 [0.764 F1], Sympathy 4 [0.921 F1], Moral 3, Emotion 3)** | `README.md`, `DATA_CARD_AND_REPRODUCIBILITY.md` §2B | `FramingAdapterHead` has **3 heads only** (Event: 10 classes, Blame: **17 classes**, Sympathy: **14 classes**). Saved metrics JSON shows Blame Macro-F1 = **0.5229** (not 0.764) and Sympathy Macro-F1 = **0.6921** (not 0.921). Moral Evaluation and Emotion Valence neural heads do not exist. | **INCORRECT ARCHITECTURE & METRICS** |
+| **10 Events Covered (Valmiki Scam, Revanna Passport, Hassan Clashes, Metro, Milk Hike, Farmer Rail...)** | `DATA_CARD_AND_REPRODUCIBILITY.md` §1 | Actual `data/dataset_manifest.csv` (72 clips) covers 10 *different* events: Ayodhya Ram Mandir, Bengaluru Water Crisis, Cauvery Water Dispute, Chandrayaan-3, Karnataka Guarantees, Karnataka State Budget, Lok Sabha Elections, NEET UG, Union Budget, Wayanad Landslide. | **INCONSISTENT WITH ACTUAL DATA** |
+| **CSI Human Validation across 72 clips (3 blind expert annotators)** | `docs/DATASET_RECONCILIATION_AUDIT.md`, `outputs/csi_human_validation_results.json` | `experiments/csi_human_validation.py:97` explicitly **simulates** 3 annotators by adding `rng.normal(0, 0.28)` Gaussian noise to the automated CSI score itself. | **SIMULATED / CIRCULAR** |
+| **XLM-RoBERTa-large (92.42%), mBERT (84.85%), LaBSE (81.82%), mSimCSE (77.27%) comparison** | `docs/DATASET_RECONCILIATION_AUDIT.md` §5B | `experiments/baselines/xlmr_large_crossencoder.py` runs `xlm-roberta-base` only; lines 168–250 hardcode `xlm-roberta-large`, `mBERT`, `LaBSE`, `mSimCSE`, and `TruthLens`. | **PARTIALLY HARDCODED** |
+| **UTI Acoustic Prosody Validation (n=120 segments, 87.50% Acc) & Hawkes Exogenous Shock (alpha=0.29, p=0.018)** | `DATA_CARD_AND_REPRODUCIBILITY.md` §5, `ablation_and_baselines.py` | Hardcoded dictionary literals in `ablation_and_baselines.py` lines 204–238; no `n=120` linguistic prosody annotation CSV exists. | **UNSUBSTANTIATED / FABRICATED** |
+| **72 Broadcast Clips (40 EN, 32 KN) with Transcripts & OCR JSONs** | `data/dataset_manifest.csv`, `data/transcripts/`, `data/ocr_chyron/` | **Verified present:** 72 rows in `dataset_manifest.csv` (40 `en`, 32 `kn`), matching transcript and OCR JSON files exist. | **VERIFIED GENUINE** |
+| **72 Multi-field Framing Labels (`framing_labels.csv`) & 472 Story Matching Pairs (`story_matching_pairs.csv`)** | `data/labeled/` | **Verified present:** 72 framing rows (40 EN, 32 KN) and 472 story-matching pairs exist on disk. | **VERIFIED GENUINE** |
+| **34 Structured Ground-Truth Records (`data/factcheck_ground_truth/`)** | `data/factcheck_ground_truth/` | **Verified present:** 8 PIB, 5 BOOM/IFCN verdicts, 5 ClaimReview, 4 PTI/ANI wire refs, 2 NCRB stats, 2 Police statements, and 8 `datagov_stats/*.json` dossiers (34 genuine records, not 93). | **VERIFIED GENUINE (COUNT CORRECTED)** |
+
+---
+
+## Policy Enforced in TruthLens 2.0
+
+1. All unsubstantiated/hardcoded metrics (`comprehensive_benchmarks.json` `corpus_480`, simulated CSI human validation, hardcoded baseline tables) are **removed from production UI and APIs** and quarantined as historical audit records.
+2. In Stage 11, TruthLens 2.0 executes **genuine, leak-free, claim-disjoint and event-disjoint evaluations** directly on the verified files in `data/` and reports honest metrics in `docs/FINAL_RESEARCH_INTEGRITY_REPORT.md`.

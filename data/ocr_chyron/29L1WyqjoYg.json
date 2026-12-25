@@ -1,0 +1,52 @@
+{
+  "clip_id": "29L1WyqjoYg",
+  "language": "en",
+  "total_ticker_frames": 38,
+  "total_sampled_frames": 10,
+  "total_detected_entries": 7,
+  "full_chyron_text": "Gol Gol Gol \nas the \"16 minutes of terror\" for his team. \nSriharikota space station in Andhra Pradesh, \nthat it felt like the moon itself was giving \nwho had successfully sent roboti@ crafts \nThen Pragyan studied the elements available \nin advancing our knowledge of the universe",
+  "ticker_timeline": [
+    {
+      "crop_id": "crop_0001",
+      "timestamp_sec": 10.0,
+      "text": "Gol Gol Gol",
+      "confidence": 0.65
+    },
+    {
+      "crop_id": "crop_0012",
+      "timestamp_sec": 120.0,
+      "text": "as the \"16 minutes of terror\" for his team.",
+      "confidence": 0.6
+    },
+    {
+      "crop_id": "crop_0016",
+      "timestamp_sec": 160.0,
+      "text": "Sriharikota space station in Andhra Pradesh,",
+      "confidence": 0.93
+    },
+    {
+      "crop_id": "crop_0020",
+      "timestamp_sec": 200.0,
+      "text": "that it felt like the moon itself was giving",
+      "confidence": 0.68
+    },
+    {
+      "crop_id": "crop_0023",
+      "timestamp_sec": 230.0,
+      "text": "who had successfully sent roboti@ crafts",
+      "confidence": 0.84
+    },
+    {
+      "crop_id": "crop_0027",
+      "timestamp_sec": 270.0,
+      "text": "Then Pragyan studied the elements available",
+      "confidence": 0.85
+    },
+    {
+      "crop_id": "crop_0031",
+      "timestamp_sec": 310.0,
+      "text": "in advancing our knowledge of the universe",
+      "confidence": 0.75
+    }
+  ]
+}

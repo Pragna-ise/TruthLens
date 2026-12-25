@@ -1,0 +1,31 @@
+[
+  {
+    "id": "story_coalition_seat_rumor",
+    "title": "Alleged Internal Coalition Seat-Sharing Rift Speculation",
+    "date": "May 2024",
+    "category": "Political Speculation",
+    "channels_covered": ["Times Now"],
+    "sources_checked": [
+      { "name": "Press Information Bureau Fact Check", "status": "No Official Advisory / Unindexed" },
+      { "name": "Election Commission of India Gazette", "status": "No Formal Notification Filed" },
+      { "name": "Press Trust of India (PTI) Wire", "status": "Marked as Anonymous Source Only" }
+    ],
+    "unresolved_reason": "Claim relies strictly on anonymous closed-door political gossip without public minutes, signed agreements, or statutory records.",
+    "policy_disclosure": "No RRDS assigned. Excluded from channel rolling averages to prevent guessing certainty without evidence.",
+    "audit_status": "Flagged in Review Queue &bull; Awaiting Institutional Documentation"
+  },
+  {
+    "id": "story_unverified_sting_leak",
+    "title": "Unverified Covert Video Leak of Local Municipality Official",
+    "date": "April 2024",
+    "category": "Unverified Sting Operation",
+    "channels_covered": ["TV9 Kannada"],
+    "sources_checked": [
+      { "name": "Karnataka Lokayukta / Anti-Corruption Bureau", "status": "No Formal Complaint Registered" },
+      { "name": "State CID Cyber Division", "status": "Forensic Video Authenticity Unverified" }
+    ],
+    "unresolved_reason": "Video clip authenticity disputed; no official FIR lodged at the time of broadcast. Single-channel coverage prevents cross-channel consensus.",
+    "policy_disclosure": "No RRDS assigned. Excluded from channel rolling averages.",
+    "audit_status": "Flagged in Review Queue &bull; Presumption of Neutrality Preserved"
+  }
+]

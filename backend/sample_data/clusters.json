@@ -1,0 +1,83 @@
+[
+  {
+    "id": "cluster_1",
+    "name": "Cluster 1: Public Institutional Compliance",
+    "description": "Channels with high adherence to statutory government bulletins, verified judicial filings, and neutral administrative tone.",
+    "color": "#4ADE80",
+    "channels": [
+      {
+        "id": "ndtv",
+        "name": "NDTV 24x7",
+        "language": "English",
+        "rrds": 0.198,
+        "x": 220,
+        "y": 160
+      },
+      {
+        "id": "public_tv",
+        "name": "Public TV Kannada",
+        "language": "Kannada",
+        "rrds": 0.185,
+        "x": 280,
+        "y": 240
+      }
+    ],
+    "connections": [
+      { "from": "ndtv", "to": "public_tv", "weight": 0.88 }
+    ]
+  },
+  {
+    "id": "cluster_2",
+    "name": "Cluster 2: Mainstream Commercial & Regional",
+    "description": "Networks with balanced daytime reporting, strong regional focus, and moderate prime-time narrative drift.",
+    "color": "#60A5FA",
+    "channels": [
+      {
+        "id": "indiatoday",
+        "name": "India Today",
+        "language": "English",
+        "rrds": 0.362,
+        "x": 480,
+        "y": 140
+      },
+      {
+        "id": "suvarna_news",
+        "name": "Suvarna News",
+        "language": "Kannada",
+        "rrds": 0.285,
+        "x": 540,
+        "y": 220
+      }
+    ],
+    "connections": [
+      { "from": "indiatoday", "to": "suvarna_news", "weight": 0.74 }
+    ]
+  },
+  {
+    "id": "cluster_3",
+    "name": "Cluster 3: Confrontational Prime-Time",
+    "description": "Prime-time debate networks with aggressive lower-third ticker framing, first-mover speculative angles, and elevated contradiction rates.",
+    "color": "#E8A33D",
+    "channels": [
+      {
+        "id": "times_now",
+        "name": "Times Now",
+        "language": "English",
+        "rrds": 0.612,
+        "x": 720,
+        "y": 180
+      },
+      {
+        "id": "tv9_kannada",
+        "name": "TV9 Kannada",
+        "language": "Kannada",
+        "rrds": 0.520,
+        "x": 780,
+        "y": 260
+      }
+    ],
+    "connections": [
+      { "from": "times_now", "to": "tv9_kannada", "weight": 0.82 }
+    ]
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "PIB-FC-2024-001",
+    "claim": "The Central Government has introduced an 18% GST on all savings account interest and retirement pensions in Union Budget.",
+    "verdict": "FALSE",
+    "organization": "PIB Fact Check",
+    "source_url": "https://pib.gov.in/factcheck/detail.aspx?id=1284",
+    "date": "2024-07-24",
+    "related_event": "Union Budget",
+    "details": "No GST is levied on bank interest or pension payouts. Standard income tax slabs apply under existing finance bills."
+  },
+  {
+    "id": "PIB-FC-2024-002",
+    "claim": "NEET UG 2024 examination entire question paper was leaked on Telegram 24 hours prior to the nationwide examination.",
+    "verdict": "MISLEADING",
+    "organization": "PIB Fact Check / Ministry of Education",
+    "source_url": "https://pib.gov.in/factcheck/detail.aspx?id=1291",
+    "date": "2024-06-15",
+    "related_event": "NEET UG Exam Controversy",
+    "details": "CBI investigation confirmed localized malpractice and timing compromises at specific centers (Patna and Hazaribagh), but found no evidence of a nationwide advance breach on social media."
+  },
+  {
+    "id": "PIB-FC-2024-003",
+    "claim": "All candidate marks in NEET UG 2024 above 650 will be cancelled and a complete national re-exam mandated for all 24 lakh candidates.",
+    "verdict": "FALSE",
+    "organization": "PIB Fact Check",
+    "source_url": "https://pib.gov.in/factcheck/detail.aspx?id=1298",
+    "date": "2024-07-08",
+    "related_event": "NEET UG Exam Controversy",
+    "details": "Supreme Court of India dismissed petitions seeking complete cancellation of NEET UG 2024, ruling that there was no systemic compromise across the entire exam network."
+  },
+  {
+    "id": "PIB-FC-2024-004",
+    "claim": "Army and NDRF were barred from entering Wayanad landslide rescue zones until central clearances were received.",
+    "verdict": "FALSE",
+    "organization": "PIB Fact Check / Indian Army",
+    "source_url": "https://pib.gov.in/factcheck/detail.aspx?id=1305",
+    "date": "2024-08-01",
+    "related_event": "Wayanad Landslide Tragedy",
+    "details": "Southern Command Indian Army columns and NDRF battalions were mobilized within 4 hours of the landslide alert on July 30, 2024, deploying Bailey bridge engineering units directly."
+  },
+  {
+    "id": "PIB-FC-2024-005",
+    "claim": "ISRO's Pragyan Rover detected alien microbial life samples on the lunar south pole near Shiv Shakti point.",
+    "verdict": "FALSE",
+    "organization": "PIB Fact Check / ISRO",
+    "source_url": "https://pib.gov.in/factcheck/detail.aspx?id=1211",
+    "date": "2023-09-02",
+    "related_event": "Chandrayaan-3 Lunar Mission",
+    "details": "ISRO's Laser-Induced Breakdown Spectroscopy (LIBS) payload confirmed the presence of Sulphur (S), Aluminum, Calcium, Iron, and Titanium. No biological claims were made."
+  },
+  {
+    "id": "PIB-FC-2024-006",
+    "claim": "Karnataka Gruha Lakshmi DBT scheme beneficiaries will have to pay back Rs 2000 per month if household power usage exceeds 100 units.",
+    "verdict": "FALSE",
+    "organization": "PIB Fact Check / Karnataka Information Dept",
+    "source_url": "https://pib.gov.in/factcheck/detail.aspx?id=1319",
+    "date": "2024-03-12",
+    "related_event": "Karnataka Guarantees Scheme",
+    "details": "Gruha Lakshmi DBT (Rs 2,000 to woman head of family) and Gruha Jyothi (free power up to 200 units average) are independent guarantee schemes with separate criteria."
+  },
+  {
+    "id": "PIB-FC-2024-007",
+    "claim": "Bengaluru BWSSB has cut off all domestic tap water supply to private residential apartments until monsoon arrivals.",
+    "verdict": "FALSE",
+    "organization": "PIB Fact Check / BWSSB",
+    "source_url": "https://pib.gov.in/factcheck/detail.aspx?id=1327",
+    "date": "2024-04-05",
+    "related_event": "Bengaluru Water Crisis",
+    "details": "BWSSB continued supplying 1,450 MLD Cauvery water to piped domestic consumers. Restrictions were enforced only against non-essential potable water uses (washing vehicles, fountain decor)."
+  },
+  {
+    "id": "PIB-FC-2024-008",
+    "claim": "Cauvery Water Management Authority (CWMA) ordered Karnataka to release 50,000 cusecs daily during drought peak in September.",
+    "verdict": "MISLEADING",
+    "organization": "PIB Fact Check / CWMA",
+    "source_url": "https://pib.gov.in/factcheck/detail.aspx?id=1334",
+    "date": "2023-09-29",
+    "related_event": "Cauvery Water Dispute",
+    "details": "CWRC and CWMA orders mandated release of 5,000 cusecs (later reduced to 3,000 cusecs) to Biligundlu, not 50,000 cusecs as claimed in viral social media posts."
+  }
+]

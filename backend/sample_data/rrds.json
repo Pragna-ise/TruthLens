@@ -1,0 +1,102 @@
+{
+  "metric_name": "Reporting Reliability & Divergence Score (RRDS)",
+  "description": "Evidence-graded reliability and divergence metric. Lower score indicates higher factual adherence and lower editorial divergence.",
+  "formulas": {
+    "tier_1": "RRDS = 0.70 * (Contradicted Claims / Checked Claims) + 0.30 * (Framing Distance from Verified Cluster)",
+    "tier_2": "RRDS = 1.00 * (Framing Distance from Cross-Channel Consensus)",
+    "tier_3": "No RRDS Assigned (Excluded from Rolling Averages)"
+  },
+  "channel_scores": {
+    "public_tv": {
+      "channel_id": "public_tv",
+      "channel_name": "Public TV Kannada",
+      "overall_rrds": 0.185,
+      "tier_1_average": 0.177,
+      "tier_2_average": 0.193,
+      "story_scores": [
+        {"story_id": "story_cauvery_water", "rrds": 0.16, "tier": "TIER 1", "tier_color": "#4ADE80"},
+        {"story_id": "story_neet_ug", "rrds": 0.19, "tier": "TIER 1", "tier_color": "#4ADE80"},
+        {"story_id": "story_union_budget", "rrds": 0.18, "tier": "TIER 1", "tier_color": "#4ADE80"},
+        {"story_id": "story_wayanad_rescue", "rrds": 0.17, "tier": "TIER 1", "tier_color": "#4ADE80"},
+        {"story_id": "story_bengaluru_potholes", "rrds": 0.18, "tier": "TIER 2", "tier_color": "#60A5FA"},
+        {"story_id": "story_kmf_nandini", "rrds": 0.15, "tier": "TIER 2", "tier_color": "#60A5FA"},
+        {"story_id": "story_metro_yellow_line", "rrds": 0.22, "tier": "TIER 2", "tier_color": "#60A5FA"},
+        {"story_id": "story_monsoon_crop_insurance", "rrds": 0.22, "tier": "TIER 2", "tier_color": "#60A5FA"}
+      ]
+    },
+    "ndtv": {
+      "channel_id": "ndtv",
+      "channel_name": "NDTV 24x7",
+      "overall_rrds": 0.198,
+      "tier_1_average": 0.195,
+      "tier_2_average": 0.201,
+      "story_scores": [
+        {"story_id": "story_neet_ug", "rrds": 0.18, "tier": "TIER 1", "tier_color": "#4ADE80"},
+        {"story_id": "story_union_budget", "rrds": 0.19, "tier": "TIER 1", "tier_color": "#4ADE80"},
+        {"story_id": "story_cauvery_water", "rrds": 0.22, "tier": "TIER 1", "tier_color": "#4ADE80"},
+        {"story_id": "story_wayanad_rescue", "rrds": 0.19, "tier": "TIER 1", "tier_color": "#4ADE80"},
+        {"story_id": "story_bengaluru_potholes", "rrds": 0.20, "tier": "TIER 2", "tier_color": "#60A5FA"},
+        {"story_id": "story_metro_yellow_line", "rrds": 0.18, "tier": "TIER 2", "tier_color": "#60A5FA"}
+      ]
+    },
+    "suvarna_news": {
+      "channel_id": "suvarna_news",
+      "channel_name": "Suvarna News",
+      "overall_rrds": 0.285,
+      "tier_1_average": 0.285,
+      "tier_2_average": 0.285,
+      "story_scores": [
+        {"story_id": "story_cauvery_water", "rrds": 0.26, "tier": "TIER 1", "tier_color": "#4ADE80"},
+        {"story_id": "story_neet_ug", "rrds": 0.31, "tier": "TIER 1", "tier_color": "#4ADE80"},
+        {"story_id": "story_union_budget", "rrds": 0.28, "tier": "TIER 1", "tier_color": "#4ADE80"},
+        {"story_id": "story_wayanad_rescue", "rrds": 0.29, "tier": "TIER 1", "tier_color": "#4ADE80"},
+        {"story_id": "story_bengaluru_potholes", "rrds": 0.24, "tier": "TIER 2", "tier_color": "#60A5FA"},
+        {"story_id": "story_kmf_nandini", "rrds": 0.28, "tier": "TIER 2", "tier_color": "#60A5FA"},
+        {"story_id": "story_metro_yellow_line", "rrds": 0.33, "tier": "TIER 2", "tier_color": "#60A5FA"}
+      ]
+    },
+    "indiatoday": {
+      "channel_id": "indiatoday",
+      "channel_name": "India Today",
+      "overall_rrds": 0.362,
+      "tier_1_average": 0.365,
+      "tier_2_average": 0.358,
+      "story_scores": [
+        {"story_id": "story_neet_ug", "rrds": 0.34, "tier": "TIER 1", "tier_color": "#4ADE80"},
+        {"story_id": "story_union_budget", "rrds": 0.38, "tier": "TIER 1", "tier_color": "#4ADE80"},
+        {"story_id": "story_wayanad_rescue", "rrds": 0.37, "tier": "TIER 1", "tier_color": "#4ADE80"},
+        {"story_id": "story_kmf_nandini", "rrds": 0.35, "tier": "TIER 2", "tier_color": "#60A5FA"}
+      ]
+    },
+    "tv9_kannada": {
+      "channel_id": "tv9_kannada",
+      "channel_name": "TV9 Kannada",
+      "overall_rrds": 0.520,
+      "tier_1_average": 0.533,
+      "tier_2_average": 0.505,
+      "story_scores": [
+        {"story_id": "story_neet_ug", "rrds": 0.54, "tier": "TIER 1", "tier_color": "#4ADE80"},
+        {"story_id": "story_cauvery_water", "rrds": 0.50, "tier": "TIER 1", "tier_color": "#4ADE80"},
+        {"story_id": "story_wayanad_rescue", "rrds": 0.56, "tier": "TIER 1", "tier_color": "#4ADE80"},
+        {"story_id": "story_bengaluru_potholes", "rrds": 0.46, "tier": "TIER 2", "tier_color": "#60A5FA"},
+        {"story_id": "story_kmf_nandini", "rrds": 0.51, "tier": "TIER 2", "tier_color": "#60A5FA"},
+        {"story_id": "story_monsoon_crop_insurance", "rrds": 0.54, "tier": "TIER 2", "tier_color": "#60A5FA"},
+        {"story_id": "story_unverified_sting_leak", "rrds": null, "tier": "TIER 3", "tier_color": "#6B7280"}
+      ]
+    },
+    "times_now": {
+      "channel_id": "times_now",
+      "channel_name": "Times Now",
+      "overall_rrds": 0.612,
+      "tier_1_average": 0.617,
+      "tier_2_average": 0.602,
+      "story_scores": [
+        {"story_id": "story_neet_ug", "rrds": 0.64, "tier": "TIER 1", "tier_color": "#4ADE80"},
+        {"story_id": "story_union_budget", "rrds": 0.58, "tier": "TIER 1", "tier_color": "#4ADE80"},
+        {"story_id": "story_cauvery_water", "rrds": 0.63, "tier": "TIER 1", "tier_color": "#4ADE80"},
+        {"story_id": "story_monsoon_crop_insurance", "rrds": 0.60, "tier": "TIER 2", "tier_color": "#60A5FA"},
+        {"story_id": "story_coalition_seat_rumor", "rrds": null, "tier": "TIER 3", "tier_color": "#6B7280"}
+      ]
+    }
+  }
+}

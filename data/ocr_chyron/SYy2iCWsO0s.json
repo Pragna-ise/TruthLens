@@ -1,0 +1,40 @@
+{
+  "clip_id": "SYy2iCWsO0s",
+  "language": "kn",
+  "total_ticker_frames": 32,
+  "total_sampled_frames": 10,
+  "total_detected_entries": 5,
+  "full_chyron_text": "SURSCRIPED | @tvgkannada \nTelegram comftvgkannadaofficial | FOLLOW \nFacebook.comlTv \nYoutube coml@tvgkannada | SUBSCRIBE \nTv9 KANNADA Digital | FOLLOW",
+  "ticker_timeline": [
+    {
+      "crop_id": "crop_0004",
+      "timestamp_sec": 40.0,
+      "text": "SURSCRIPED | @tvgkannada",
+      "confidence": 0.58
+    },
+    {
+      "crop_id": "crop_0007",
+      "timestamp_sec": 70.0,
+      "text": "Telegram comftvgkannadaofficial | FOLLOW",
+      "confidence": 0.52
+    },
+    {
+      "crop_id": "crop_0010",
+      "timestamp_sec": 100.0,
+      "text": "Facebook.comlTv",
+      "confidence": 0.73
+    },
+    {
+      "crop_id": "crop_0013",
+      "timestamp_sec": 130.0,
+      "text": "Youtube coml@tvgkannada | SUBSCRIBE",
+      "confidence": 0.92
+    },
+    {
+      "crop_id": "crop_0017",
+      "timestamp_sec": 170.0,
+      "text": "Tv9 KANNADA Digital | FOLLOW",
+      "confidence": 0.8
+    }
+  ]
+}

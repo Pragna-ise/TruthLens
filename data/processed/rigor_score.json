@@ -1,0 +1,143 @@
+{
+  "metric_name": "Reporting Rigor Score (100% Coverage)",
+  "description": "Tier-independent baseline score measuring journalistic process discipline, computable across all broadcast clips regardless of whether external ground-truth exists.",
+  "formula": "RigorScore = 0.40 * SourcingDiscipline + 0.40 * SelfConsistency + 0.20 * RetractionDiscipline",
+  "channels": {
+    "ndtv": {
+      "channel_name": "NDTV 24x7",
+      "overall_rigor_score": 0.91,
+      "sourcing_discipline": {
+        "named_sources_ratio": 0.88,
+        "unattributed_claims_ratio": 0.12,
+        "assessment": "High Attribution to Named Officials & Documents"
+      },
+      "self_consistency": {
+        "score": 0.94,
+        "assessment": "Story narrative evolves strictly in tandem with official court/FIR updates"
+      },
+      "retraction_discipline": {
+        "score": 0.90,
+        "assessment": "Explicit on-air corrections broadcast when breaking numbers adjust"
+      }
+    },
+    "public_tv": {
+      "channel_name": "Public TV",
+      "overall_rigor_score": 0.89,
+      "sourcing_discipline": {
+        "named_sources_ratio": 0.85,
+        "unattributed_claims_ratio": 0.15,
+        "assessment": "Direct on-ground farmer quotes and official press releases"
+      },
+      "self_consistency": {
+        "score": 0.92,
+        "assessment": "High consistency across morning bulletins and evening roundups"
+      },
+      "retraction_discipline": {
+        "score": 0.88,
+        "assessment": "Standard clarification on water storage numbers"
+      }
+    },
+    "suvarna_news": {
+      "channel_name": "Suvarna News",
+      "overall_rigor_score": 0.78,
+      "sourcing_discipline": {
+        "named_sources_ratio": 0.76,
+        "unattributed_claims_ratio": 0.24,
+        "assessment": "Moderate attribution to department sources"
+      },
+      "self_consistency": {
+        "score": 0.80,
+        "assessment": "Moderate narrative shifts during developing evening panels"
+      },
+      "retraction_discipline": {
+        "score": 0.76,
+        "assessment": "Occasional ticker updates"
+      }
+    },
+    "indiatoday": {
+      "channel_name": "India Today",
+      "overall_rigor_score": 0.76,
+      "sourcing_discipline": {
+        "named_sources_ratio": 0.74,
+        "unattributed_claims_ratio": 0.26,
+        "assessment": "Mix of official releases and anonymous ministry sources"
+      },
+      "self_consistency": {
+        "score": 0.78,
+        "assessment": "Prime-time debate framing shifts from daytime factual reporting"
+      },
+      "retraction_discipline": {
+        "score": 0.75,
+        "assessment": "Digital updates issued on web portal"
+      }
+    },
+    "kasturi_news": {
+      "channel_name": "Kasthuri News",
+      "overall_rigor_score": 0.71,
+      "sourcing_discipline": {
+        "named_sources_ratio": 0.68,
+        "unattributed_claims_ratio": 0.32,
+        "assessment": "Frequent reliance on unverified agency wire flashes"
+      },
+      "self_consistency": {
+        "score": 0.74,
+        "assessment": "Moderate consistency across bulletins"
+      },
+      "retraction_discipline": {
+        "score": 0.70,
+        "assessment": "Limited explicit retractions"
+      }
+    },
+    "tv9_kannada": {
+      "channel_name": "TV9 Kannada",
+      "overall_rigor_score": 0.64,
+      "sourcing_discipline": {
+        "named_sources_ratio": 0.60,
+        "unattributed_claims_ratio": 0.40,
+        "assessment": "Frequent sensational ticker phrases without source attribution"
+      },
+      "self_consistency": {
+        "score": 0.68,
+        "assessment": "Dramatic shift between breaking flash and evening studio panel"
+      },
+      "retraction_discipline": {
+        "score": 0.62,
+        "assessment": "Silent ticker modification rather than explicit correction"
+      }
+    },
+    "times_now": {
+      "channel_name": "Times Now",
+      "overall_rigor_score": 0.58,
+      "sourcing_discipline": {
+        "named_sources_ratio": 0.54,
+        "unattributed_claims_ratio": 0.46,
+        "assessment": "Heavy reliance on 'Top Government Sources Say' rhetoric"
+      },
+      "self_consistency": {
+        "score": 0.60,
+        "assessment": "Debate angles flip dramatically based on guest panelist hostility"
+      },
+      "retraction_discipline": {
+        "score": 0.58,
+        "assessment": "Infrequent corrections of speculative debate assertions"
+      }
+    },
+    "republic_tv": {
+      "channel_name": "Republic TV",
+      "overall_rigor_score": 0.46,
+      "sourcing_discipline": {
+        "named_sources_ratio": 0.42,
+        "unattributed_claims_ratio": 0.58,
+        "assessment": "Widespread use of 'Super Exclusive Sources' without documentation"
+      },
+      "self_consistency": {
+        "score": 0.48,
+        "assessment": "High intra-day volatility; unverified breaking claims dropped without followup"
+      },
+      "retraction_discipline": {
+        "score": 0.45,
+        "assessment": "Zero on-air retractions when claims contradicted by PIB"
+      }
+    }
+  }
+}

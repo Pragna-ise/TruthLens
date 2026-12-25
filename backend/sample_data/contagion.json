@@ -1,0 +1,53 @@
+[
+  {
+    "story_id": "story_neet_ug",
+    "story_title": "NEET UG 2024 Exam Paper Leak Inquiry",
+    "originator": {
+      "channel_id": "times_now",
+      "channel_name": "Times Now",
+      "timestamp": "June 12 &bull; 19:30 IST",
+      "headline": "NATIONWIDE TELEGRAM PAPER LEAK SCAM!",
+      "blame": "Testing Agency & Coaching Mafia"
+    },
+    "timeline_points": [
+      { "channel_id": "times_now", "channel_name": "Times Now", "time": "19:30 IST", "lag_hours": 0.0, "is_first_mover": true, "similarity": 1.0 },
+      { "channel_id": "tv9_kannada", "channel_name": "TV9 Kannada", "time": "21:15 IST", "lag_hours": 1.75, "is_first_mover": false, "similarity": 0.76 },
+      { "channel_id": "indiatoday", "channel_name": "India Today", "time": "22:00 IST", "lag_hours": 2.5, "is_first_mover": false, "similarity": 0.69 },
+      { "channel_id": "public_tv", "channel_name": "Public TV", "time": "08:30 IST (+1)", "lag_hours": 13.0, "is_first_mover": false, "similarity": 0.24 },
+      { "channel_id": "ndtv", "channel_name": "NDTV 24x7", "time": "09:00 IST (+1)", "lag_hours": 13.5, "is_first_mover": false, "similarity": 0.21 }
+    ]
+  },
+  {
+    "story_id": "story_union_budget",
+    "story_title": "Union Budget 2024 Standard Deduction & Tax Policy",
+    "originator": {
+      "channel_id": "times_now",
+      "channel_name": "Times Now",
+      "timestamp": "July 23 &bull; 11:15 IST",
+      "headline": "ALL TAXES ELIMINATED UP TO 15 LAKH!",
+      "blame": "Opposition Critics"
+    },
+    "timeline_points": [
+      { "channel_id": "times_now", "channel_name": "Times Now", "time": "11:15 IST", "lag_hours": 0.0, "is_first_mover": true, "similarity": 1.0 },
+      { "channel_id": "ndtv", "channel_name": "NDTV 24x7", "time": "11:30 IST", "lag_hours": 0.25, "is_first_mover": false, "similarity": 0.18 },
+      { "channel_id": "public_tv", "channel_name": "Public TV", "time": "11:45 IST", "lag_hours": 0.5, "is_first_mover": false, "similarity": 0.22 }
+    ]
+  },
+  {
+    "story_id": "story_cauvery_water",
+    "story_title": "Cauvery Water Regulation & KRS Storage Deficit",
+    "originator": {
+      "channel_id": "public_tv",
+      "channel_name": "Public TV Kannada",
+      "timestamp": "Sept 28 &bull; 08:00 IST",
+      "headline": "ಕಾವೇರಿ ಪ್ರಾಧಿಕಾರದ ಆದೇಶ: ಮಂಡ್ಯದಲ್ಲಿ ರೈತರ ಆಕ್ರೋಶ",
+      "blame": "Authority Execution Delays"
+    },
+    "timeline_points": [
+      { "channel_id": "public_tv", "channel_name": "Public TV", "time": "08:00 IST", "lag_hours": 0.0, "is_first_mover": true, "similarity": 1.0 },
+      { "channel_id": "suvarna_news", "channel_name": "Suvarna News", "time": "08:45 IST", "lag_hours": 0.75, "is_first_mover": false, "similarity": 0.82 },
+      { "channel_id": "tv9_kannada", "channel_name": "TV9 Kannada", "time": "09:30 IST", "lag_hours": 1.5, "is_first_mover": false, "similarity": 0.79 },
+      { "channel_id": "ndtv", "channel_name": "NDTV 24x7", "time": "11:00 IST", "lag_hours": 3.0, "is_first_mover": false, "similarity": 0.35 }
+    ]
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "clip_id": "he4Wjcd0DY4",
+  "language": "en",
+  "total_ticker_frames": 16,
+  "total_sampled_frames": 10,
+  "total_detected_entries": 5,
+  "full_chyron_text": "AFTER CWRC ORDERS KARNATAKA TO RELEASE 5,000 CUSECS DAILY \nFARMERS IN KARNATAKA'S MANDYA TO STAGE PROTEST AT 10 AM \nAFTER CWRC ORDERS KARNATAKA To RELEASE 5,000 CUSECS DAILY \nFARMERS TO PROTEST AGAINST RELEASE OF WATER TO TAMIL NADU \nFAcEOFF OvER CAUvER | AFTER CWRC ORDERS KARNATAKA TO RELEASE 5,000 CUSECS DAILY",
+  "ticker_timeline": [
+    {
+      "crop_id": "crop_0001",
+      "timestamp_sec": 10.0,
+      "text": "AFTER CWRC ORDERS KARNATAKA TO RELEASE 5,000 CUSECS DAILY",
+      "confidence": 0.68
+    },
+    {
+      "crop_id": "crop_0002",
+      "timestamp_sec": 20.0,
+      "text": "FARMERS IN KARNATAKA'S MANDYA TO STAGE PROTEST AT 10 AM",
+      "confidence": 0.64
+    },
+    {
+      "crop_id": "crop_0007",
+      "timestamp_sec": 70.0,
+      "text": "AFTER CWRC ORDERS KARNATAKA To RELEASE 5,000 CUSECS DAILY",
+      "confidence": 0.64
+    },
+    {
+      "crop_id": "crop_0010",
+      "timestamp_sec": 100.0,
+      "text": "FARMERS TO PROTEST AGAINST RELEASE OF WATER TO TAMIL NADU",
+      "confidence": 0.7
+    },
+    {
+      "crop_id": "crop_0015",
+      "timestamp_sec": 150.0,
+      "text": "FAcEOFF OvER CAUvER | AFTER CWRC ORDERS KARNATAKA TO RELEASE 5,000 CUSECS DAILY",
+      "confidence": 0.61
+    }
+  ]
+}

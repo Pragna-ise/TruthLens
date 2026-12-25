@@ -1,0 +1,70 @@
+{
+  "clip_id": "Dbtf-G2Z_gw",
+  "language": "kn",
+  "total_ticker_frames": 11,
+  "total_sampled_frames": 10,
+  "total_detected_entries": 10,
+  "full_chyron_text": "ರಾತಿ ]0.80ಕ್ಕೆ \nಪಚಲಿತ ಸಂಕ್ಷಿತ್ತ ಸುಣ್ದಗಳ | ನಂಟ \nಜುಮ್ಮೆನನಿಸುವ ದೃಶ್ಯ | ಕರುಳು ಹಿಂಡುವ ಕಥೆೈ \nಕನಾ೯sಕ | ನೋಡಲೇಬಂಕಾದ ರಾಜ್ಯ ಸುಣ್ದಗಳು \nನಾಪರ್ ಸೆಷಲ್ | 7.3C \nCOMING UP | ನಮ್ಮೂರು | 757 \nಸಎಪರ್ \nನಿವು ನೋಸ್ರೂಂ | ರಾತ್ರಿ \nಕೈಂ | ಲಂಕದ ಅನಾವರಣ | ರಾಜ್ಲ: \nರಾತಿ ]0.30ಕ್ಕೆ",
+  "ticker_timeline": [
+    {
+      "crop_id": "crop_0001",
+      "timestamp_sec": 10.0,
+      "text": "ರಾತಿ ]0.80ಕ್ಕೆ",
+      "confidence": 0.65
+    },
+    {
+      "crop_id": "crop_0002",
+      "timestamp_sec": 20.0,
+      "text": "ಪಚಲಿತ ಸಂಕ್ಷಿತ್ತ ಸುಣ್ದಗಳ | ನಂಟ",
+      "confidence": 0.64
+    },
+    {
+      "crop_id": "crop_0003",
+      "timestamp_sec": 30.0,
+      "text": "ಜುಮ್ಮೆನನಿಸುವ ದೃಶ್ಯ | ಕರುಳು ಹಿಂಡುವ ಕಥೆೈ",
+      "confidence": 0.69
+    },
+    {
+      "crop_id": "crop_0004",
+      "timestamp_sec": 40.0,
+      "text": "ಕನಾ೯sಕ | ನೋಡಲೇಬಂಕಾದ ರಾಜ್ಯ ಸುಣ್ದಗಳು",
+      "confidence": 0.52
+    },
+    {
+      "crop_id": "crop_0005",
+      "timestamp_sec": 50.0,
+      "text": "ನಾಪರ್ ಸೆಷಲ್ | 7.3C",
+      "confidence": 0.52
+    },
+    {
+      "crop_id": "crop_0006",
+      "timestamp_sec": 60.0,
+      "text": "COMING UP | ನಮ್ಮೂರು | 757",
+      "confidence": 0.59
+    },
+    {
+      "crop_id": "crop_0007",
+      "timestamp_sec": 70.0,
+      "text": "ಸಎಪರ್",
+      "confidence": 0.43
+    },
+    {
+      "crop_id": "crop_0008",
+      "timestamp_sec": 80.0,
+      "text": "ನಿವು ನೋಸ್ರೂಂ | ರಾತ್ರಿ",
+      "confidence": 0.66
+    },
+    {
+      "crop_id": "crop_0009",
+      "timestamp_sec": 90.0,
+      "text": "ಕೈಂ | ಲಂಕದ ಅನಾವರಣ | ರಾಜ್ಲ:",
+      "confidence": 0.59
+    },
+    {
+      "crop_id": "crop_0010",
+      "timestamp_sec": 100.0,
+      "text": "ರಾತಿ ]0.30ಕ್ಕೆ",
+      "confidence": 0.52
+    }
+  ]
+}

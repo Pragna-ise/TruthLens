@@ -1,0 +1,40 @@
+{
+  "clip_id": "s8JWyN54h-Y",
+  "language": "kn",
+  "total_ticker_frames": 12,
+  "total_sampled_frames": 10,
+  "total_detected_entries": 5,
+  "full_chyron_text": "ಶಶರೀ, ಮಂಡ್ಯ | ವಿದಕಾ \n[istuver Itunit [estinatiuns Acruss the [luhಟ | 99456-83999 | 94816-1971 \nWWW . | taleglobat.net | ಶೆಲಸದ ಕುದುಕಾಟದಲ್ಲಿರುವ ನಿರುದ್ೋಗಿಗಳು ಇಂದೇ ಅಪ್ಲೆ | ಮಾಡಿ | ನಿಮ | ಉಗ್ಯೋಗಗ | ಯಕಸಿನ ಪಯ \nWWW. | taleglobat.net | ಕೆಲಸದ ಹುಡುಕಾಟದಲ್ಲಿರುವ ನಿರುದ್ಯೋಗಿಗಳು ಇಂದೇ ಅಪ್ಕೆ | ಮಾಡಿ | ನಿಮ | ಉದ್ಯೋಗಗ | ಯೌಸಿನ ಪಯ \nSu hscrihe | Ioin",
+  "ticker_timeline": [
+    {
+      "crop_id": "crop_0001",
+      "timestamp_sec": 10.0,
+      "text": "ಶಶರೀ, ಮಂಡ್ಯ | ವಿದಕಾ",
+      "confidence": 0.62
+    },
+    {
+      "crop_id": "crop_0002",
+      "timestamp_sec": 20.0,
+      "text": "[istuver Itunit [estinatiuns Acruss the [luhಟ | 99456-83999 | 94816-1971",
+      "confidence": 0.61
+    },
+    {
+      "crop_id": "crop_0003",
+      "timestamp_sec": 30.0,
+      "text": "WWW . | taleglobat.net | ಶೆಲಸದ ಕುದುಕಾಟದಲ್ಲಿರುವ ನಿರುದ್ೋಗಿಗಳು ಇಂದೇ ಅಪ್ಲೆ | ಮಾಡಿ | ನಿಮ | ಉಗ್ಯೋಗಗ | ಯಕಸಿನ ಪಯ",
+      "confidence": 0.65
+    },
+    {
+      "crop_id": "crop_0004",
+      "timestamp_sec": 40.0,
+      "text": "WWW. | taleglobat.net | ಕೆಲಸದ ಹುಡುಕಾಟದಲ್ಲಿರುವ ನಿರುದ್ಯೋಗಿಗಳು ಇಂದೇ ಅಪ್ಕೆ | ಮಾಡಿ | ನಿಮ | ಉದ್ಯೋಗಗ | ಯೌಸಿನ ಪಯ",
+      "confidence": 0.64
+    },
+    {
+      "crop_id": "crop_0005",
+      "timestamp_sec": 50.0,
+      "text": "Su hscrihe | Ioin",
+      "confidence": 0.68
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "clip_id": "EwC-63nEsFQ",
+  "language": "kn",
+  "total_ticker_frames": 57,
+  "total_sampled_frames": 10,
+  "total_detected_entries": 4,
+  "full_chyron_text": "SK SUPER | [TMT STEEL \nSK SUPER \nSk SUPER | [TMT STEEL \nSk SUPER",
+  "ticker_timeline": [
+    {
+      "crop_id": "crop_0006",
+      "timestamp_sec": 60.0,
+      "text": "SK SUPER | [TMT STEEL",
+      "confidence": 0.74
+    },
+    {
+      "crop_id": "crop_0012",
+      "timestamp_sec": 120.0,
+      "text": "SK SUPER",
+      "confidence": 0.7
+    },
+    {
+      "crop_id": "crop_0035",
+      "timestamp_sec": 350.0,
+      "text": "Sk SUPER | [TMT STEEL",
+      "confidence": 0.65
+    },
+    {
+      "crop_id": "crop_0052",
+      "timestamp_sec": 520.0,
+      "text": "Sk SUPER",
+      "confidence": 0.64
+    }
+  ]
+}

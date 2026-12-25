@@ -1,0 +1,3 @@
+claim_id,language,split,event_cluster_id,publisher_group,claim_source_publisher,claim_date,event_date,claim_text,supporting_evidence_urls,contradicting_evidence_urls,annotator_1_id,annotator_1_label,annotator_2_id,annotator_2_label,disagreement_flag,adjudicator_id,gold_verdict,adjudication_notes
+TL500-EN-0001,en,test,EVT_TEMPLATE_01,<PublisherGroup>,<Publisher>,2026-01-01,2026-01-01,"<Enter unique English claim>","<Primary URL>","","<ANN_ID_1>","","<ANN_ID_2>","","","","","<Human annotator rationale>"
+TL500-KN-0001,kn,test,EVT_TEMPLATE_02,<PublisherGroup>,<Publisher>,2026-01-01,2026-01-01,"<ಅನನ್ಯ ಕನ್ನಡ ಹೇಳಿಕೆಯನ್ನು ನಮೂದಿಸಿ>","<Primary URL>","","<ANN_ID_1>","","<ANN_ID_2>","","","","","<Human annotator rationale>"

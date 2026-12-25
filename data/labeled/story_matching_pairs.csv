@@ -1,0 +1,473 @@
+pair_id,clip_id_1,channel_1,lang_1,clip_id_2,channel_2,lang_2,event_1,event_2,is_same_story,pair_type
+PAIR-STY-00001,T6igRZimFd4,indiatoday,en,tjx7UH0LtrQ,suvarna_news,kn,Karnataka Guarantees Scheme,Karnataka Guarantees Scheme,1,cross_lingual_positive
+PAIR-STY-00002,lV9dq6HtXyA,indiatoday,en,M8Z6Ky7voV4,suvarna_news,kn,Union Budget,Union Budget,1,cross_lingual_positive
+PAIR-STY-00003,EwC-63nEsFQ,public_tv,kn,s8JWyN54h-Y,kasturi_news,kn,Union Budget,Cauvery Water Dispute,0,intra_lingual_negative
+PAIR-STY-00004,4YTPFJ_OAkY,ndtv,en,54oFb2z_Q6s,republic_tv,en,Karnataka State Budget,Karnataka State Budget,1,intra_lingual_en_positive
+PAIR-STY-00005,LHhK-z4iAn4,indiatoday,en,As-2myiPLWs,times_now,en,Wayanad Landslide Tragedy,Wayanad Landslide Tragedy,1,intra_lingual_en_positive
+PAIR-STY-00006,PWRnyWtYENw,ndtv,en,s8JWyN54h-Y,kasturi_news,kn,Cauvery Water Dispute,Cauvery Water Dispute,1,cross_lingual_positive
+PAIR-STY-00007,emcIO0cpODw,ndtv,en,WU_a35CWsvI,indiatoday,en,NEET UG Exam Controversy,NEET UG Exam Controversy,1,intra_lingual_en_positive
+PAIR-STY-00008,tjx7UH0LtrQ,suvarna_news,kn,G5NmCun_OAQ,public_tv,kn,Karnataka Guarantees Scheme,Wayanad Landslide Tragedy,0,intra_lingual_negative
+PAIR-STY-00009,SYy2iCWsO0s,tv9_kannada,kn,-wkGHUbt_4s,suvarna_news,kn,Wayanad Landslide Tragedy,Wayanad Landslide Tragedy,1,intra_lingual_kn_positive
+PAIR-STY-00010,g42EFTgNSos,suvarna_news,kn,aDQlqqEBzkE,times_now,en,NEET UG Exam Controversy,Chandrayaan-3 Lunar Mission,0,cross_lingual_negative
+PAIR-STY-00011,WU_a35CWsvI,indiatoday,en,Dbtf-G2Z_gw,tv9_kannada,kn,NEET UG Exam Controversy,Karnataka Guarantees Scheme,0,cross_lingual_negative
+PAIR-STY-00012,X5_uwnUfONs,indiatoday,en,in-XoZJCieA,indiatoday,en,Lok Sabha Elections,Karnataka State Budget,0,intra_lingual_negative
+PAIR-STY-00013,YC0_EhBYDvc,ndtv,en,PjIkBGv754w,times_now,en,Bengaluru Water Crisis,Bengaluru Water Crisis,1,intra_lingual_en_positive
+PAIR-STY-00014,wOwVImRyrTw,tv9_kannada,kn,tuAGCuztpR4,public_tv,kn,Karnataka State Budget,Karnataka State Budget,1,intra_lingual_kn_positive
+PAIR-STY-00015,SYoXzjVkPBo,republic_tv,en,PjIkBGv754w,times_now,en,Bengaluru Water Crisis,Bengaluru Water Crisis,1,intra_lingual_en_positive
+PAIR-STY-00016,T6igRZimFd4,indiatoday,en,tuwy4g6uHl4,public_tv,kn,Karnataka Guarantees Scheme,Karnataka Guarantees Scheme,1,cross_lingual_positive
+PAIR-STY-00017,J1-eqbyeGuU,kasturi_news,kn,SYoXzjVkPBo,republic_tv,en,Union Budget,Bengaluru Water Crisis,0,cross_lingual_negative
+PAIR-STY-00018,HHd95HxoT-g,times_now,en,XkVwYaF8Pos,tv9_kannada,kn,Cauvery Water Dispute,Cauvery Water Dispute,1,cross_lingual_positive
+PAIR-STY-00019,qJiX2xd8LK0,ndtv,en,vdlCv04IKZg,times_now,en,Union Budget,Union Budget,1,intra_lingual_en_positive
+PAIR-STY-00020,LHhK-z4iAn4,indiatoday,en,X5_uwnUfONs,indiatoday,en,Wayanad Landslide Tragedy,Lok Sabha Elections,0,intra_lingual_negative
+PAIR-STY-00021,mpmXTXbEywA,ndtv,en,tuwy4g6uHl4,public_tv,kn,Karnataka Guarantees Scheme,Karnataka Guarantees Scheme,1,cross_lingual_positive
+PAIR-STY-00022,gejVPWDNX5M,republic_tv,en,7rXZnuiw1uM,public_tv,kn,Chandrayaan-3 Lunar Mission,Chandrayaan-3 Lunar Mission,1,cross_lingual_positive
+PAIR-STY-00023,WU_a35CWsvI,indiatoday,en,PWQTDs-57Oo,republic_tv,en,NEET UG Exam Controversy,NEET UG Exam Controversy,1,intra_lingual_en_positive
+PAIR-STY-00024,g42EFTgNSos,suvarna_news,kn,PWRnyWtYENw,ndtv,en,NEET UG Exam Controversy,Cauvery Water Dispute,0,cross_lingual_negative
+PAIR-STY-00025,4YTPFJ_OAkY,ndtv,en,tuAGCuztpR4,public_tv,kn,Karnataka State Budget,Karnataka State Budget,1,cross_lingual_positive
+PAIR-STY-00026,29L1WyqjoYg,indiatoday,en,aDQlqqEBzkE,times_now,en,Chandrayaan-3 Lunar Mission,Chandrayaan-3 Lunar Mission,1,intra_lingual_en_positive
+PAIR-STY-00027,PWQTDs-57Oo,republic_tv,en,g42EFTgNSos,suvarna_news,kn,NEET UG Exam Controversy,NEET UG Exam Controversy,1,cross_lingual_positive
+PAIR-STY-00028,WwWNMeY7Hzc,republic_tv,en,tjx7UH0LtrQ,suvarna_news,kn,Karnataka Guarantees Scheme,Karnataka Guarantees Scheme,1,cross_lingual_positive
+PAIR-STY-00029,he4Wjcd0DY4,republic_tv,en,PKTRDCxAvIg,public_tv,kn,Cauvery Water Dispute,Bengaluru Water Crisis,0,cross_lingual_negative
+PAIR-STY-00030,_AVcxWF6rVk,suvarna_news,kn,s8JWyN54h-Y,kasturi_news,kn,Bengaluru Water Crisis,Cauvery Water Dispute,0,intra_lingual_negative
+PAIR-STY-00031,PjIkBGv754w,times_now,en,XkVwYaF8Pos,tv9_kannada,kn,Bengaluru Water Crisis,Cauvery Water Dispute,0,cross_lingual_negative
+PAIR-STY-00032,vdlCv04IKZg,times_now,en,ZFZemK3-BJU,ndtv,en,Union Budget,Chandrayaan-3 Lunar Mission,0,intra_lingual_negative
+PAIR-STY-00033,LMJUAoTi2lo,ndtv,en,LHhK-z4iAn4,indiatoday,en,Wayanad Landslide Tragedy,Wayanad Landslide Tragedy,1,intra_lingual_en_positive
+PAIR-STY-00034,xdzj1IQnT5E,republic_tv,en,ceKlLKBH02A,times_now,en,Lok Sabha Elections,Lok Sabha Elections,1,intra_lingual_en_positive
+PAIR-STY-00035,wOwVImRyrTw,tv9_kannada,kn,PWRnyWtYENw,ndtv,en,Karnataka State Budget,Cauvery Water Dispute,0,cross_lingual_negative
+PAIR-STY-00036,AdxebC7NlzY,ndtv,en,KYCLaPPuvg8,republic_tv,en,Ayodhya Ram Mandir Consecration,Ayodhya Ram Mandir Consecration,1,intra_lingual_en_positive
+PAIR-STY-00037,YC0_EhBYDvc,ndtv,en,PKTRDCxAvIg,public_tv,kn,Bengaluru Water Crisis,Bengaluru Water Crisis,1,cross_lingual_positive
+PAIR-STY-00038,WU_a35CWsvI,indiatoday,en,mdBPeZL_lj4,tv9_kannada,kn,NEET UG Exam Controversy,Bengaluru Water Crisis,0,cross_lingual_negative
+PAIR-STY-00039,LHhK-z4iAn4,indiatoday,en,4PsQXEGVrj0,republic_tv,en,Wayanad Landslide Tragedy,Wayanad Landslide Tragedy,1,intra_lingual_en_positive
+PAIR-STY-00040,54oFb2z_Q6s,republic_tv,en,YC0_EhBYDvc,ndtv,en,Karnataka State Budget,Bengaluru Water Crisis,0,intra_lingual_negative
+PAIR-STY-00041,OsHBQem9JYA,ndtv,en,ceKlLKBH02A,times_now,en,Lok Sabha Elections,Lok Sabha Elections,1,intra_lingual_en_positive
+PAIR-STY-00042,0m5nLicHBQI,suvarna_news,kn,G5NmCun_OAQ,public_tv,kn,Chandrayaan-3 Lunar Mission,Wayanad Landslide Tragedy,0,intra_lingual_negative
+PAIR-STY-00043,SYoXzjVkPBo,republic_tv,en,bAxUx5y5YBo,kasturi_news,kn,Bengaluru Water Crisis,Bengaluru Water Crisis,1,cross_lingual_positive
+PAIR-STY-00044,33XGoxfa3Q8,times_now,en,wOwVImRyrTw,tv9_kannada,kn,Karnataka State Budget,Karnataka State Budget,1,cross_lingual_positive
+PAIR-STY-00045,ogbmwOayCR4,times_now,en,wc2BY6lFK68,tv9_kannada,kn,NEET UG Exam Controversy,NEET UG Exam Controversy,1,cross_lingual_positive
+PAIR-STY-00046,mdBPeZL_lj4,tv9_kannada,kn,PKTRDCxAvIg,public_tv,kn,Bengaluru Water Crisis,Bengaluru Water Crisis,1,intra_lingual_kn_positive
+PAIR-STY-00047,33XGoxfa3Q8,times_now,en,WU_a35CWsvI,indiatoday,en,Karnataka State Budget,NEET UG Exam Controversy,0,intra_lingual_negative
+PAIR-STY-00048,54oFb2z_Q6s,republic_tv,en,tuAGCuztpR4,public_tv,kn,Karnataka State Budget,Karnataka State Budget,1,cross_lingual_positive
+PAIR-STY-00049,HHd95HxoT-g,times_now,en,G7R3ur_TmyA,suvarna_news,kn,Cauvery Water Dispute,Cauvery Water Dispute,1,cross_lingual_positive
+PAIR-STY-00050,Aaj0cXGd5oY,indiatoday,en,qmaoFCL4OTw,public_tv,kn,Cauvery Water Dispute,Cauvery Water Dispute,1,cross_lingual_positive
+PAIR-STY-00051,4YTPFJ_OAkY,ndtv,en,vdlCv04IKZg,times_now,en,Karnataka State Budget,Union Budget,0,intra_lingual_negative
+PAIR-STY-00052,_AVcxWF6rVk,suvarna_news,kn,bAxUx5y5YBo,kasturi_news,kn,Bengaluru Water Crisis,Bengaluru Water Crisis,1,intra_lingual_kn_positive
+PAIR-STY-00053,ur_N85ys_a4,indiatoday,en,_AVcxWF6rVk,suvarna_news,kn,Bengaluru Water Crisis,Bengaluru Water Crisis,1,cross_lingual_positive
+PAIR-STY-00054,mpmXTXbEywA,ndtv,en,WwWNMeY7Hzc,republic_tv,en,Karnataka Guarantees Scheme,Karnataka Guarantees Scheme,1,intra_lingual_en_positive
+PAIR-STY-00055,LMJUAoTi2lo,ndtv,en,8c6mT96WcVY,kasturi_news,kn,Wayanad Landslide Tragedy,Wayanad Landslide Tragedy,1,cross_lingual_positive
+PAIR-STY-00056,wc2BY6lFK68,tv9_kannada,kn,Aaj0cXGd5oY,indiatoday,en,NEET UG Exam Controversy,Cauvery Water Dispute,0,cross_lingual_negative
+PAIR-STY-00057,WwWNMeY7Hzc,republic_tv,en,Dbtf-G2Z_gw,tv9_kannada,kn,Karnataka Guarantees Scheme,Karnataka Guarantees Scheme,1,cross_lingual_positive
+PAIR-STY-00058,dEvUrNfw1uc,tv9_kannada,kn,_AVcxWF6rVk,suvarna_news,kn,Chandrayaan-3 Lunar Mission,Bengaluru Water Crisis,0,intra_lingual_negative
+PAIR-STY-00059,PWRnyWtYENw,ndtv,en,M8Z6Ky7voV4,suvarna_news,kn,Cauvery Water Dispute,Union Budget,0,cross_lingual_negative
+PAIR-STY-00060,emcIO0cpODw,ndtv,en,KU6JgogErzM,public_tv,kn,NEET UG Exam Controversy,NEET UG Exam Controversy,1,cross_lingual_positive
+PAIR-STY-00061,qJiX2xd8LK0,ndtv,en,g7xaRXjyasc,republic_tv,en,Union Budget,Union Budget,1,intra_lingual_en_positive
+PAIR-STY-00062,f3k5JYXlYVs,indiatoday,en,bAxUx5y5YBo,kasturi_news,kn,Ayodhya Ram Mandir Consecration,Bengaluru Water Crisis,0,cross_lingual_negative
+PAIR-STY-00063,V9GgYWZIzaU,tv9_kannada,kn,J1-eqbyeGuU,kasturi_news,kn,Union Budget,Union Budget,1,intra_lingual_kn_positive
+PAIR-STY-00064,T6igRZimFd4,indiatoday,en,YC0_EhBYDvc,ndtv,en,Karnataka Guarantees Scheme,Bengaluru Water Crisis,0,intra_lingual_negative
+PAIR-STY-00065,-wkGHUbt_4s,suvarna_news,kn,AdxebC7NlzY,ndtv,en,Wayanad Landslide Tragedy,Ayodhya Ram Mandir Consecration,0,cross_lingual_negative
+PAIR-STY-00066,ZFZemK3-BJU,ndtv,en,gejVPWDNX5M,republic_tv,en,Chandrayaan-3 Lunar Mission,Chandrayaan-3 Lunar Mission,1,intra_lingual_en_positive
+PAIR-STY-00067,bAxUx5y5YBo,kasturi_news,kn,7rXZnuiw1uM,public_tv,kn,Bengaluru Water Crisis,Chandrayaan-3 Lunar Mission,0,intra_lingual_negative
+PAIR-STY-00068,_AVcxWF6rVk,suvarna_news,kn,ogbmwOayCR4,times_now,en,Bengaluru Water Crisis,NEET UG Exam Controversy,0,cross_lingual_negative
+PAIR-STY-00069,wOwVImRyrTw,tv9_kannada,kn,LI0tMLZUeMU,times_now,en,Karnataka State Budget,Ayodhya Ram Mandir Consecration,0,cross_lingual_negative
+PAIR-STY-00070,4YTPFJ_OAkY,ndtv,en,V9GgYWZIzaU,tv9_kannada,kn,Karnataka State Budget,Union Budget,0,cross_lingual_negative
+PAIR-STY-00071,f3k5JYXlYVs,indiatoday,en,LI0tMLZUeMU,times_now,en,Ayodhya Ram Mandir Consecration,Ayodhya Ram Mandir Consecration,1,intra_lingual_en_positive
+PAIR-STY-00072,T6igRZimFd4,indiatoday,en,PWRnyWtYENw,ndtv,en,Karnataka Guarantees Scheme,Cauvery Water Dispute,0,intra_lingual_negative
+PAIR-STY-00073,lV9dq6HtXyA,indiatoday,en,vdlCv04IKZg,times_now,en,Union Budget,Union Budget,1,intra_lingual_en_positive
+PAIR-STY-00074,bAxUx5y5YBo,kasturi_news,kn,LMJUAoTi2lo,ndtv,en,Bengaluru Water Crisis,Wayanad Landslide Tragedy,0,cross_lingual_negative
+PAIR-STY-00075,tjx7UH0LtrQ,suvarna_news,kn,ywU1qOnmJL8,kasturi_news,kn,Karnataka Guarantees Scheme,Karnataka Guarantees Scheme,1,intra_lingual_kn_positive
+PAIR-STY-00076,WwWNMeY7Hzc,republic_tv,en,tuwy4g6uHl4,public_tv,kn,Karnataka Guarantees Scheme,Karnataka Guarantees Scheme,1,cross_lingual_positive
+PAIR-STY-00077,ur_N85ys_a4,indiatoday,en,HHd95HxoT-g,times_now,en,Bengaluru Water Crisis,Cauvery Water Dispute,0,intra_lingual_negative
+PAIR-STY-00078,LI0tMLZUeMU,times_now,en,mdBPeZL_lj4,tv9_kannada,kn,Ayodhya Ram Mandir Consecration,Bengaluru Water Crisis,0,cross_lingual_negative
+PAIR-STY-00079,g7xaRXjyasc,republic_tv,en,J1-eqbyeGuU,kasturi_news,kn,Union Budget,Union Budget,1,cross_lingual_positive
+PAIR-STY-00080,T6igRZimFd4,indiatoday,en,wM6LBK6ATe4,times_now,en,Karnataka Guarantees Scheme,Karnataka Guarantees Scheme,1,intra_lingual_en_positive
+PAIR-STY-00081,7rXZnuiw1uM,public_tv,kn,he4Wjcd0DY4,republic_tv,en,Chandrayaan-3 Lunar Mission,Cauvery Water Dispute,0,cross_lingual_negative
+PAIR-STY-00082,ceKlLKBH02A,times_now,en,8c6mT96WcVY,kasturi_news,kn,Lok Sabha Elections,Wayanad Landslide Tragedy,0,cross_lingual_negative
+PAIR-STY-00083,WU_a35CWsvI,indiatoday,en,KU6JgogErzM,public_tv,kn,NEET UG Exam Controversy,NEET UG Exam Controversy,1,cross_lingual_positive
+PAIR-STY-00084,PWRnyWtYENw,ndtv,en,WwWNMeY7Hzc,republic_tv,en,Cauvery Water Dispute,Karnataka Guarantees Scheme,0,intra_lingual_negative
+PAIR-STY-00085,qJiX2xd8LK0,ndtv,en,M8Z6Ky7voV4,suvarna_news,kn,Union Budget,Union Budget,1,cross_lingual_positive
+PAIR-STY-00086,ZFZemK3-BJU,ndtv,en,dEvUrNfw1uc,tv9_kannada,kn,Chandrayaan-3 Lunar Mission,Chandrayaan-3 Lunar Mission,1,cross_lingual_positive
+PAIR-STY-00087,29L1WyqjoYg,indiatoday,en,gejVPWDNX5M,republic_tv,en,Chandrayaan-3 Lunar Mission,Chandrayaan-3 Lunar Mission,1,intra_lingual_en_positive
+PAIR-STY-00088,he4Wjcd0DY4,republic_tv,en,tjx7UH0LtrQ,suvarna_news,kn,Cauvery Water Dispute,Karnataka Guarantees Scheme,0,cross_lingual_negative
+PAIR-STY-00089,X5_uwnUfONs,indiatoday,en,xdzj1IQnT5E,republic_tv,en,Lok Sabha Elections,Lok Sabha Elections,1,intra_lingual_en_positive
+PAIR-STY-00090,YC0_EhBYDvc,ndtv,en,SYoXzjVkPBo,republic_tv,en,Bengaluru Water Crisis,Bengaluru Water Crisis,1,intra_lingual_en_positive
+PAIR-STY-00091,wc2BY6lFK68,tv9_kannada,kn,mdBPeZL_lj4,tv9_kannada,kn,NEET UG Exam Controversy,Bengaluru Water Crisis,0,intra_lingual_negative
+PAIR-STY-00092,tuAGCuztpR4,public_tv,kn,gejVPWDNX5M,republic_tv,en,Karnataka State Budget,Chandrayaan-3 Lunar Mission,0,cross_lingual_negative
+PAIR-STY-00093,ZFZemK3-BJU,ndtv,en,f3k5JYXlYVs,indiatoday,en,Chandrayaan-3 Lunar Mission,Ayodhya Ram Mandir Consecration,0,intra_lingual_negative
+PAIR-STY-00094,29L1WyqjoYg,indiatoday,en,dEvUrNfw1uc,tv9_kannada,kn,Chandrayaan-3 Lunar Mission,Chandrayaan-3 Lunar Mission,1,cross_lingual_positive
+PAIR-STY-00095,qmaoFCL4OTw,public_tv,kn,s8JWyN54h-Y,kasturi_news,kn,Cauvery Water Dispute,Cauvery Water Dispute,1,intra_lingual_kn_positive
+PAIR-STY-00096,YC0_EhBYDvc,ndtv,en,ur_N85ys_a4,indiatoday,en,Bengaluru Water Crisis,Bengaluru Water Crisis,1,intra_lingual_en_positive
+PAIR-STY-00097,s8JWyN54h-Y,kasturi_news,kn,PjIkBGv754w,times_now,en,Cauvery Water Dispute,Bengaluru Water Crisis,0,cross_lingual_negative
+PAIR-STY-00098,wM6LBK6ATe4,times_now,en,tuwy4g6uHl4,public_tv,kn,Karnataka Guarantees Scheme,Karnataka Guarantees Scheme,1,cross_lingual_positive
+PAIR-STY-00099,4YTPFJ_OAkY,ndtv,en,tHnA96exU0Y,kasturi_news,kn,Karnataka State Budget,Karnataka State Budget,1,cross_lingual_positive
+PAIR-STY-00100,f3k5JYXlYVs,indiatoday,en,he4Wjcd0DY4,republic_tv,en,Ayodhya Ram Mandir Consecration,Cauvery Water Dispute,0,intra_lingual_negative
+PAIR-STY-00101,PKTRDCxAvIg,public_tv,kn,mpmXTXbEywA,ndtv,en,Bengaluru Water Crisis,Karnataka Guarantees Scheme,0,cross_lingual_negative
+PAIR-STY-00102,AdxebC7NlzY,ndtv,en,LI0tMLZUeMU,times_now,en,Ayodhya Ram Mandir Consecration,Ayodhya Ram Mandir Consecration,1,intra_lingual_en_positive
+PAIR-STY-00103,g42EFTgNSos,suvarna_news,kn,g7xaRXjyasc,republic_tv,en,NEET UG Exam Controversy,Union Budget,0,cross_lingual_negative
+PAIR-STY-00104,gejVPWDNX5M,republic_tv,en,J1-eqbyeGuU,kasturi_news,kn,Chandrayaan-3 Lunar Mission,Union Budget,0,cross_lingual_negative
+PAIR-STY-00105,dEvUrNfw1uc,tv9_kannada,kn,YXlS8e6CEQA,kasturi_news,kn,Chandrayaan-3 Lunar Mission,Chandrayaan-3 Lunar Mission,1,intra_lingual_kn_positive
+PAIR-STY-00106,wc2BY6lFK68,tv9_kannada,kn,wM6LBK6ATe4,times_now,en,NEET UG Exam Controversy,Karnataka Guarantees Scheme,0,cross_lingual_negative
+PAIR-STY-00107,As-2myiPLWs,times_now,en,SYy2iCWsO0s,tv9_kannada,kn,Wayanad Landslide Tragedy,Wayanad Landslide Tragedy,1,cross_lingual_positive
+PAIR-STY-00108,LMJUAoTi2lo,ndtv,en,-wkGHUbt_4s,suvarna_news,kn,Wayanad Landslide Tragedy,Wayanad Landslide Tragedy,1,cross_lingual_positive
+PAIR-STY-00109,WwWNMeY7Hzc,republic_tv,en,ceKlLKBH02A,times_now,en,Karnataka Guarantees Scheme,Lok Sabha Elections,0,intra_lingual_negative
+PAIR-STY-00110,lV9dq6HtXyA,indiatoday,en,J1-eqbyeGuU,kasturi_news,kn,Union Budget,Union Budget,1,cross_lingual_positive
+PAIR-STY-00111,V9GgYWZIzaU,tv9_kannada,kn,PjIkBGv754w,times_now,en,Union Budget,Bengaluru Water Crisis,0,cross_lingual_negative
+PAIR-STY-00112,T6igRZimFd4,indiatoday,en,Dbtf-G2Z_gw,tv9_kannada,kn,Karnataka Guarantees Scheme,Karnataka Guarantees Scheme,1,cross_lingual_positive
+PAIR-STY-00113,X5_uwnUfONs,indiatoday,en,4YTPFJ_OAkY,ndtv,en,Lok Sabha Elections,Karnataka State Budget,0,intra_lingual_negative
+PAIR-STY-00114,54oFb2z_Q6s,republic_tv,en,SYoXzjVkPBo,republic_tv,en,Karnataka State Budget,Bengaluru Water Crisis,0,intra_lingual_negative
+PAIR-STY-00115,PWQTDs-57Oo,republic_tv,en,ogbmwOayCR4,times_now,en,NEET UG Exam Controversy,NEET UG Exam Controversy,1,intra_lingual_en_positive
+PAIR-STY-00116,-wkGHUbt_4s,suvarna_news,kn,V9GgYWZIzaU,tv9_kannada,kn,Wayanad Landslide Tragedy,Union Budget,0,intra_lingual_negative
+PAIR-STY-00117,XkVwYaF8Pos,tv9_kannada,kn,qmaoFCL4OTw,public_tv,kn,Cauvery Water Dispute,Cauvery Water Dispute,1,intra_lingual_kn_positive
+PAIR-STY-00118,29L1WyqjoYg,indiatoday,en,-wkGHUbt_4s,suvarna_news,kn,Chandrayaan-3 Lunar Mission,Wayanad Landslide Tragedy,0,cross_lingual_negative
+PAIR-STY-00119,in-XoZJCieA,indiatoday,en,LI0tMLZUeMU,times_now,en,Karnataka State Budget,Ayodhya Ram Mandir Consecration,0,intra_lingual_negative
+PAIR-STY-00120,M8Z6Ky7voV4,suvarna_news,kn,mdBPeZL_lj4,tv9_kannada,kn,Union Budget,Bengaluru Water Crisis,0,intra_lingual_negative
+PAIR-STY-00121,PWRnyWtYENw,ndtv,en,XkVwYaF8Pos,tv9_kannada,kn,Cauvery Water Dispute,Cauvery Water Dispute,1,cross_lingual_positive
+PAIR-STY-00122,dEvUrNfw1uc,tv9_kannada,kn,ur_N85ys_a4,indiatoday,en,Chandrayaan-3 Lunar Mission,Bengaluru Water Crisis,0,cross_lingual_negative
+PAIR-STY-00123,PWRnyWtYENw,ndtv,en,he4Wjcd0DY4,republic_tv,en,Cauvery Water Dispute,Cauvery Water Dispute,1,intra_lingual_en_positive
+PAIR-STY-00124,0m5nLicHBQI,suvarna_news,kn,YXlS8e6CEQA,kasturi_news,kn,Chandrayaan-3 Lunar Mission,Chandrayaan-3 Lunar Mission,1,intra_lingual_kn_positive
+PAIR-STY-00125,tjx7UH0LtrQ,suvarna_news,kn,WU_a35CWsvI,indiatoday,en,Karnataka Guarantees Scheme,NEET UG Exam Controversy,0,cross_lingual_negative
+PAIR-STY-00126,7rXZnuiw1uM,public_tv,kn,YXlS8e6CEQA,kasturi_news,kn,Chandrayaan-3 Lunar Mission,Chandrayaan-3 Lunar Mission,1,intra_lingual_kn_positive
+PAIR-STY-00127,qJiX2xd8LK0,ndtv,en,J1-eqbyeGuU,kasturi_news,kn,Union Budget,Union Budget,1,cross_lingual_positive
+PAIR-STY-00128,-wkGHUbt_4s,suvarna_news,kn,PKTRDCxAvIg,public_tv,kn,Wayanad Landslide Tragedy,Bengaluru Water Crisis,0,intra_lingual_negative
+PAIR-STY-00129,EwC-63nEsFQ,public_tv,kn,M8Z6Ky7voV4,suvarna_news,kn,Union Budget,Union Budget,1,intra_lingual_kn_positive
+PAIR-STY-00130,LMJUAoTi2lo,ndtv,en,G5NmCun_OAQ,public_tv,kn,Wayanad Landslide Tragedy,Wayanad Landslide Tragedy,1,cross_lingual_positive
+PAIR-STY-00131,emcIO0cpODw,ndtv,en,ogbmwOayCR4,times_now,en,NEET UG Exam Controversy,NEET UG Exam Controversy,1,intra_lingual_en_positive
+PAIR-STY-00132,tuAGCuztpR4,public_tv,kn,ywU1qOnmJL8,kasturi_news,kn,Karnataka State Budget,Karnataka Guarantees Scheme,0,intra_lingual_negative
+PAIR-STY-00133,ceKlLKBH02A,times_now,en,in-XoZJCieA,indiatoday,en,Lok Sabha Elections,Karnataka State Budget,0,intra_lingual_negative
+PAIR-STY-00134,_AVcxWF6rVk,suvarna_news,kn,PWRnyWtYENw,ndtv,en,Bengaluru Water Crisis,Cauvery Water Dispute,0,cross_lingual_negative
+PAIR-STY-00135,PWRnyWtYENw,ndtv,en,G7R3ur_TmyA,suvarna_news,kn,Cauvery Water Dispute,Cauvery Water Dispute,1,cross_lingual_positive
+PAIR-STY-00136,29L1WyqjoYg,indiatoday,en,0m5nLicHBQI,suvarna_news,kn,Chandrayaan-3 Lunar Mission,Chandrayaan-3 Lunar Mission,1,cross_lingual_positive
+PAIR-STY-00137,emcIO0cpODw,ndtv,en,tHnA96exU0Y,kasturi_news,kn,NEET UG Exam Controversy,Karnataka State Budget,0,cross_lingual_negative
+PAIR-STY-00138,4PsQXEGVrj0,republic_tv,en,SYy2iCWsO0s,tv9_kannada,kn,Wayanad Landslide Tragedy,Wayanad Landslide Tragedy,1,cross_lingual_positive
+PAIR-STY-00139,vdlCv04IKZg,times_now,en,SYoXzjVkPBo,republic_tv,en,Union Budget,Bengaluru Water Crisis,0,intra_lingual_negative
+PAIR-STY-00140,M8Z6Ky7voV4,suvarna_news,kn,HHd95HxoT-g,times_now,en,Union Budget,Cauvery Water Dispute,0,cross_lingual_negative
+PAIR-STY-00141,PWRnyWtYENw,ndtv,en,Aaj0cXGd5oY,indiatoday,en,Cauvery Water Dispute,Cauvery Water Dispute,1,intra_lingual_en_positive
+PAIR-STY-00142,vdlCv04IKZg,times_now,en,EwC-63nEsFQ,public_tv,kn,Union Budget,Union Budget,1,cross_lingual_positive
+PAIR-STY-00143,tHnA96exU0Y,kasturi_news,kn,emcIO0cpODw,ndtv,en,Karnataka State Budget,NEET UG Exam Controversy,0,cross_lingual_negative
+PAIR-STY-00144,_AVcxWF6rVk,suvarna_news,kn,aDQlqqEBzkE,times_now,en,Bengaluru Water Crisis,Chandrayaan-3 Lunar Mission,0,cross_lingual_negative
+PAIR-STY-00145,tuwy4g6uHl4,public_tv,kn,ywU1qOnmJL8,kasturi_news,kn,Karnataka Guarantees Scheme,Karnataka Guarantees Scheme,1,intra_lingual_kn_positive
+PAIR-STY-00146,pSU8fRYaZpU,suvarna_news,kn,bAxUx5y5YBo,kasturi_news,kn,Karnataka State Budget,Bengaluru Water Crisis,0,intra_lingual_negative
+PAIR-STY-00147,gejVPWDNX5M,republic_tv,en,YXlS8e6CEQA,kasturi_news,kn,Chandrayaan-3 Lunar Mission,Chandrayaan-3 Lunar Mission,1,cross_lingual_positive
+PAIR-STY-00148,qmaoFCL4OTw,public_tv,kn,G7R3ur_TmyA,suvarna_news,kn,Cauvery Water Dispute,Cauvery Water Dispute,1,intra_lingual_kn_positive
+PAIR-STY-00149,emcIO0cpODw,ndtv,en,ur_N85ys_a4,indiatoday,en,NEET UG Exam Controversy,Bengaluru Water Crisis,0,intra_lingual_negative
+PAIR-STY-00150,XkVwYaF8Pos,tv9_kannada,kn,ceKlLKBH02A,times_now,en,Cauvery Water Dispute,Lok Sabha Elections,0,cross_lingual_negative
+PAIR-STY-00151,wM6LBK6ATe4,times_now,en,emcIO0cpODw,ndtv,en,Karnataka Guarantees Scheme,NEET UG Exam Controversy,0,intra_lingual_negative
+PAIR-STY-00152,in-XoZJCieA,indiatoday,en,T6igRZimFd4,indiatoday,en,Karnataka State Budget,Karnataka Guarantees Scheme,0,intra_lingual_negative
+PAIR-STY-00153,wM6LBK6ATe4,times_now,en,tjx7UH0LtrQ,suvarna_news,kn,Karnataka Guarantees Scheme,Karnataka Guarantees Scheme,1,cross_lingual_positive
+PAIR-STY-00154,AdxebC7NlzY,ndtv,en,f3k5JYXlYVs,indiatoday,en,Ayodhya Ram Mandir Consecration,Ayodhya Ram Mandir Consecration,1,intra_lingual_en_positive
+PAIR-STY-00155,XkVwYaF8Pos,tv9_kannada,kn,qJiX2xd8LK0,ndtv,en,Cauvery Water Dispute,Union Budget,0,cross_lingual_negative
+PAIR-STY-00156,PjIkBGv754w,times_now,en,PKTRDCxAvIg,public_tv,kn,Bengaluru Water Crisis,Bengaluru Water Crisis,1,cross_lingual_positive
+PAIR-STY-00157,4PsQXEGVrj0,republic_tv,en,-wkGHUbt_4s,suvarna_news,kn,Wayanad Landslide Tragedy,Wayanad Landslide Tragedy,1,cross_lingual_positive
+PAIR-STY-00158,LI0tMLZUeMU,times_now,en,WwWNMeY7Hzc,republic_tv,en,Ayodhya Ram Mandir Consecration,Karnataka Guarantees Scheme,0,intra_lingual_negative
+PAIR-STY-00159,-wkGHUbt_4s,suvarna_news,kn,Dbtf-G2Z_gw,tv9_kannada,kn,Wayanad Landslide Tragedy,Karnataka Guarantees Scheme,0,intra_lingual_negative
+PAIR-STY-00160,Aaj0cXGd5oY,indiatoday,en,G7R3ur_TmyA,suvarna_news,kn,Cauvery Water Dispute,Cauvery Water Dispute,1,cross_lingual_positive
+PAIR-STY-00161,X5_uwnUfONs,indiatoday,en,LMJUAoTi2lo,ndtv,en,Lok Sabha Elections,Wayanad Landslide Tragedy,0,intra_lingual_negative
+PAIR-STY-00162,29L1WyqjoYg,indiatoday,en,7rXZnuiw1uM,public_tv,kn,Chandrayaan-3 Lunar Mission,Chandrayaan-3 Lunar Mission,1,cross_lingual_positive
+PAIR-STY-00163,WwWNMeY7Hzc,republic_tv,en,emcIO0cpODw,ndtv,en,Karnataka Guarantees Scheme,NEET UG Exam Controversy,0,intra_lingual_negative
+PAIR-STY-00164,PWQTDs-57Oo,republic_tv,en,wc2BY6lFK68,tv9_kannada,kn,NEET UG Exam Controversy,NEET UG Exam Controversy,1,cross_lingual_positive
+PAIR-STY-00165,Aaj0cXGd5oY,indiatoday,en,he4Wjcd0DY4,republic_tv,en,Cauvery Water Dispute,Cauvery Water Dispute,1,intra_lingual_en_positive
+PAIR-STY-00166,G5NmCun_OAQ,public_tv,kn,-wkGHUbt_4s,suvarna_news,kn,Wayanad Landslide Tragedy,Wayanad Landslide Tragedy,1,intra_lingual_kn_positive
+PAIR-STY-00167,f3k5JYXlYVs,indiatoday,en,pSU8fRYaZpU,suvarna_news,kn,Ayodhya Ram Mandir Consecration,Karnataka State Budget,0,cross_lingual_negative
+PAIR-STY-00168,Aaj0cXGd5oY,indiatoday,en,Dbtf-G2Z_gw,tv9_kannada,kn,Cauvery Water Dispute,Karnataka Guarantees Scheme,0,cross_lingual_negative
+PAIR-STY-00169,KYCLaPPuvg8,republic_tv,en,YXlS8e6CEQA,kasturi_news,kn,Ayodhya Ram Mandir Consecration,Chandrayaan-3 Lunar Mission,0,cross_lingual_negative
+PAIR-STY-00170,pSU8fRYaZpU,suvarna_news,kn,tHnA96exU0Y,kasturi_news,kn,Karnataka State Budget,Karnataka State Budget,1,intra_lingual_kn_positive
+PAIR-STY-00171,mpmXTXbEywA,ndtv,en,PWRnyWtYENw,ndtv,en,Karnataka Guarantees Scheme,Cauvery Water Dispute,0,intra_lingual_negative
+PAIR-STY-00172,PjIkBGv754w,times_now,en,-wkGHUbt_4s,suvarna_news,kn,Bengaluru Water Crisis,Wayanad Landslide Tragedy,0,cross_lingual_negative
+PAIR-STY-00173,tuwy4g6uHl4,public_tv,kn,33XGoxfa3Q8,times_now,en,Karnataka Guarantees Scheme,Karnataka State Budget,0,cross_lingual_negative
+PAIR-STY-00174,aDQlqqEBzkE,times_now,en,0m5nLicHBQI,suvarna_news,kn,Chandrayaan-3 Lunar Mission,Chandrayaan-3 Lunar Mission,1,cross_lingual_positive
+PAIR-STY-00175,8c6mT96WcVY,kasturi_news,kn,XkVwYaF8Pos,tv9_kannada,kn,Wayanad Landslide Tragedy,Cauvery Water Dispute,0,intra_lingual_negative
+PAIR-STY-00176,tuwy4g6uHl4,public_tv,kn,tjx7UH0LtrQ,suvarna_news,kn,Karnataka Guarantees Scheme,Karnataka Guarantees Scheme,1,intra_lingual_kn_positive
+PAIR-STY-00177,pSU8fRYaZpU,suvarna_news,kn,mpmXTXbEywA,ndtv,en,Karnataka State Budget,Karnataka Guarantees Scheme,0,cross_lingual_negative
+PAIR-STY-00178,SYoXzjVkPBo,republic_tv,en,Aaj0cXGd5oY,indiatoday,en,Bengaluru Water Crisis,Cauvery Water Dispute,0,intra_lingual_negative
+PAIR-STY-00179,XkVwYaF8Pos,tv9_kannada,kn,G7R3ur_TmyA,suvarna_news,kn,Cauvery Water Dispute,Cauvery Water Dispute,1,intra_lingual_kn_positive
+PAIR-STY-00180,WU_a35CWsvI,indiatoday,en,g42EFTgNSos,suvarna_news,kn,NEET UG Exam Controversy,NEET UG Exam Controversy,1,cross_lingual_positive
+PAIR-STY-00181,LMJUAoTi2lo,ndtv,en,KYCLaPPuvg8,republic_tv,en,Wayanad Landslide Tragedy,Ayodhya Ram Mandir Consecration,0,intra_lingual_negative
+PAIR-STY-00182,emcIO0cpODw,ndtv,en,U8WRRSOdAdE,kasturi_news,kn,NEET UG Exam Controversy,NEET UG Exam Controversy,1,cross_lingual_positive
+PAIR-STY-00183,mpmXTXbEywA,ndtv,en,T6igRZimFd4,indiatoday,en,Karnataka Guarantees Scheme,Karnataka Guarantees Scheme,1,intra_lingual_en_positive
+PAIR-STY-00184,in-XoZJCieA,indiatoday,en,wM6LBK6ATe4,times_now,en,Karnataka State Budget,Karnataka Guarantees Scheme,0,intra_lingual_negative
+PAIR-STY-00185,tuwy4g6uHl4,public_tv,kn,29L1WyqjoYg,indiatoday,en,Karnataka Guarantees Scheme,Chandrayaan-3 Lunar Mission,0,cross_lingual_negative
+PAIR-STY-00186,ZFZemK3-BJU,ndtv,en,7rXZnuiw1uM,public_tv,kn,Chandrayaan-3 Lunar Mission,Chandrayaan-3 Lunar Mission,1,cross_lingual_positive
+PAIR-STY-00187,AdxebC7NlzY,ndtv,en,emcIO0cpODw,ndtv,en,Ayodhya Ram Mandir Consecration,NEET UG Exam Controversy,0,intra_lingual_negative
+PAIR-STY-00188,LMJUAoTi2lo,ndtv,en,As-2myiPLWs,times_now,en,Wayanad Landslide Tragedy,Wayanad Landslide Tragedy,1,intra_lingual_en_positive
+PAIR-STY-00189,tuAGCuztpR4,public_tv,kn,tHnA96exU0Y,kasturi_news,kn,Karnataka State Budget,Karnataka State Budget,1,intra_lingual_kn_positive
+PAIR-STY-00190,U8WRRSOdAdE,kasturi_news,kn,G7R3ur_TmyA,suvarna_news,kn,NEET UG Exam Controversy,Cauvery Water Dispute,0,intra_lingual_negative
+PAIR-STY-00191,tuwy4g6uHl4,public_tv,kn,lV9dq6HtXyA,indiatoday,en,Karnataka Guarantees Scheme,Union Budget,0,cross_lingual_negative
+PAIR-STY-00192,V9GgYWZIzaU,tv9_kannada,kn,EwC-63nEsFQ,public_tv,kn,Union Budget,Union Budget,1,intra_lingual_kn_positive
+PAIR-STY-00193,wc2BY6lFK68,tv9_kannada,kn,g42EFTgNSos,suvarna_news,kn,NEET UG Exam Controversy,NEET UG Exam Controversy,1,intra_lingual_kn_positive
+PAIR-STY-00194,PWQTDs-57Oo,republic_tv,en,KU6JgogErzM,public_tv,kn,NEET UG Exam Controversy,NEET UG Exam Controversy,1,cross_lingual_positive
+PAIR-STY-00195,OsHBQem9JYA,ndtv,en,xdzj1IQnT5E,republic_tv,en,Lok Sabha Elections,Lok Sabha Elections,1,intra_lingual_en_positive
+PAIR-STY-00196,PjIkBGv754w,times_now,en,mdBPeZL_lj4,tv9_kannada,kn,Bengaluru Water Crisis,Bengaluru Water Crisis,1,cross_lingual_positive
+PAIR-STY-00197,ZFZemK3-BJU,ndtv,en,qmaoFCL4OTw,public_tv,kn,Chandrayaan-3 Lunar Mission,Cauvery Water Dispute,0,cross_lingual_negative
+PAIR-STY-00198,Aaj0cXGd5oY,indiatoday,en,lV9dq6HtXyA,indiatoday,en,Cauvery Water Dispute,Union Budget,0,intra_lingual_negative
+PAIR-STY-00199,SYoXzjVkPBo,republic_tv,en,_AVcxWF6rVk,suvarna_news,kn,Bengaluru Water Crisis,Bengaluru Water Crisis,1,cross_lingual_positive
+PAIR-STY-00200,mdBPeZL_lj4,tv9_kannada,kn,_AVcxWF6rVk,suvarna_news,kn,Bengaluru Water Crisis,Bengaluru Water Crisis,1,intra_lingual_kn_positive
+PAIR-STY-00201,EwC-63nEsFQ,public_tv,kn,J1-eqbyeGuU,kasturi_news,kn,Union Budget,Union Budget,1,intra_lingual_kn_positive
+PAIR-STY-00202,X5_uwnUfONs,indiatoday,en,gejVPWDNX5M,republic_tv,en,Lok Sabha Elections,Chandrayaan-3 Lunar Mission,0,intra_lingual_negative
+PAIR-STY-00203,wM6LBK6ATe4,times_now,en,ur_N85ys_a4,indiatoday,en,Karnataka Guarantees Scheme,Bengaluru Water Crisis,0,intra_lingual_negative
+PAIR-STY-00204,29L1WyqjoYg,indiatoday,en,tuwy4g6uHl4,public_tv,kn,Chandrayaan-3 Lunar Mission,Karnataka Guarantees Scheme,0,cross_lingual_negative
+PAIR-STY-00205,7rXZnuiw1uM,public_tv,kn,0m5nLicHBQI,suvarna_news,kn,Chandrayaan-3 Lunar Mission,Chandrayaan-3 Lunar Mission,1,intra_lingual_kn_positive
+PAIR-STY-00206,SYoXzjVkPBo,republic_tv,en,qmaoFCL4OTw,public_tv,kn,Bengaluru Water Crisis,Cauvery Water Dispute,0,cross_lingual_negative
+PAIR-STY-00207,V9GgYWZIzaU,tv9_kannada,kn,WwWNMeY7Hzc,republic_tv,en,Union Budget,Karnataka Guarantees Scheme,0,cross_lingual_negative
+PAIR-STY-00208,4YTPFJ_OAkY,ndtv,en,pSU8fRYaZpU,suvarna_news,kn,Karnataka State Budget,Karnataka State Budget,1,cross_lingual_positive
+PAIR-STY-00209,G5NmCun_OAQ,public_tv,kn,8c6mT96WcVY,kasturi_news,kn,Wayanad Landslide Tragedy,Wayanad Landslide Tragedy,1,intra_lingual_kn_positive
+PAIR-STY-00210,OsHBQem9JYA,ndtv,en,X5_uwnUfONs,indiatoday,en,Lok Sabha Elections,Lok Sabha Elections,1,intra_lingual_en_positive
+PAIR-STY-00211,LMJUAoTi2lo,ndtv,en,4PsQXEGVrj0,republic_tv,en,Wayanad Landslide Tragedy,Wayanad Landslide Tragedy,1,intra_lingual_en_positive
+PAIR-STY-00212,lV9dq6HtXyA,indiatoday,en,tjx7UH0LtrQ,suvarna_news,kn,Union Budget,Karnataka Guarantees Scheme,0,cross_lingual_negative
+PAIR-STY-00213,33XGoxfa3Q8,times_now,en,WwWNMeY7Hzc,republic_tv,en,Karnataka State Budget,Karnataka Guarantees Scheme,0,intra_lingual_negative
+PAIR-STY-00214,aDQlqqEBzkE,times_now,en,s8JWyN54h-Y,kasturi_news,kn,Chandrayaan-3 Lunar Mission,Cauvery Water Dispute,0,cross_lingual_negative
+PAIR-STY-00215,xdzj1IQnT5E,republic_tv,en,M8Z6Ky7voV4,suvarna_news,kn,Lok Sabha Elections,Union Budget,0,cross_lingual_negative
+PAIR-STY-00216,PjIkBGv754w,times_now,en,wM6LBK6ATe4,times_now,en,Bengaluru Water Crisis,Karnataka Guarantees Scheme,0,intra_lingual_negative
+PAIR-STY-00217,KU6JgogErzM,public_tv,kn,U8WRRSOdAdE,kasturi_news,kn,NEET UG Exam Controversy,NEET UG Exam Controversy,1,intra_lingual_kn_positive
+PAIR-STY-00218,aDQlqqEBzkE,times_now,en,dEvUrNfw1uc,tv9_kannada,kn,Chandrayaan-3 Lunar Mission,Chandrayaan-3 Lunar Mission,1,cross_lingual_positive
+PAIR-STY-00219,As-2myiPLWs,times_now,en,emcIO0cpODw,ndtv,en,Wayanad Landslide Tragedy,NEET UG Exam Controversy,0,intra_lingual_negative
+PAIR-STY-00220,ceKlLKBH02A,times_now,en,wOwVImRyrTw,tv9_kannada,kn,Lok Sabha Elections,Karnataka State Budget,0,cross_lingual_negative
+PAIR-STY-00221,ur_N85ys_a4,indiatoday,en,PKTRDCxAvIg,public_tv,kn,Bengaluru Water Crisis,Bengaluru Water Crisis,1,cross_lingual_positive
+PAIR-STY-00222,tjx7UH0LtrQ,suvarna_news,kn,As-2myiPLWs,times_now,en,Karnataka Guarantees Scheme,Wayanad Landslide Tragedy,0,cross_lingual_negative
+PAIR-STY-00223,8c6mT96WcVY,kasturi_news,kn,54oFb2z_Q6s,republic_tv,en,Wayanad Landslide Tragedy,Karnataka State Budget,0,cross_lingual_negative
+PAIR-STY-00224,4YTPFJ_OAkY,ndtv,en,33XGoxfa3Q8,times_now,en,Karnataka State Budget,Karnataka State Budget,1,intra_lingual_en_positive
+PAIR-STY-00225,lV9dq6HtXyA,indiatoday,en,SYoXzjVkPBo,republic_tv,en,Union Budget,Bengaluru Water Crisis,0,intra_lingual_negative
+PAIR-STY-00226,7rXZnuiw1uM,public_tv,kn,wc2BY6lFK68,tv9_kannada,kn,Chandrayaan-3 Lunar Mission,NEET UG Exam Controversy,0,intra_lingual_negative
+PAIR-STY-00227,wM6LBK6ATe4,times_now,en,ceKlLKBH02A,times_now,en,Karnataka Guarantees Scheme,Lok Sabha Elections,0,intra_lingual_negative
+PAIR-STY-00228,he4Wjcd0DY4,republic_tv,en,s8JWyN54h-Y,kasturi_news,kn,Cauvery Water Dispute,Cauvery Water Dispute,1,cross_lingual_positive
+PAIR-STY-00229,mpmXTXbEywA,ndtv,en,tjx7UH0LtrQ,suvarna_news,kn,Karnataka Guarantees Scheme,Karnataka Guarantees Scheme,1,cross_lingual_positive
+PAIR-STY-00230,aDQlqqEBzkE,times_now,en,33XGoxfa3Q8,times_now,en,Chandrayaan-3 Lunar Mission,Karnataka State Budget,0,intra_lingual_negative
+PAIR-STY-00231,aDQlqqEBzkE,times_now,en,7rXZnuiw1uM,public_tv,kn,Chandrayaan-3 Lunar Mission,Chandrayaan-3 Lunar Mission,1,cross_lingual_positive
+PAIR-STY-00232,qJiX2xd8LK0,ndtv,en,KYCLaPPuvg8,republic_tv,en,Union Budget,Ayodhya Ram Mandir Consecration,0,intra_lingual_negative
+PAIR-STY-00233,LHhK-z4iAn4,indiatoday,en,G5NmCun_OAQ,public_tv,kn,Wayanad Landslide Tragedy,Wayanad Landslide Tragedy,1,cross_lingual_positive
+PAIR-STY-00234,WwWNMeY7Hzc,republic_tv,en,LI0tMLZUeMU,times_now,en,Karnataka Guarantees Scheme,Ayodhya Ram Mandir Consecration,0,intra_lingual_negative
+PAIR-STY-00235,gejVPWDNX5M,republic_tv,en,0m5nLicHBQI,suvarna_news,kn,Chandrayaan-3 Lunar Mission,Chandrayaan-3 Lunar Mission,1,cross_lingual_positive
+PAIR-STY-00236,PKTRDCxAvIg,public_tv,kn,XkVwYaF8Pos,tv9_kannada,kn,Bengaluru Water Crisis,Cauvery Water Dispute,0,intra_lingual_negative
+PAIR-STY-00237,4YTPFJ_OAkY,ndtv,en,in-XoZJCieA,indiatoday,en,Karnataka State Budget,Karnataka State Budget,1,intra_lingual_en_positive
+PAIR-STY-00238,KYCLaPPuvg8,republic_tv,en,dEvUrNfw1uc,tv9_kannada,kn,Ayodhya Ram Mandir Consecration,Chandrayaan-3 Lunar Mission,0,cross_lingual_negative
+PAIR-STY-00239,xdzj1IQnT5E,republic_tv,en,ywU1qOnmJL8,kasturi_news,kn,Lok Sabha Elections,Karnataka Guarantees Scheme,0,cross_lingual_negative
+PAIR-STY-00240,Aaj0cXGd5oY,indiatoday,en,33XGoxfa3Q8,times_now,en,Cauvery Water Dispute,Karnataka State Budget,0,intra_lingual_negative
+PAIR-STY-00241,0m5nLicHBQI,suvarna_news,kn,g42EFTgNSos,suvarna_news,kn,Chandrayaan-3 Lunar Mission,NEET UG Exam Controversy,0,intra_lingual_negative
+PAIR-STY-00242,wM6LBK6ATe4,times_now,en,4PsQXEGVrj0,republic_tv,en,Karnataka Guarantees Scheme,Wayanad Landslide Tragedy,0,intra_lingual_negative
+PAIR-STY-00243,ZFZemK3-BJU,ndtv,en,YC0_EhBYDvc,ndtv,en,Chandrayaan-3 Lunar Mission,Bengaluru Water Crisis,0,intra_lingual_negative
+PAIR-STY-00244,_AVcxWF6rVk,suvarna_news,kn,ywU1qOnmJL8,kasturi_news,kn,Bengaluru Water Crisis,Karnataka Guarantees Scheme,0,intra_lingual_negative
+PAIR-STY-00245,qJiX2xd8LK0,ndtv,en,X5_uwnUfONs,indiatoday,en,Union Budget,Lok Sabha Elections,0,intra_lingual_negative
+PAIR-STY-00246,mdBPeZL_lj4,tv9_kannada,kn,8c6mT96WcVY,kasturi_news,kn,Bengaluru Water Crisis,Wayanad Landslide Tragedy,0,intra_lingual_negative
+PAIR-STY-00247,LHhK-z4iAn4,indiatoday,en,7rXZnuiw1uM,public_tv,kn,Wayanad Landslide Tragedy,Chandrayaan-3 Lunar Mission,0,cross_lingual_negative
+PAIR-STY-00248,vdlCv04IKZg,times_now,en,J1-eqbyeGuU,kasturi_news,kn,Union Budget,Union Budget,1,cross_lingual_positive
+PAIR-STY-00249,KYCLaPPuvg8,republic_tv,en,ur_N85ys_a4,indiatoday,en,Ayodhya Ram Mandir Consecration,Bengaluru Water Crisis,0,intra_lingual_negative
+PAIR-STY-00250,ZFZemK3-BJU,ndtv,en,Dbtf-G2Z_gw,tv9_kannada,kn,Chandrayaan-3 Lunar Mission,Karnataka Guarantees Scheme,0,cross_lingual_negative
+PAIR-STY-00251,g7xaRXjyasc,republic_tv,en,M8Z6Ky7voV4,suvarna_news,kn,Union Budget,Union Budget,1,cross_lingual_positive
+PAIR-STY-00252,mdBPeZL_lj4,tv9_kannada,kn,bAxUx5y5YBo,kasturi_news,kn,Bengaluru Water Crisis,Bengaluru Water Crisis,1,intra_lingual_kn_positive
+PAIR-STY-00253,ZFZemK3-BJU,ndtv,en,aDQlqqEBzkE,times_now,en,Chandrayaan-3 Lunar Mission,Chandrayaan-3 Lunar Mission,1,intra_lingual_en_positive
+PAIR-STY-00254,HHd95HxoT-g,times_now,en,s8JWyN54h-Y,kasturi_news,kn,Cauvery Water Dispute,Cauvery Water Dispute,1,cross_lingual_positive
+PAIR-STY-00255,lV9dq6HtXyA,indiatoday,en,V9GgYWZIzaU,tv9_kannada,kn,Union Budget,Union Budget,1,cross_lingual_positive
+PAIR-STY-00256,wM6LBK6ATe4,times_now,en,ZFZemK3-BJU,ndtv,en,Karnataka Guarantees Scheme,Chandrayaan-3 Lunar Mission,0,intra_lingual_negative
+PAIR-STY-00257,G5NmCun_OAQ,public_tv,kn,X5_uwnUfONs,indiatoday,en,Wayanad Landslide Tragedy,Lok Sabha Elections,0,cross_lingual_negative
+PAIR-STY-00258,54oFb2z_Q6s,republic_tv,en,pSU8fRYaZpU,suvarna_news,kn,Karnataka State Budget,Karnataka State Budget,1,cross_lingual_positive
+PAIR-STY-00259,tHnA96exU0Y,kasturi_news,kn,SYy2iCWsO0s,tv9_kannada,kn,Karnataka State Budget,Wayanad Landslide Tragedy,0,intra_lingual_negative
+PAIR-STY-00260,LI0tMLZUeMU,times_now,en,s8JWyN54h-Y,kasturi_news,kn,Ayodhya Ram Mandir Consecration,Cauvery Water Dispute,0,cross_lingual_negative
+PAIR-STY-00261,LMJUAoTi2lo,ndtv,en,X5_uwnUfONs,indiatoday,en,Wayanad Landslide Tragedy,Lok Sabha Elections,0,intra_lingual_negative
+PAIR-STY-00262,PWQTDs-57Oo,republic_tv,en,KYCLaPPuvg8,republic_tv,en,NEET UG Exam Controversy,Ayodhya Ram Mandir Consecration,0,intra_lingual_negative
+PAIR-STY-00263,qJiX2xd8LK0,ndtv,en,ur_N85ys_a4,indiatoday,en,Union Budget,Bengaluru Water Crisis,0,intra_lingual_negative
+PAIR-STY-00264,4PsQXEGVrj0,republic_tv,en,G5NmCun_OAQ,public_tv,kn,Wayanad Landslide Tragedy,Wayanad Landslide Tragedy,1,cross_lingual_positive
+PAIR-STY-00265,wc2BY6lFK68,tv9_kannada,kn,U8WRRSOdAdE,kasturi_news,kn,NEET UG Exam Controversy,NEET UG Exam Controversy,1,intra_lingual_kn_positive
+PAIR-STY-00266,0m5nLicHBQI,suvarna_news,kn,V9GgYWZIzaU,tv9_kannada,kn,Chandrayaan-3 Lunar Mission,Union Budget,0,intra_lingual_negative
+PAIR-STY-00267,AdxebC7NlzY,ndtv,en,7rXZnuiw1uM,public_tv,kn,Ayodhya Ram Mandir Consecration,Chandrayaan-3 Lunar Mission,0,cross_lingual_negative
+PAIR-STY-00268,WU_a35CWsvI,indiatoday,en,wc2BY6lFK68,tv9_kannada,kn,NEET UG Exam Controversy,NEET UG Exam Controversy,1,cross_lingual_positive
+PAIR-STY-00269,tuwy4g6uHl4,public_tv,kn,YXlS8e6CEQA,kasturi_news,kn,Karnataka Guarantees Scheme,Chandrayaan-3 Lunar Mission,0,intra_lingual_negative
+PAIR-STY-00270,s8JWyN54h-Y,kasturi_news,kn,M8Z6Ky7voV4,suvarna_news,kn,Cauvery Water Dispute,Union Budget,0,intra_lingual_negative
+PAIR-STY-00271,Dbtf-G2Z_gw,tv9_kannada,kn,tjx7UH0LtrQ,suvarna_news,kn,Karnataka Guarantees Scheme,Karnataka Guarantees Scheme,1,intra_lingual_kn_positive
+PAIR-STY-00272,X5_uwnUfONs,indiatoday,en,ceKlLKBH02A,times_now,en,Lok Sabha Elections,Lok Sabha Elections,1,intra_lingual_en_positive
+PAIR-STY-00273,HHd95HxoT-g,times_now,en,qmaoFCL4OTw,public_tv,kn,Cauvery Water Dispute,Cauvery Water Dispute,1,cross_lingual_positive
+PAIR-STY-00274,YC0_EhBYDvc,ndtv,en,_AVcxWF6rVk,suvarna_news,kn,Bengaluru Water Crisis,Bengaluru Water Crisis,1,cross_lingual_positive
+PAIR-STY-00275,4PsQXEGVrj0,republic_tv,en,As-2myiPLWs,times_now,en,Wayanad Landslide Tragedy,Wayanad Landslide Tragedy,1,intra_lingual_en_positive
+PAIR-STY-00276,aDQlqqEBzkE,times_now,en,J1-eqbyeGuU,kasturi_news,kn,Chandrayaan-3 Lunar Mission,Union Budget,0,cross_lingual_negative
+PAIR-STY-00277,T6igRZimFd4,indiatoday,en,dEvUrNfw1uc,tv9_kannada,kn,Karnataka Guarantees Scheme,Chandrayaan-3 Lunar Mission,0,cross_lingual_negative
+PAIR-STY-00278,Dbtf-G2Z_gw,tv9_kannada,kn,X5_uwnUfONs,indiatoday,en,Karnataka Guarantees Scheme,Lok Sabha Elections,0,cross_lingual_negative
+PAIR-STY-00279,Aaj0cXGd5oY,indiatoday,en,7rXZnuiw1uM,public_tv,kn,Cauvery Water Dispute,Chandrayaan-3 Lunar Mission,0,cross_lingual_negative
+PAIR-STY-00280,AdxebC7NlzY,ndtv,en,WwWNMeY7Hzc,republic_tv,en,Ayodhya Ram Mandir Consecration,Karnataka Guarantees Scheme,0,intra_lingual_negative
+PAIR-STY-00281,in-XoZJCieA,indiatoday,en,tuAGCuztpR4,public_tv,kn,Karnataka State Budget,Karnataka State Budget,1,cross_lingual_positive
+PAIR-STY-00282,he4Wjcd0DY4,republic_tv,en,qmaoFCL4OTw,public_tv,kn,Cauvery Water Dispute,Cauvery Water Dispute,1,cross_lingual_positive
+PAIR-STY-00283,T6igRZimFd4,indiatoday,en,ywU1qOnmJL8,kasturi_news,kn,Karnataka Guarantees Scheme,Karnataka Guarantees Scheme,1,cross_lingual_positive
+PAIR-STY-00284,-wkGHUbt_4s,suvarna_news,kn,pSU8fRYaZpU,suvarna_news,kn,Wayanad Landslide Tragedy,Karnataka State Budget,0,intra_lingual_negative
+PAIR-STY-00285,KYCLaPPuvg8,republic_tv,en,LI0tMLZUeMU,times_now,en,Ayodhya Ram Mandir Consecration,Ayodhya Ram Mandir Consecration,1,intra_lingual_en_positive
+PAIR-STY-00286,U8WRRSOdAdE,kasturi_news,kn,HHd95HxoT-g,times_now,en,NEET UG Exam Controversy,Cauvery Water Dispute,0,cross_lingual_negative
+PAIR-STY-00287,wOwVImRyrTw,tv9_kannada,kn,pSU8fRYaZpU,suvarna_news,kn,Karnataka State Budget,Karnataka State Budget,1,intra_lingual_kn_positive
+PAIR-STY-00288,tuAGCuztpR4,public_tv,kn,pSU8fRYaZpU,suvarna_news,kn,Karnataka State Budget,Karnataka State Budget,1,intra_lingual_kn_positive
+PAIR-STY-00289,tuwy4g6uHl4,public_tv,kn,LMJUAoTi2lo,ndtv,en,Karnataka Guarantees Scheme,Wayanad Landslide Tragedy,0,cross_lingual_negative
+PAIR-STY-00290,33XGoxfa3Q8,times_now,en,pSU8fRYaZpU,suvarna_news,kn,Karnataka State Budget,Karnataka State Budget,1,cross_lingual_positive
+PAIR-STY-00291,qJiX2xd8LK0,ndtv,en,EwC-63nEsFQ,public_tv,kn,Union Budget,Union Budget,1,cross_lingual_positive
+PAIR-STY-00292,emcIO0cpODw,ndtv,en,SYy2iCWsO0s,tv9_kannada,kn,NEET UG Exam Controversy,Wayanad Landslide Tragedy,0,cross_lingual_negative
+PAIR-STY-00293,ZFZemK3-BJU,ndtv,en,OsHBQem9JYA,ndtv,en,Chandrayaan-3 Lunar Mission,Lok Sabha Elections,0,intra_lingual_negative
+PAIR-STY-00294,tjx7UH0LtrQ,suvarna_news,kn,4PsQXEGVrj0,republic_tv,en,Karnataka Guarantees Scheme,Wayanad Landslide Tragedy,0,cross_lingual_negative
+PAIR-STY-00295,ogbmwOayCR4,times_now,en,g42EFTgNSos,suvarna_news,kn,NEET UG Exam Controversy,NEET UG Exam Controversy,1,cross_lingual_positive
+PAIR-STY-00296,XkVwYaF8Pos,tv9_kannada,kn,YC0_EhBYDvc,ndtv,en,Cauvery Water Dispute,Bengaluru Water Crisis,0,cross_lingual_negative
+PAIR-STY-00297,X5_uwnUfONs,indiatoday,en,PWQTDs-57Oo,republic_tv,en,Lok Sabha Elections,NEET UG Exam Controversy,0,intra_lingual_negative
+PAIR-STY-00298,HHd95HxoT-g,times_now,en,_AVcxWF6rVk,suvarna_news,kn,Cauvery Water Dispute,Bengaluru Water Crisis,0,cross_lingual_negative
+PAIR-STY-00299,OsHBQem9JYA,ndtv,en,54oFb2z_Q6s,republic_tv,en,Lok Sabha Elections,Karnataka State Budget,0,intra_lingual_negative
+PAIR-STY-00300,Dbtf-G2Z_gw,tv9_kannada,kn,xdzj1IQnT5E,republic_tv,en,Karnataka Guarantees Scheme,Lok Sabha Elections,0,cross_lingual_negative
+PAIR-STY-00301,ceKlLKBH02A,times_now,en,wM6LBK6ATe4,times_now,en,Lok Sabha Elections,Karnataka Guarantees Scheme,0,intra_lingual_negative
+PAIR-STY-00302,wM6LBK6ATe4,times_now,en,Aaj0cXGd5oY,indiatoday,en,Karnataka Guarantees Scheme,Cauvery Water Dispute,0,intra_lingual_negative
+PAIR-STY-00303,SYy2iCWsO0s,tv9_kannada,kn,G5NmCun_OAQ,public_tv,kn,Wayanad Landslide Tragedy,Wayanad Landslide Tragedy,1,intra_lingual_kn_positive
+PAIR-STY-00304,LMJUAoTi2lo,ndtv,en,ZFZemK3-BJU,ndtv,en,Wayanad Landslide Tragedy,Chandrayaan-3 Lunar Mission,0,intra_lingual_negative
+PAIR-STY-00305,he4Wjcd0DY4,republic_tv,en,G7R3ur_TmyA,suvarna_news,kn,Cauvery Water Dispute,Cauvery Water Dispute,1,cross_lingual_positive
+PAIR-STY-00306,in-XoZJCieA,indiatoday,en,tHnA96exU0Y,kasturi_news,kn,Karnataka State Budget,Karnataka State Budget,1,cross_lingual_positive
+PAIR-STY-00307,ogbmwOayCR4,times_now,en,KU6JgogErzM,public_tv,kn,NEET UG Exam Controversy,NEET UG Exam Controversy,1,cross_lingual_positive
+PAIR-STY-00308,in-XoZJCieA,indiatoday,en,54oFb2z_Q6s,republic_tv,en,Karnataka State Budget,Karnataka State Budget,1,intra_lingual_en_positive
+PAIR-STY-00309,YC0_EhBYDvc,ndtv,en,54oFb2z_Q6s,republic_tv,en,Bengaluru Water Crisis,Karnataka State Budget,0,intra_lingual_negative
+PAIR-STY-00310,wOwVImRyrTw,tv9_kannada,kn,V9GgYWZIzaU,tv9_kannada,kn,Karnataka State Budget,Union Budget,0,intra_lingual_negative
+PAIR-STY-00311,ogbmwOayCR4,times_now,en,PWRnyWtYENw,ndtv,en,NEET UG Exam Controversy,Cauvery Water Dispute,0,intra_lingual_negative
+PAIR-STY-00312,G5NmCun_OAQ,public_tv,kn,ceKlLKBH02A,times_now,en,Wayanad Landslide Tragedy,Lok Sabha Elections,0,cross_lingual_negative
+PAIR-STY-00313,KYCLaPPuvg8,republic_tv,en,dEvUrNfw1uc,tv9_kannada,kn,Ayodhya Ram Mandir Consecration,Chandrayaan-3 Lunar Mission,0,cross_lingual_negative
+PAIR-STY-00314,in-XoZJCieA,indiatoday,en,33XGoxfa3Q8,times_now,en,Karnataka State Budget,Karnataka State Budget,1,intra_lingual_en_positive
+PAIR-STY-00315,xdzj1IQnT5E,republic_tv,en,Aaj0cXGd5oY,indiatoday,en,Lok Sabha Elections,Cauvery Water Dispute,0,intra_lingual_negative
+PAIR-STY-00316,mpmXTXbEywA,ndtv,en,Dbtf-G2Z_gw,tv9_kannada,kn,Karnataka Guarantees Scheme,Karnataka Guarantees Scheme,1,cross_lingual_positive
+PAIR-STY-00317,As-2myiPLWs,times_now,en,-wkGHUbt_4s,suvarna_news,kn,Wayanad Landslide Tragedy,Wayanad Landslide Tragedy,1,cross_lingual_positive
+PAIR-STY-00318,X5_uwnUfONs,indiatoday,en,G7R3ur_TmyA,suvarna_news,kn,Lok Sabha Elections,Cauvery Water Dispute,0,cross_lingual_negative
+PAIR-STY-00319,-wkGHUbt_4s,suvarna_news,kn,8c6mT96WcVY,kasturi_news,kn,Wayanad Landslide Tragedy,Wayanad Landslide Tragedy,1,intra_lingual_kn_positive
+PAIR-STY-00320,lV9dq6HtXyA,indiatoday,en,EwC-63nEsFQ,public_tv,kn,Union Budget,Union Budget,1,cross_lingual_positive
+PAIR-STY-00321,As-2myiPLWs,times_now,en,G5NmCun_OAQ,public_tv,kn,Wayanad Landslide Tragedy,Wayanad Landslide Tragedy,1,cross_lingual_positive
+PAIR-STY-00322,Aaj0cXGd5oY,indiatoday,en,HHd95HxoT-g,times_now,en,Cauvery Water Dispute,Cauvery Water Dispute,1,intra_lingual_en_positive
+PAIR-STY-00323,ceKlLKBH02A,times_now,en,As-2myiPLWs,times_now,en,Lok Sabha Elections,Wayanad Landslide Tragedy,0,intra_lingual_negative
+PAIR-STY-00324,gejVPWDNX5M,republic_tv,en,X5_uwnUfONs,indiatoday,en,Chandrayaan-3 Lunar Mission,Lok Sabha Elections,0,intra_lingual_negative
+PAIR-STY-00325,YC0_EhBYDvc,ndtv,en,mdBPeZL_lj4,tv9_kannada,kn,Bengaluru Water Crisis,Bengaluru Water Crisis,1,cross_lingual_positive
+PAIR-STY-00326,wc2BY6lFK68,tv9_kannada,kn,KU6JgogErzM,public_tv,kn,NEET UG Exam Controversy,NEET UG Exam Controversy,1,intra_lingual_kn_positive
+PAIR-STY-00327,ZFZemK3-BJU,ndtv,en,PWRnyWtYENw,ndtv,en,Chandrayaan-3 Lunar Mission,Cauvery Water Dispute,0,intra_lingual_negative
+PAIR-STY-00328,wM6LBK6ATe4,times_now,en,tHnA96exU0Y,kasturi_news,kn,Karnataka Guarantees Scheme,Karnataka State Budget,0,cross_lingual_negative
+PAIR-STY-00329,g7xaRXjyasc,republic_tv,en,EwC-63nEsFQ,public_tv,kn,Union Budget,Union Budget,1,cross_lingual_positive
+PAIR-STY-00330,tuAGCuztpR4,public_tv,kn,gejVPWDNX5M,republic_tv,en,Karnataka State Budget,Chandrayaan-3 Lunar Mission,0,cross_lingual_negative
+PAIR-STY-00331,mpmXTXbEywA,ndtv,en,EwC-63nEsFQ,public_tv,kn,Karnataka Guarantees Scheme,Union Budget,0,cross_lingual_negative
+PAIR-STY-00332,KU6JgogErzM,public_tv,kn,g42EFTgNSos,suvarna_news,kn,NEET UG Exam Controversy,NEET UG Exam Controversy,1,intra_lingual_kn_positive
+PAIR-STY-00333,PjIkBGv754w,times_now,en,bAxUx5y5YBo,kasturi_news,kn,Bengaluru Water Crisis,Bengaluru Water Crisis,1,cross_lingual_positive
+PAIR-STY-00334,OsHBQem9JYA,ndtv,en,tjx7UH0LtrQ,suvarna_news,kn,Lok Sabha Elections,Karnataka Guarantees Scheme,0,cross_lingual_negative
+PAIR-STY-00335,G7R3ur_TmyA,suvarna_news,kn,s8JWyN54h-Y,kasturi_news,kn,Cauvery Water Dispute,Cauvery Water Dispute,1,intra_lingual_kn_positive
+PAIR-STY-00336,Dbtf-G2Z_gw,tv9_kannada,kn,LMJUAoTi2lo,ndtv,en,Karnataka Guarantees Scheme,Wayanad Landslide Tragedy,0,cross_lingual_negative
+PAIR-STY-00337,emcIO0cpODw,ndtv,en,g42EFTgNSos,suvarna_news,kn,NEET UG Exam Controversy,NEET UG Exam Controversy,1,cross_lingual_positive
+PAIR-STY-00338,PWRnyWtYENw,ndtv,en,HHd95HxoT-g,times_now,en,Cauvery Water Dispute,Cauvery Water Dispute,1,intra_lingual_en_positive
+PAIR-STY-00339,in-XoZJCieA,indiatoday,en,pSU8fRYaZpU,suvarna_news,kn,Karnataka State Budget,Karnataka State Budget,1,cross_lingual_positive
+PAIR-STY-00340,4YTPFJ_OAkY,ndtv,en,M8Z6Ky7voV4,suvarna_news,kn,Karnataka State Budget,Union Budget,0,cross_lingual_negative
+PAIR-STY-00341,vdlCv04IKZg,times_now,en,PWQTDs-57Oo,republic_tv,en,Union Budget,NEET UG Exam Controversy,0,intra_lingual_negative
+PAIR-STY-00342,Aaj0cXGd5oY,indiatoday,en,XkVwYaF8Pos,tv9_kannada,kn,Cauvery Water Dispute,Cauvery Water Dispute,1,cross_lingual_positive
+PAIR-STY-00343,WwWNMeY7Hzc,republic_tv,en,ywU1qOnmJL8,kasturi_news,kn,Karnataka Guarantees Scheme,Karnataka Guarantees Scheme,1,cross_lingual_positive
+PAIR-STY-00344,V9GgYWZIzaU,tv9_kannada,kn,M8Z6Ky7voV4,suvarna_news,kn,Union Budget,Union Budget,1,intra_lingual_kn_positive
+PAIR-STY-00345,vdlCv04IKZg,times_now,en,V9GgYWZIzaU,tv9_kannada,kn,Union Budget,Union Budget,1,cross_lingual_positive
+PAIR-STY-00346,bAxUx5y5YBo,kasturi_news,kn,EwC-63nEsFQ,public_tv,kn,Bengaluru Water Crisis,Union Budget,0,intra_lingual_negative
+PAIR-STY-00347,g42EFTgNSos,suvarna_news,kn,As-2myiPLWs,times_now,en,NEET UG Exam Controversy,Wayanad Landslide Tragedy,0,cross_lingual_negative
+PAIR-STY-00348,mdBPeZL_lj4,tv9_kannada,kn,As-2myiPLWs,times_now,en,Bengaluru Water Crisis,Wayanad Landslide Tragedy,0,cross_lingual_negative
+PAIR-STY-00349,dEvUrNfw1uc,tv9_kannada,kn,PWQTDs-57Oo,republic_tv,en,Chandrayaan-3 Lunar Mission,NEET UG Exam Controversy,0,cross_lingual_negative
+PAIR-STY-00350,he4Wjcd0DY4,republic_tv,en,HHd95HxoT-g,times_now,en,Cauvery Water Dispute,Cauvery Water Dispute,1,intra_lingual_en_positive
+PAIR-STY-00351,WU_a35CWsvI,indiatoday,en,U8WRRSOdAdE,kasturi_news,kn,NEET UG Exam Controversy,NEET UG Exam Controversy,1,cross_lingual_positive
+PAIR-STY-00352,gejVPWDNX5M,republic_tv,en,aDQlqqEBzkE,times_now,en,Chandrayaan-3 Lunar Mission,Chandrayaan-3 Lunar Mission,1,intra_lingual_en_positive
+PAIR-STY-00353,YXlS8e6CEQA,kasturi_news,kn,ywU1qOnmJL8,kasturi_news,kn,Chandrayaan-3 Lunar Mission,Karnataka Guarantees Scheme,0,intra_lingual_negative
+PAIR-STY-00354,V9GgYWZIzaU,tv9_kannada,kn,33XGoxfa3Q8,times_now,en,Union Budget,Karnataka State Budget,0,cross_lingual_negative
+PAIR-STY-00355,X5_uwnUfONs,indiatoday,en,YXlS8e6CEQA,kasturi_news,kn,Lok Sabha Elections,Chandrayaan-3 Lunar Mission,0,cross_lingual_negative
+PAIR-STY-00356,dEvUrNfw1uc,tv9_kannada,kn,0m5nLicHBQI,suvarna_news,kn,Chandrayaan-3 Lunar Mission,Chandrayaan-3 Lunar Mission,1,intra_lingual_kn_positive
+PAIR-STY-00357,g7xaRXjyasc,republic_tv,en,V9GgYWZIzaU,tv9_kannada,kn,Union Budget,Union Budget,1,cross_lingual_positive
+PAIR-STY-00358,33XGoxfa3Q8,times_now,en,tuAGCuztpR4,public_tv,kn,Karnataka State Budget,Karnataka State Budget,1,cross_lingual_positive
+PAIR-STY-00359,U8WRRSOdAdE,kasturi_news,kn,s8JWyN54h-Y,kasturi_news,kn,NEET UG Exam Controversy,Cauvery Water Dispute,0,intra_lingual_negative
+PAIR-STY-00360,WwWNMeY7Hzc,republic_tv,en,wM6LBK6ATe4,times_now,en,Karnataka Guarantees Scheme,Karnataka Guarantees Scheme,1,intra_lingual_en_positive
+PAIR-STY-00361,PWQTDs-57Oo,republic_tv,en,mdBPeZL_lj4,tv9_kannada,kn,NEET UG Exam Controversy,Bengaluru Water Crisis,0,cross_lingual_negative
+PAIR-STY-00362,XkVwYaF8Pos,tv9_kannada,kn,s8JWyN54h-Y,kasturi_news,kn,Cauvery Water Dispute,Cauvery Water Dispute,1,intra_lingual_kn_positive
+PAIR-STY-00363,7rXZnuiw1uM,public_tv,kn,s8JWyN54h-Y,kasturi_news,kn,Chandrayaan-3 Lunar Mission,Cauvery Water Dispute,0,intra_lingual_negative
+PAIR-STY-00364,HHd95HxoT-g,times_now,en,aDQlqqEBzkE,times_now,en,Cauvery Water Dispute,Chandrayaan-3 Lunar Mission,0,intra_lingual_negative
+PAIR-STY-00365,ZFZemK3-BJU,ndtv,en,0m5nLicHBQI,suvarna_news,kn,Chandrayaan-3 Lunar Mission,Chandrayaan-3 Lunar Mission,1,cross_lingual_positive
+PAIR-STY-00366,in-XoZJCieA,indiatoday,en,wOwVImRyrTw,tv9_kannada,kn,Karnataka State Budget,Karnataka State Budget,1,cross_lingual_positive
+PAIR-STY-00367,V9GgYWZIzaU,tv9_kannada,kn,SYy2iCWsO0s,tv9_kannada,kn,Union Budget,Wayanad Landslide Tragedy,0,intra_lingual_negative
+PAIR-STY-00368,ceKlLKBH02A,times_now,en,PWRnyWtYENw,ndtv,en,Lok Sabha Elections,Cauvery Water Dispute,0,intra_lingual_negative
+PAIR-STY-00369,WU_a35CWsvI,indiatoday,en,he4Wjcd0DY4,republic_tv,en,NEET UG Exam Controversy,Cauvery Water Dispute,0,intra_lingual_negative
+PAIR-STY-00370,wM6LBK6ATe4,times_now,en,Dbtf-G2Z_gw,tv9_kannada,kn,Karnataka Guarantees Scheme,Karnataka Guarantees Scheme,1,cross_lingual_positive
+PAIR-STY-00371,54oFb2z_Q6s,republic_tv,en,wOwVImRyrTw,tv9_kannada,kn,Karnataka State Budget,Karnataka State Budget,1,cross_lingual_positive
+PAIR-STY-00372,SYoXzjVkPBo,republic_tv,en,PKTRDCxAvIg,public_tv,kn,Bengaluru Water Crisis,Bengaluru Water Crisis,1,cross_lingual_positive
+PAIR-STY-00373,PjIkBGv754w,times_now,en,_AVcxWF6rVk,suvarna_news,kn,Bengaluru Water Crisis,Bengaluru Water Crisis,1,cross_lingual_positive
+PAIR-STY-00374,J1-eqbyeGuU,kasturi_news,kn,ur_N85ys_a4,indiatoday,en,Union Budget,Bengaluru Water Crisis,0,cross_lingual_negative
+PAIR-STY-00375,PWRnyWtYENw,ndtv,en,qmaoFCL4OTw,public_tv,kn,Cauvery Water Dispute,Cauvery Water Dispute,1,cross_lingual_positive
+PAIR-STY-00376,33XGoxfa3Q8,times_now,en,s8JWyN54h-Y,kasturi_news,kn,Karnataka State Budget,Cauvery Water Dispute,0,cross_lingual_negative
+PAIR-STY-00377,Dbtf-G2Z_gw,tv9_kannada,kn,ywU1qOnmJL8,kasturi_news,kn,Karnataka Guarantees Scheme,Karnataka Guarantees Scheme,1,intra_lingual_kn_positive
+PAIR-STY-00378,g42EFTgNSos,suvarna_news,kn,U8WRRSOdAdE,kasturi_news,kn,NEET UG Exam Controversy,NEET UG Exam Controversy,1,intra_lingual_kn_positive
+PAIR-STY-00379,ur_N85ys_a4,indiatoday,en,PjIkBGv754w,times_now,en,Bengaluru Water Crisis,Bengaluru Water Crisis,1,intra_lingual_en_positive
+PAIR-STY-00380,SYy2iCWsO0s,tv9_kannada,kn,Aaj0cXGd5oY,indiatoday,en,Wayanad Landslide Tragedy,Cauvery Water Dispute,0,cross_lingual_negative
+PAIR-STY-00381,YC0_EhBYDvc,ndtv,en,bAxUx5y5YBo,kasturi_news,kn,Bengaluru Water Crisis,Bengaluru Water Crisis,1,cross_lingual_positive
+PAIR-STY-00382,HHd95HxoT-g,times_now,en,_AVcxWF6rVk,suvarna_news,kn,Cauvery Water Dispute,Bengaluru Water Crisis,0,cross_lingual_negative
+PAIR-STY-00383,WwWNMeY7Hzc,republic_tv,en,ceKlLKBH02A,times_now,en,Karnataka Guarantees Scheme,Lok Sabha Elections,0,intra_lingual_negative
+PAIR-STY-00384,54oFb2z_Q6s,republic_tv,en,tHnA96exU0Y,kasturi_news,kn,Karnataka State Budget,Karnataka State Budget,1,cross_lingual_positive
+PAIR-STY-00385,4PsQXEGVrj0,republic_tv,en,vdlCv04IKZg,times_now,en,Wayanad Landslide Tragedy,Union Budget,0,intra_lingual_negative
+PAIR-STY-00386,wOwVImRyrTw,tv9_kannada,kn,tHnA96exU0Y,kasturi_news,kn,Karnataka State Budget,Karnataka State Budget,1,intra_lingual_kn_positive
+PAIR-STY-00387,ywU1qOnmJL8,kasturi_news,kn,lV9dq6HtXyA,indiatoday,en,Karnataka Guarantees Scheme,Union Budget,0,cross_lingual_negative
+PAIR-STY-00388,Dbtf-G2Z_gw,tv9_kannada,kn,M8Z6Ky7voV4,suvarna_news,kn,Karnataka Guarantees Scheme,Union Budget,0,intra_lingual_negative
+PAIR-STY-00389,SYy2iCWsO0s,tv9_kannada,kn,aDQlqqEBzkE,times_now,en,Wayanad Landslide Tragedy,Chandrayaan-3 Lunar Mission,0,cross_lingual_negative
+PAIR-STY-00390,SYy2iCWsO0s,tv9_kannada,kn,8c6mT96WcVY,kasturi_news,kn,Wayanad Landslide Tragedy,Wayanad Landslide Tragedy,1,intra_lingual_kn_positive
+PAIR-STY-00391,mpmXTXbEywA,ndtv,en,wM6LBK6ATe4,times_now,en,Karnataka Guarantees Scheme,Karnataka Guarantees Scheme,1,intra_lingual_en_positive
+PAIR-STY-00392,ogbmwOayCR4,times_now,en,U8WRRSOdAdE,kasturi_news,kn,NEET UG Exam Controversy,NEET UG Exam Controversy,1,cross_lingual_positive
+PAIR-STY-00393,AdxebC7NlzY,ndtv,en,gejVPWDNX5M,republic_tv,en,Ayodhya Ram Mandir Consecration,Chandrayaan-3 Lunar Mission,0,intra_lingual_negative
+PAIR-STY-00394,33XGoxfa3Q8,times_now,en,tHnA96exU0Y,kasturi_news,kn,Karnataka State Budget,Karnataka State Budget,1,cross_lingual_positive
+PAIR-STY-00395,ur_N85ys_a4,indiatoday,en,SYoXzjVkPBo,republic_tv,en,Bengaluru Water Crisis,Bengaluru Water Crisis,1,intra_lingual_en_positive
+PAIR-STY-00396,mpmXTXbEywA,ndtv,en,ywU1qOnmJL8,kasturi_news,kn,Karnataka Guarantees Scheme,Karnataka Guarantees Scheme,1,cross_lingual_positive
+PAIR-STY-00397,SYoXzjVkPBo,republic_tv,en,vdlCv04IKZg,times_now,en,Bengaluru Water Crisis,Union Budget,0,intra_lingual_negative
+PAIR-STY-00398,29L1WyqjoYg,indiatoday,en,YXlS8e6CEQA,kasturi_news,kn,Chandrayaan-3 Lunar Mission,Chandrayaan-3 Lunar Mission,1,cross_lingual_positive
+PAIR-STY-00399,4PsQXEGVrj0,republic_tv,en,8c6mT96WcVY,kasturi_news,kn,Wayanad Landslide Tragedy,Wayanad Landslide Tragedy,1,cross_lingual_positive
+PAIR-STY-00400,tuAGCuztpR4,public_tv,kn,_AVcxWF6rVk,suvarna_news,kn,Karnataka State Budget,Bengaluru Water Crisis,0,intra_lingual_negative
+PAIR-STY-00401,he4Wjcd0DY4,republic_tv,en,XkVwYaF8Pos,tv9_kannada,kn,Cauvery Water Dispute,Cauvery Water Dispute,1,cross_lingual_positive
+PAIR-STY-00402,wM6LBK6ATe4,times_now,en,xdzj1IQnT5E,republic_tv,en,Karnataka Guarantees Scheme,Lok Sabha Elections,0,intra_lingual_negative
+PAIR-STY-00403,SYy2iCWsO0s,tv9_kannada,kn,tjx7UH0LtrQ,suvarna_news,kn,Wayanad Landslide Tragedy,Karnataka Guarantees Scheme,0,intra_lingual_negative
+PAIR-STY-00404,8c6mT96WcVY,kasturi_news,kn,YXlS8e6CEQA,kasturi_news,kn,Wayanad Landslide Tragedy,Chandrayaan-3 Lunar Mission,0,intra_lingual_negative
+PAIR-STY-00405,SYoXzjVkPBo,republic_tv,en,pSU8fRYaZpU,suvarna_news,kn,Bengaluru Water Crisis,Karnataka State Budget,0,cross_lingual_negative
+PAIR-STY-00406,g7xaRXjyasc,republic_tv,en,vdlCv04IKZg,times_now,en,Union Budget,Union Budget,1,intra_lingual_en_positive
+PAIR-STY-00407,ur_N85ys_a4,indiatoday,en,bAxUx5y5YBo,kasturi_news,kn,Bengaluru Water Crisis,Bengaluru Water Crisis,1,cross_lingual_positive
+PAIR-STY-00408,33XGoxfa3Q8,times_now,en,T6igRZimFd4,indiatoday,en,Karnataka State Budget,Karnataka Guarantees Scheme,0,intra_lingual_negative
+PAIR-STY-00409,mpmXTXbEywA,ndtv,en,qJiX2xd8LK0,ndtv,en,Karnataka Guarantees Scheme,Union Budget,0,intra_lingual_negative
+PAIR-STY-00410,ZFZemK3-BJU,ndtv,en,YXlS8e6CEQA,kasturi_news,kn,Chandrayaan-3 Lunar Mission,Chandrayaan-3 Lunar Mission,1,cross_lingual_positive
+PAIR-STY-00411,ur_N85ys_a4,indiatoday,en,tuwy4g6uHl4,public_tv,kn,Bengaluru Water Crisis,Karnataka Guarantees Scheme,0,cross_lingual_negative
+PAIR-STY-00412,dEvUrNfw1uc,tv9_kannada,kn,7rXZnuiw1uM,public_tv,kn,Chandrayaan-3 Lunar Mission,Chandrayaan-3 Lunar Mission,1,intra_lingual_kn_positive
+PAIR-STY-00413,-wkGHUbt_4s,suvarna_news,kn,YC0_EhBYDvc,ndtv,en,Wayanad Landslide Tragedy,Bengaluru Water Crisis,0,cross_lingual_negative
+PAIR-STY-00414,M8Z6Ky7voV4,suvarna_news,kn,J1-eqbyeGuU,kasturi_news,kn,Union Budget,Union Budget,1,intra_lingual_kn_positive
+PAIR-STY-00415,XkVwYaF8Pos,tv9_kannada,kn,4YTPFJ_OAkY,ndtv,en,Cauvery Water Dispute,Karnataka State Budget,0,cross_lingual_negative
+PAIR-STY-00416,qmaoFCL4OTw,public_tv,kn,X5_uwnUfONs,indiatoday,en,Cauvery Water Dispute,Lok Sabha Elections,0,cross_lingual_negative
+PAIR-STY-00417,HHd95HxoT-g,times_now,en,WwWNMeY7Hzc,republic_tv,en,Cauvery Water Dispute,Karnataka Guarantees Scheme,0,intra_lingual_negative
+PAIR-STY-00418,WU_a35CWsvI,indiatoday,en,ogbmwOayCR4,times_now,en,NEET UG Exam Controversy,NEET UG Exam Controversy,1,intra_lingual_en_positive
+PAIR-STY-00419,f3k5JYXlYVs,indiatoday,en,tjx7UH0LtrQ,suvarna_news,kn,Ayodhya Ram Mandir Consecration,Karnataka Guarantees Scheme,0,cross_lingual_negative
+PAIR-STY-00420,SYoXzjVkPBo,republic_tv,en,mdBPeZL_lj4,tv9_kannada,kn,Bengaluru Water Crisis,Bengaluru Water Crisis,1,cross_lingual_positive
+PAIR-STY-00421,qJiX2xd8LK0,ndtv,en,emcIO0cpODw,ndtv,en,Union Budget,NEET UG Exam Controversy,0,intra_lingual_negative
+PAIR-STY-00422,As-2myiPLWs,times_now,en,8c6mT96WcVY,kasturi_news,kn,Wayanad Landslide Tragedy,Wayanad Landslide Tragedy,1,cross_lingual_positive
+PAIR-STY-00423,54oFb2z_Q6s,republic_tv,en,33XGoxfa3Q8,times_now,en,Karnataka State Budget,Karnataka State Budget,1,intra_lingual_en_positive
+PAIR-STY-00424,in-XoZJCieA,indiatoday,en,bAxUx5y5YBo,kasturi_news,kn,Karnataka State Budget,Bengaluru Water Crisis,0,cross_lingual_negative
+PAIR-STY-00425,_AVcxWF6rVk,suvarna_news,kn,J1-eqbyeGuU,kasturi_news,kn,Bengaluru Water Crisis,Union Budget,0,intra_lingual_negative
+PAIR-STY-00426,Dbtf-G2Z_gw,tv9_kannada,kn,tuwy4g6uHl4,public_tv,kn,Karnataka Guarantees Scheme,Karnataka Guarantees Scheme,1,intra_lingual_kn_positive
+PAIR-STY-00427,LMJUAoTi2lo,ndtv,en,wc2BY6lFK68,tv9_kannada,kn,Wayanad Landslide Tragedy,NEET UG Exam Controversy,0,cross_lingual_negative
+PAIR-STY-00428,wc2BY6lFK68,tv9_kannada,kn,mpmXTXbEywA,ndtv,en,NEET UG Exam Controversy,Karnataka Guarantees Scheme,0,cross_lingual_negative
+PAIR-STY-00429,X5_uwnUfONs,indiatoday,en,LHhK-z4iAn4,indiatoday,en,Lok Sabha Elections,Wayanad Landslide Tragedy,0,intra_lingual_negative
+PAIR-STY-00430,SYy2iCWsO0s,tv9_kannada,kn,tuwy4g6uHl4,public_tv,kn,Wayanad Landslide Tragedy,Karnataka Guarantees Scheme,0,intra_lingual_negative
+PAIR-STY-00431,xdzj1IQnT5E,republic_tv,en,AdxebC7NlzY,ndtv,en,Lok Sabha Elections,Ayodhya Ram Mandir Consecration,0,intra_lingual_negative
+PAIR-STY-00432,s8JWyN54h-Y,kasturi_news,kn,xdzj1IQnT5E,republic_tv,en,Cauvery Water Dispute,Lok Sabha Elections,0,cross_lingual_negative
+PAIR-STY-00433,LHhK-z4iAn4,indiatoday,en,-wkGHUbt_4s,suvarna_news,kn,Wayanad Landslide Tragedy,Wayanad Landslide Tragedy,1,cross_lingual_positive
+PAIR-STY-00434,Dbtf-G2Z_gw,tv9_kannada,kn,29L1WyqjoYg,indiatoday,en,Karnataka Guarantees Scheme,Chandrayaan-3 Lunar Mission,0,cross_lingual_negative
+PAIR-STY-00435,mpmXTXbEywA,ndtv,en,29L1WyqjoYg,indiatoday,en,Karnataka Guarantees Scheme,Chandrayaan-3 Lunar Mission,0,intra_lingual_negative
+PAIR-STY-00436,dEvUrNfw1uc,tv9_kannada,kn,g42EFTgNSos,suvarna_news,kn,Chandrayaan-3 Lunar Mission,NEET UG Exam Controversy,0,intra_lingual_negative
+PAIR-STY-00437,emcIO0cpODw,ndtv,en,wc2BY6lFK68,tv9_kannada,kn,NEET UG Exam Controversy,NEET UG Exam Controversy,1,cross_lingual_positive
+PAIR-STY-00438,qJiX2xd8LK0,ndtv,en,V9GgYWZIzaU,tv9_kannada,kn,Union Budget,Union Budget,1,cross_lingual_positive
+PAIR-STY-00439,f3k5JYXlYVs,indiatoday,en,KYCLaPPuvg8,republic_tv,en,Ayodhya Ram Mandir Consecration,Ayodhya Ram Mandir Consecration,1,intra_lingual_en_positive
+PAIR-STY-00440,vdlCv04IKZg,times_now,en,ywU1qOnmJL8,kasturi_news,kn,Union Budget,Karnataka Guarantees Scheme,0,cross_lingual_negative
+PAIR-STY-00441,vdlCv04IKZg,times_now,en,M8Z6Ky7voV4,suvarna_news,kn,Union Budget,Union Budget,1,cross_lingual_positive
+PAIR-STY-00442,emcIO0cpODw,ndtv,en,-wkGHUbt_4s,suvarna_news,kn,NEET UG Exam Controversy,Wayanad Landslide Tragedy,0,cross_lingual_negative
+PAIR-STY-00443,tjx7UH0LtrQ,suvarna_news,kn,_AVcxWF6rVk,suvarna_news,kn,Karnataka Guarantees Scheme,Bengaluru Water Crisis,0,intra_lingual_negative
+PAIR-STY-00444,s8JWyN54h-Y,kasturi_news,kn,tjx7UH0LtrQ,suvarna_news,kn,Cauvery Water Dispute,Karnataka Guarantees Scheme,0,intra_lingual_negative
+PAIR-STY-00445,ur_N85ys_a4,indiatoday,en,mdBPeZL_lj4,tv9_kannada,kn,Bengaluru Water Crisis,Bengaluru Water Crisis,1,cross_lingual_positive
+PAIR-STY-00446,emcIO0cpODw,ndtv,en,33XGoxfa3Q8,times_now,en,NEET UG Exam Controversy,Karnataka State Budget,0,intra_lingual_negative
+PAIR-STY-00447,29L1WyqjoYg,indiatoday,en,As-2myiPLWs,times_now,en,Chandrayaan-3 Lunar Mission,Wayanad Landslide Tragedy,0,intra_lingual_negative
+PAIR-STY-00448,As-2myiPLWs,times_now,en,tuwy4g6uHl4,public_tv,kn,Wayanad Landslide Tragedy,Karnataka Guarantees Scheme,0,cross_lingual_negative
+PAIR-STY-00449,lV9dq6HtXyA,indiatoday,en,g7xaRXjyasc,republic_tv,en,Union Budget,Union Budget,1,intra_lingual_en_positive
+PAIR-STY-00450,LHhK-z4iAn4,indiatoday,en,8c6mT96WcVY,kasturi_news,kn,Wayanad Landslide Tragedy,Wayanad Landslide Tragedy,1,cross_lingual_positive
+PAIR-STY-00451,qJiX2xd8LK0,ndtv,en,0m5nLicHBQI,suvarna_news,kn,Union Budget,Chandrayaan-3 Lunar Mission,0,cross_lingual_negative
+PAIR-STY-00452,wM6LBK6ATe4,times_now,en,ywU1qOnmJL8,kasturi_news,kn,Karnataka Guarantees Scheme,Karnataka Guarantees Scheme,1,cross_lingual_positive
+PAIR-STY-00453,PKTRDCxAvIg,public_tv,kn,_AVcxWF6rVk,suvarna_news,kn,Bengaluru Water Crisis,Bengaluru Water Crisis,1,intra_lingual_kn_positive
+PAIR-STY-00454,PWQTDs-57Oo,republic_tv,en,0m5nLicHBQI,suvarna_news,kn,NEET UG Exam Controversy,Chandrayaan-3 Lunar Mission,0,cross_lingual_negative
+PAIR-STY-00455,mpmXTXbEywA,ndtv,en,LHhK-z4iAn4,indiatoday,en,Karnataka Guarantees Scheme,Wayanad Landslide Tragedy,0,intra_lingual_negative
+PAIR-STY-00456,V9GgYWZIzaU,tv9_kannada,kn,aDQlqqEBzkE,times_now,en,Union Budget,Chandrayaan-3 Lunar Mission,0,cross_lingual_negative
+PAIR-STY-00457,emcIO0cpODw,ndtv,en,PWQTDs-57Oo,republic_tv,en,NEET UG Exam Controversy,NEET UG Exam Controversy,1,intra_lingual_en_positive
+PAIR-STY-00458,LMJUAoTi2lo,ndtv,en,SYy2iCWsO0s,tv9_kannada,kn,Wayanad Landslide Tragedy,Wayanad Landslide Tragedy,1,cross_lingual_positive
+PAIR-STY-00459,LHhK-z4iAn4,indiatoday,en,SYy2iCWsO0s,tv9_kannada,kn,Wayanad Landslide Tragedy,Wayanad Landslide Tragedy,1,cross_lingual_positive
+PAIR-STY-00460,PKTRDCxAvIg,public_tv,kn,bAxUx5y5YBo,kasturi_news,kn,Bengaluru Water Crisis,Bengaluru Water Crisis,1,intra_lingual_kn_positive
+PAIR-STY-00461,T6igRZimFd4,indiatoday,en,WwWNMeY7Hzc,republic_tv,en,Karnataka Guarantees Scheme,Karnataka Guarantees Scheme,1,intra_lingual_en_positive
+PAIR-STY-00462,wM6LBK6ATe4,times_now,en,in-XoZJCieA,indiatoday,en,Karnataka Guarantees Scheme,Karnataka State Budget,0,intra_lingual_negative
+PAIR-STY-00463,ZFZemK3-BJU,ndtv,en,29L1WyqjoYg,indiatoday,en,Chandrayaan-3 Lunar Mission,Chandrayaan-3 Lunar Mission,1,intra_lingual_en_positive
+PAIR-STY-00464,54oFb2z_Q6s,republic_tv,en,KU6JgogErzM,public_tv,kn,Karnataka State Budget,NEET UG Exam Controversy,0,cross_lingual_negative
+PAIR-STY-00465,qJiX2xd8LK0,ndtv,en,lV9dq6HtXyA,indiatoday,en,Union Budget,Union Budget,1,intra_lingual_en_positive
+PAIR-STY-00466,4YTPFJ_OAkY,ndtv,en,wOwVImRyrTw,tv9_kannada,kn,Karnataka State Budget,Karnataka State Budget,1,cross_lingual_positive
+PAIR-STY-00467,aDQlqqEBzkE,times_now,en,YXlS8e6CEQA,kasturi_news,kn,Chandrayaan-3 Lunar Mission,Chandrayaan-3 Lunar Mission,1,cross_lingual_positive
+PAIR-STY-00468,gejVPWDNX5M,republic_tv,en,dEvUrNfw1uc,tv9_kannada,kn,Chandrayaan-3 Lunar Mission,Chandrayaan-3 Lunar Mission,1,cross_lingual_positive
+PAIR-STY-00469,Aaj0cXGd5oY,indiatoday,en,s8JWyN54h-Y,kasturi_news,kn,Cauvery Water Dispute,Cauvery Water Dispute,1,cross_lingual_positive
+PAIR-STY-00470,PWRnyWtYENw,ndtv,en,aDQlqqEBzkE,times_now,en,Cauvery Water Dispute,Chandrayaan-3 Lunar Mission,0,intra_lingual_negative
+PAIR-STY-00471,_AVcxWF6rVk,suvarna_news,kn,mpmXTXbEywA,ndtv,en,Bengaluru Water Crisis,Karnataka Guarantees Scheme,0,cross_lingual_negative
+PAIR-STY-00472,PWQTDs-57Oo,republic_tv,en,U8WRRSOdAdE,kasturi_news,kn,NEET UG Exam Controversy,NEET UG Exam Controversy,1,cross_lingual_positive

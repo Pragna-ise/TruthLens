@@ -1,0 +1,46 @@
+{
+  "clip_id": "ceKlLKBH02A",
+  "language": "en",
+  "total_ticker_frames": 32,
+  "total_sampled_frames": 10,
+  "total_detected_entries": 6,
+  "full_chyron_text": "TIMES | NIOl \nTIMES \nTIMES | Nio \nTIMES | NIol \nTMES | Niol \nTIMES | Olv",
+  "ticker_timeline": [
+    {
+      "crop_id": "crop_0001",
+      "timestamp_sec": 10.0,
+      "text": "TIMES | NIOl",
+      "confidence": 0.52
+    },
+    {
+      "crop_id": "crop_0007",
+      "timestamp_sec": 70.0,
+      "text": "TIMES",
+      "confidence": 0.66
+    },
+    {
+      "crop_id": "crop_0010",
+      "timestamp_sec": 100.0,
+      "text": "TIMES | Nio",
+      "confidence": 0.63
+    },
+    {
+      "crop_id": "crop_0013",
+      "timestamp_sec": 130.0,
+      "text": "TIMES | NIol",
+      "confidence": 0.41
+    },
+    {
+      "crop_id": "crop_0017",
+      "timestamp_sec": 170.0,
+      "text": "TMES | Niol",
+      "confidence": 0.58
+    },
+    {
+      "crop_id": "crop_0023",
+      "timestamp_sec": 230.0,
+      "text": "TIMES | Olv",
+      "confidence": 0.47
+    }
+  ]
+}

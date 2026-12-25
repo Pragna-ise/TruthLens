@@ -1,0 +1,22 @@
+{
+  "clip_id": "G5NmCun_OAQ",
+  "language": "kn",
+  "total_ticker_frames": 9,
+  "total_sampled_frames": 9,
+  "total_detected_entries": 2,
+  "full_chyron_text": "youtube comlpublictvnews | facebook compublictv \nyoutube comlpublictvnews | facebook com publictv",
+  "ticker_timeline": [
+    {
+      "crop_id": "crop_0001",
+      "timestamp_sec": 10.0,
+      "text": "youtube comlpublictvnews | facebook compublictv",
+      "confidence": 0.78
+    },
+    {
+      "crop_id": "crop_0002",
+      "timestamp_sec": 20.0,
+      "text": "youtube comlpublictvnews | facebook com publictv",
+      "confidence": 0.6
+    }
+  ]
+}

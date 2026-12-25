@@ -1,0 +1,16 @@
+{
+  "clip_id": "gejVPWDNX5M",
+  "language": "en",
+  "total_ticker_frames": 31,
+  "total_sampled_frames": 10,
+  "total_detected_entries": 1,
+  "full_chyron_text": "Ch\"STE | ILSa",
+  "ticker_timeline": [
+    {
+      "crop_id": "crop_0004",
+      "timestamp_sec": 40.0,
+      "text": "Ch\"STE | ILSa",
+      "confidence": 0.39
+    }
+  ]
+}

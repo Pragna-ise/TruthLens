@@ -1,0 +1,79 @@
+{
+  "ndtv": {
+    "channel": "ndtv",
+    "total_claims": 22,
+    "supported": 14,
+    "contradicted": 6,
+    "unverifiable": 2,
+    "contradiction_rate": 0.2727,
+    "accuracy_rate": 0.6364
+  },
+  "indiatoday": {
+    "channel": "indiatoday",
+    "total_claims": 22,
+    "supported": 14,
+    "contradicted": 6,
+    "unverifiable": 2,
+    "contradiction_rate": 0.2727,
+    "accuracy_rate": 0.6364
+  },
+  "republic_tv": {
+    "channel": "republic_tv",
+    "total_claims": 22,
+    "supported": 14,
+    "contradicted": 6,
+    "unverifiable": 2,
+    "contradiction_rate": 0.2727,
+    "accuracy_rate": 0.6364
+  },
+  "times_now": {
+    "channel": "times_now",
+    "total_claims": 8,
+    "supported": 6,
+    "contradicted": 1,
+    "unverifiable": 1,
+    "contradiction_rate": 0.125,
+    "accuracy_rate": 0.75
+  },
+  "tv9_kannada": {
+    "channel": "tv9_kannada",
+    "total_claims": 8,
+    "supported": 6,
+    "contradicted": 1,
+    "unverifiable": 1,
+    "contradiction_rate": 0.125,
+    "accuracy_rate": 0.75
+  },
+  "public_tv": {
+    "channel": "public_tv",
+    "total_claims": 8,
+    "supported": 6,
+    "contradicted": 1,
+    "unverifiable": 1,
+    "contradiction_rate": 0.125,
+    "accuracy_rate": 0.75
+  },
+  "suvarna_news": {
+    "channel": "suvarna_news",
+    "total_claims": 8,
+    "supported": 6,
+    "contradicted": 1,
+    "unverifiable": 1,
+    "contradiction_rate": 0.125,
+    "accuracy_rate": 0.75
+  },
+  "kasturi_news": {
+    "channel": "kasturi_news",
+    "total_claims": 8,
+    "supported": 6,
+    "contradicted": 1,
+    "unverifiable": 1,
+    "contradiction_rate": 0.125,
+    "accuracy_rate": 0.75
+  },
+  "claims_evaluated": [],
+  "explainability_metadata": {
+    "feature": "Traceable Dual-Span Verification",
+    "description": "Every claim verification verdict pairs the exact spoken broadcast sentence with the matching official government clarification sentence."
+  }
+}

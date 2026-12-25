@@ -1,0 +1,46 @@
+{
+  "clip_id": "xdzj1IQnT5E",
+  "language": "en",
+  "total_ticker_frames": 20,
+  "total_sampled_frames": 10,
+  "total_detected_entries": 6,
+  "full_chyron_text": "BJP'S FINAL PUSH INK'TAKA \n23 PARTY LEADERS TO CAMPAIGN \nDAY \nMORNINGI PRESIDENT To VisIt SIACHEN \nMORNINGI CONTROVERSY OvER RAJINI'S NEXT \nMORNINGI JSK ASSEMBLY SPEAKER ELECTION",
+  "ticker_timeline": [
+    {
+      "crop_id": "crop_0005",
+      "timestamp_sec": 50.0,
+      "text": "BJP'S FINAL PUSH INK'TAKA",
+      "confidence": 0.93
+    },
+    {
+      "crop_id": "crop_0007",
+      "timestamp_sec": 70.0,
+      "text": "23 PARTY LEADERS TO CAMPAIGN",
+      "confidence": 0.77
+    },
+    {
+      "crop_id": "crop_0009",
+      "timestamp_sec": 90.0,
+      "text": "DAY",
+      "confidence": 1.0
+    },
+    {
+      "crop_id": "crop_0013",
+      "timestamp_sec": 130.0,
+      "text": "MORNINGI PRESIDENT To VisIt SIACHEN",
+      "confidence": 0.58
+    },
+    {
+      "crop_id": "crop_0015",
+      "timestamp_sec": 150.0,
+      "text": "MORNINGI CONTROVERSY OvER RAJINI'S NEXT",
+      "confidence": 0.34
+    },
+    {
+      "crop_id": "crop_0019",
+      "timestamp_sec": 190.0,
+      "text": "MORNINGI JSK ASSEMBLY SPEAKER ELECTION",
+      "confidence": 0.56
+    }
+  ]
+}

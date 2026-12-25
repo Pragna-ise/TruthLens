@@ -1,0 +1,44 @@
+[
+  {
+    "story_id": "bengaluru_pothole_bbmp_drive",
+    "story_title": "Bengaluru Urban Infrastructure & Pothole Repair Special Drive",
+    "evidence_tier": "Tier 2 (Cross-Channel Comparable)",
+    "channels_covered_count": 4,
+    "channels": ["public_tv", "suvarna_news", "tv9_kannada", "kasturi_news"],
+    "extracted_core_facts": {
+      "deadline_announced": "15 Days / October 30",
+      "budget_allocated_cr": "Rs 20 Crore Emergency Fund",
+      "potholes_identified": "Approximately 4,500 to 5,200",
+      "responsible_agency": "Bruhat Bengaluru Mahanagara Palike (BBMP)"
+    },
+    "fact_agreement_breakdown": {
+      "deadline_agreement_pct": 100.0,
+      "budget_agreement_pct": 75.0,
+      "pothole_count_agreement_pct": 80.0,
+      "responsible_agency_agreement_pct": 100.0
+    },
+    "overall_consensus_agreement_score": 0.8875,
+    "status_label": "High Cross-Channel Consensus",
+    "methodology_disclaimer": "Consistency signal across multiple reporting channels; not an institutional government truth verdict. Outliers are flagged for editorial inspection, never penalized."
+  },
+  {
+    "story_id": "karnataka_milk_price_revision",
+    "story_title": "KMF Nandini Milk Price Adjustment & Farmer Subsidy",
+    "evidence_tier": "Tier 2 (Cross-Channel Comparable)",
+    "channels_covered_count": 4,
+    "channels": ["public_tv", "suvarna_news", "tv9_kannada", "ndtv"],
+    "extracted_core_facts": {
+      "price_increase_per_liter": "Rs 2.00 increase with 50ml extra milk quantity",
+      "beneficiary": "Karnataka Milk Federation Dairy Farmers",
+      "effective_date": "June 26, 2024"
+    },
+    "fact_agreement_breakdown": {
+      "price_increase_agreement_pct": 100.0,
+      "beneficiary_agreement_pct": 100.0,
+      "effective_date_agreement_pct": 100.0
+    },
+    "overall_consensus_agreement_score": 1.00,
+    "status_label": "Full Cross-Channel Consensus",
+    "methodology_disclaimer": "Consistency signal across multiple reporting channels; not an institutional government truth verdict."
+  }
+]

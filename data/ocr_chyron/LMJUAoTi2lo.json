@@ -1,0 +1,34 @@
+{
+  "clip_id": "LMJUAoTi2lo",
+  "language": "en",
+  "total_ticker_frames": 26,
+  "total_sampled_frames": 10,
+  "total_detected_entries": 4,
+  "full_chyron_text": "WAYANAD LANDSLIDES: 167 DEAD SO FAR \nHEAVY RAIN PREDICTED OVER NEXT FEW DAYS \nRESCUE OPERATIONS ON IN FULL FORCE \nMANY VILLAGES, HOMES WASHED AWAY",
+  "ticker_timeline": [
+    {
+      "crop_id": "crop_0001",
+      "timestamp_sec": 10.0,
+      "text": "WAYANAD LANDSLIDES: 167 DEAD SO FAR",
+      "confidence": 0.97
+    },
+    {
+      "crop_id": "crop_0003",
+      "timestamp_sec": 30.0,
+      "text": "HEAVY RAIN PREDICTED OVER NEXT FEW DAYS",
+      "confidence": 0.85
+    },
+    {
+      "crop_id": "crop_0008",
+      "timestamp_sec": 80.0,
+      "text": "RESCUE OPERATIONS ON IN FULL FORCE",
+      "confidence": 0.8
+    },
+    {
+      "crop_id": "crop_0016",
+      "timestamp_sec": 160.0,
+      "text": "MANY VILLAGES, HOMES WASHED AWAY",
+      "confidence": 0.93
+    }
+  ]
+}

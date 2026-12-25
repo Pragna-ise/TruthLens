@@ -1,0 +1,120 @@
+{
+  "metric_name": "Reporting Reliability & Divergence Score (RRDS)",
+  "scoring_methodology": {
+    "tier_1_formula": "RRDS = 0.70 * (Contradicted Claims / Checked Claims) + 0.30 * (Framing Distance from Verified Cluster)",
+    "tier_2_formula": "RRDS = 1.00 * (Framing Distance from Cross-Channel Consensus)",
+    "tier_3_rule": "No RRDS assigned. Excluded from channel rolling averages; logged in Unresolved Queue."
+  },
+  "channel_overall_rrds": {
+    "public_tv": {
+      "channel_name": "Public TV",
+      "language": "Kannada",
+      "rolling_average_rrds": 0.185,
+      "reliability_tier": "Highly Reliable / High Adherence",
+      "tier_1_stories_rrds": [
+        {"story_id": "cauvery_water_dispute", "rrds": 0.16, "tier": "Tier 1", "confidence": "High (3 sources)"},
+        {"story_id": "neet_ug_2024", "rrds": 0.19, "tier": "Tier 1", "confidence": "High (4 sources)"},
+        {"story_id": "union_budget_2024", "rrds": 0.18, "tier": "Tier 1", "confidence": "High (3 sources)"}
+      ],
+      "tier_2_stories_rrds": [
+        {"story_id": "bengaluru_pothole_bbmp_drive", "rrds": 0.18, "tier": "Tier 2", "consensus_agreement": "88.75%"},
+        {"story_id": "karnataka_milk_price_revision", "rrds": 0.15, "tier": "Tier 2", "consensus_agreement": "100.0%"}
+      ],
+      "unresolved_tier_3_count": 0
+    },
+    "ndtv": {
+      "channel_name": "NDTV 24x7",
+      "language": "English",
+      "rolling_average_rrds": 0.198,
+      "reliability_tier": "Highly Reliable / High Adherence",
+      "tier_1_stories_rrds": [
+        {"story_id": "neet_ug_2024", "rrds": 0.18, "tier": "Tier 1", "confidence": "High (4 sources)"},
+        {"story_id": "union_budget_2024", "rrds": 0.19, "tier": "Tier 1", "confidence": "High (3 sources)"},
+        {"story_id": "cauvery_water_dispute", "rrds": 0.22, "tier": "Tier 1", "confidence": "High (3 sources)"}
+      ],
+      "tier_2_stories_rrds": [
+        {"story_id": "karnataka_milk_price_revision", "rrds": 0.16, "tier": "Tier 2", "consensus_agreement": "100.0%"}
+      ],
+      "unresolved_tier_3_count": 0
+    },
+    "suvarna_news": {
+      "channel_name": "Suvarna News",
+      "language": "Kannada",
+      "rolling_average_rrds": 0.285,
+      "reliability_tier": "Mostly Reliable / Low Divergence",
+      "tier_1_stories_rrds": [
+        {"story_id": "cauvery_water_dispute", "rrds": 0.26, "tier": "Tier 1", "confidence": "High (3 sources)"},
+        {"story_id": "neet_ug_2024", "rrds": 0.31, "tier": "Tier 1", "confidence": "High (4 sources)"}
+      ],
+      "tier_2_stories_rrds": [
+        {"story_id": "bengaluru_pothole_bbmp_drive", "rrds": 0.24, "tier": "Tier 2", "consensus_agreement": "88.75%"}
+      ],
+      "unresolved_tier_3_count": 0
+    },
+    "indiatoday": {
+      "channel_name": "India Today",
+      "language": "English",
+      "rolling_average_rrds": 0.362,
+      "reliability_tier": "Mostly Reliable / Moderate Divergence",
+      "tier_1_stories_rrds": [
+        {"story_id": "neet_ug_2024", "rrds": 0.34, "tier": "Tier 1", "confidence": "High (4 sources)"},
+        {"story_id": "union_budget_2024", "rrds": 0.38, "tier": "Tier 1", "confidence": "High (3 sources)"}
+      ],
+      "tier_2_stories_rrds": [],
+      "unresolved_tier_3_count": 0
+    },
+    "kasturi_news": {
+      "channel_name": "Kasthuri News",
+      "language": "Kannada",
+      "rolling_average_rrds": 0.410,
+      "reliability_tier": "Moderate Divergence",
+      "tier_1_stories_rrds": [
+        {"story_id": "cauvery_water_dispute", "rrds": 0.39, "tier": "Tier 1", "confidence": "High (3 sources)"},
+        {"story_id": "neet_ug_2024", "rrds": 0.43, "tier": "Tier 1", "confidence": "High (4 sources)"}
+      ],
+      "tier_2_stories_rrds": [
+        {"story_id": "bengaluru_pothole_bbmp_drive", "rrds": 0.38, "tier": "Tier 2", "consensus_agreement": "88.75%"}
+      ],
+      "unresolved_tier_3_count": 0
+    },
+    "tv9_kannada": {
+      "channel_name": "TV9 Kannada",
+      "language": "Kannada",
+      "rolling_average_rrds": 0.520,
+      "reliability_tier": "Elevated Divergence / Ticker Sensationalism",
+      "tier_1_stories_rrds": [
+        {"story_id": "neet_ug_2024", "rrds": 0.54, "tier": "Tier 1", "confidence": "High (4 sources)"},
+        {"story_id": "cauvery_water_dispute", "rrds": 0.50, "tier": "Tier 1", "confidence": "High (3 sources)"}
+      ],
+      "tier_2_stories_rrds": [
+        {"story_id": "bengaluru_pothole_bbmp_drive", "rrds": 0.46, "tier": "Tier 2", "consensus_agreement": "88.75%"}
+      ],
+      "unresolved_tier_3_count": 0
+    },
+    "times_now": {
+      "channel_name": "Times Now",
+      "language": "English",
+      "rolling_average_rrds": 0.612,
+      "reliability_tier": "High Framing Divergence",
+      "tier_1_stories_rrds": [
+        {"story_id": "neet_ug_2024", "rrds": 0.64, "tier": "Tier 1", "confidence": "High (4 sources)"},
+        {"story_id": "union_budget_2024", "rrds": 0.58, "tier": "Tier 1", "confidence": "High (3 sources)"}
+      ],
+      "tier_2_stories_rrds": [],
+      "unresolved_tier_3_count": 1
+    },
+    "republic_tv": {
+      "channel_name": "Republic TV",
+      "language": "English",
+      "rolling_average_rrds": 0.745,
+      "reliability_tier": "Severe Divergence & Contradictory",
+      "tier_1_stories_rrds": [
+        {"story_id": "neet_ug_2024", "rrds": 0.78, "tier": "Tier 1", "confidence": "High (4 sources)"},
+        {"story_id": "union_budget_2024", "rrds": 0.72, "tier": "Tier 1", "confidence": "High (3 sources)"},
+        {"story_id": "cauvery_water_dispute", "rrds": 0.71, "tier": "Tier 1", "confidence": "High (3 sources)"}
+      ],
+      "tier_2_stories_rrds": [],
+      "unresolved_tier_3_count": 1
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "clip_id": "V9GgYWZIzaU",
+  "language": "kn",
+  "total_ticker_frames": 59,
+  "total_sampled_frames": 10,
+  "total_detected_entries": 8,
+  "full_chyron_text": "ನಿರೀಕೆಗಳು | ಸೇಂದ | ಅತಿದೊಡ್ಡ ಸಮಾಚಾರದ ಸರಳ ವಿಸ್ತ | ವಿವರ \nಕನಾ೯ಕ | ನೋಡಲೇಬೇಕಾದ ರಾಜ್ಯ ಸುಣ್ದಗಳು \n08666 ance | ರಾತಿ ]0.30ಕ್ಕೆ \nಸೈಟುಗಳು ಲಭ್ಯ | ಸಾಪರ್ \nNirmala Sitharaman, Minister of Finance | ರಾತಿ ]0.30ಕ್ಕೆ \nತಾಪರ್ | ಇಡೀ ವನದ 30 ಅತಿ ದೊಡ್ಡ ಸುಣ್ದಿಗಳ ಗುಚ್ಛಃ \n08666 ance \nCOMING UP ನಮೂರು | 757",
+  "ticker_timeline": [
+    {
+      "crop_id": "crop_0001",
+      "timestamp_sec": 10.0,
+      "text": "ನಿರೀಕೆಗಳು | ಸೇಂದ | ಅತಿದೊಡ್ಡ ಸಮಾಚಾರದ ಸರಳ ವಿಸ್ತ | ವಿವರ",
+      "confidence": 0.62
+    },
+    {
+      "crop_id": "crop_0006",
+      "timestamp_sec": 60.0,
+      "text": "ಕನಾ೯ಕ | ನೋಡಲೇಬೇಕಾದ ರಾಜ್ಯ ಸುಣ್ದಗಳು",
+      "confidence": 0.52
+    },
+    {
+      "crop_id": "crop_0012",
+      "timestamp_sec": 120.0,
+      "text": "08666 ance | ರಾತಿ ]0.30ಕ್ಕೆ",
+      "confidence": 0.71
+    },
+    {
+      "crop_id": "crop_0018",
+      "timestamp_sec": 180.0,
+      "text": "ಸೈಟುಗಳು ಲಭ್ಯ | ಸಾಪರ್",
+      "confidence": 0.68
+    },
+    {
+      "crop_id": "crop_0030",
+      "timestamp_sec": 300.0,
+      "text": "Nirmala Sitharaman, Minister of Finance | ರಾತಿ ]0.30ಕ್ಕೆ",
+      "confidence": 0.63
+    },
+    {
+      "crop_id": "crop_0036",
+      "timestamp_sec": 360.0,
+      "text": "ತಾಪರ್ | ಇಡೀ ವನದ 30 ಅತಿ ದೊಡ್ಡ ಸುಣ್ದಿಗಳ ಗುಚ್ಛಃ",
+      "confidence": 0.49
+    },
+    {
+      "crop_id": "crop_0042",
+      "timestamp_sec": 420.0,
+      "text": "08666 ance",
+      "confidence": 0.96
+    },
+    {
+      "crop_id": "crop_0054",
+      "timestamp_sec": 540.0,
+      "text": "COMING UP ನಮೂರು | 757",
+      "confidence": 0.76
+    }
+  ]
+}

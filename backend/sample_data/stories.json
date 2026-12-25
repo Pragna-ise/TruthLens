@@ -1,0 +1,122 @@
+[
+  {
+    "id": "story_neet_ug",
+    "title": "NEET UG 2024 Exam Paper Leak Inquiry",
+    "category": "National Medical Entrance Examination",
+    "date": "June – July 2024",
+    "evidence_tier": "TIER 1",
+    "evidence_tier_name": "Tier 1: Externally Verified",
+    "tier_color": "#4ADE80",
+    "confidence_level": "High (4 Sources: PIB #1291, Supreme Court, BOOM Live, PTI)",
+    "official_summary": "CBI confirmed localized physical paper compromises at select centers in Patna and Hazaribagh. Supreme Court dismissed nationwide re-test petitions citing absence of systemic compromise across 24 lakh candidates.",
+    "channels_covered": ["ndtv", "indiatoday", "times_now", "public_tv", "tv9_kannada", "suvarna_news"]
+  },
+  {
+    "id": "story_union_budget",
+    "title": "Union Budget 2024 Standard Deduction & Middle-Class Tax Policy",
+    "category": "Fiscal & Economic Policy",
+    "date": "July 2024",
+    "evidence_tier": "TIER 1",
+    "evidence_tier_name": "Tier 1: Externally Verified",
+    "tier_color": "#4ADE80",
+    "confidence_level": "High (3 Sources: Finance Ministry Gazette, PIB #1284, data.gov.in)",
+    "official_summary": "Standard deduction increased to Rs 75,000 in new tax regime. Full tax rebate applies up to Rs 7 lakh under Section 87A; slabs between 7 to 15 lakh attract 5% to 15% rates.",
+    "channels_covered": ["ndtv", "indiatoday", "times_now", "public_tv", "suvarna_news"]
+  },
+  {
+    "id": "story_cauvery_water",
+    "title": "Cauvery Water Regulation & KRS Reservoir Storage Deficit",
+    "category": "Interstate River Dispute",
+    "date": "September – October 2023",
+    "evidence_tier": "TIER 1",
+    "evidence_tier_name": "Tier 1: Externally Verified",
+    "tier_color": "#4ADE80",
+    "confidence_level": "High (3 Sources: CWMA Bulletin, Central Water Commission, data.gov.in)",
+    "official_summary": "CWMA mandated 3,000 cusecs daily release to Biligundlu. Karnataka reservoirs reported cumulative 53% storage deficit due to southwest monsoon failure.",
+    "channels_covered": ["ndtv", "public_tv", "suvarna_news", "tv9_kannada", "times_now"]
+  },
+  {
+    "id": "story_wayanad_rescue",
+    "title": "Wayanad Landslide Disaster Response & Military Deployment",
+    "category": "Disaster Response & Ecological Policy",
+    "date": "July – August 2024",
+    "evidence_tier": "TIER 1",
+    "evidence_tier_name": "Tier 1: Externally Verified",
+    "tier_color": "#4ADE80",
+    "confidence_level": "High (3 Sources: Indian Army Southern Command, NDRF, PIB #1305)",
+    "official_summary": "Southern Command Indian Army columns and NDRF battalions mobilized within 4 hours, constructing a 190-ft Bailey bridge for heavy rescue machinery deployment in Chooralmala.",
+    "channels_covered": ["ndtv", "indiatoday", "public_tv", "suvarna_news", "tv9_kannada"]
+  },
+  {
+    "id": "story_bengaluru_potholes",
+    "title": "Bengaluru Civic Pothole Repair & BBMP Emergency Fund",
+    "category": "Urban Municipal Infrastructure",
+    "date": "October 2024",
+    "evidence_tier": "TIER 2",
+    "evidence_tier_name": "Tier 2: Cross-Channel Comparable",
+    "tier_color": "#60A5FA",
+    "confidence_level": "Moderate (4 Channels Cross-Compared, 88.75% Agreement)",
+    "official_summary": "Cross-channel consensus established 88.75% factual agreement on BBMP's 15-day deadline and Rs 20 Crore arterial road repair allocation.",
+    "channels_covered": ["public_tv", "suvarna_news", "tv9_kannada", "ndtv"]
+  },
+  {
+    "id": "story_kmf_nandini",
+    "title": "KMF Nandini Milk Price Revision & Dairy Farmer Subsidy",
+    "category": "State Cooperative & Agriculture",
+    "date": "June 2024",
+    "evidence_tier": "TIER 2",
+    "evidence_tier_name": "Tier 2: Cross-Channel Comparable",
+    "tier_color": "#60A5FA",
+    "confidence_level": "High (4 Channels Cross-Compared, 100% Agreement)",
+    "official_summary": "Cross-channel analysis verified complete factual alignment across all reporting networks on the Rs 2.00 increase paired with 50ml additional quantity.",
+    "channels_covered": ["public_tv", "suvarna_news", "tv9_kannada", "indiatoday"]
+  },
+  {
+    "id": "story_metro_yellow_line",
+    "title": "Bengaluru Metro Yellow Line Driverless Train Deployment",
+    "category": "Urban Transit Infrastructure",
+    "date": "August 2024",
+    "evidence_tier": "TIER 2",
+    "evidence_tier_name": "Tier 2: Cross-Channel Comparable",
+    "tier_color": "#60A5FA",
+    "confidence_level": "Moderate (3 Channels Cross-Compared, 95% Agreement)",
+    "official_summary": "BMRCL prototype train trial run speed trials and CBTC signaling tests confirmed consistent across reporting networks.",
+    "channels_covered": ["ndtv", "public_tv", "suvarna_news"]
+  },
+  {
+    "id": "story_monsoon_crop_insurance",
+    "title": "State Kharif Crop Insurance Payouts & Drought Relief",
+    "category": "State Agriculture & Insurance",
+    "date": "May 2024",
+    "evidence_tier": "TIER 2",
+    "evidence_tier_name": "Tier 2: Cross-Channel Comparable",
+    "tier_color": "#60A5FA",
+    "confidence_level": "Moderate (4 Channels Cross-Compared, 90% Agreement)",
+    "official_summary": "Disbursement of Rs 3,454 Crore NDRF assistance and PMFBY claim settlement numbers cross-verified across channels.",
+    "channels_covered": ["public_tv", "suvarna_news", "tv9_kannada", "times_now"]
+  },
+  {
+    "id": "story_coalition_seat_rumor",
+    "title": "Alleged Internal Coalition Seat-Sharing Rift Speculation",
+    "category": "Political Speculation & Gossip",
+    "date": "May 2024",
+    "evidence_tier": "TIER 3",
+    "evidence_tier_name": "Tier 3: Unresolved (Review Queue)",
+    "tier_color": "#6B7280",
+    "confidence_level": "Zero Score Assigned (Flagged in Review Queue)",
+    "official_summary": "Relying strictly on anonymous closed-door gossip without minutes or statutory records; no RRDS computed.",
+    "channels_covered": ["times_now"]
+  },
+  {
+    "id": "story_unverified_sting_leak",
+    "title": "Unverified Covert Video Leak of Local Municipality Official",
+    "category": "Unverified Sting Operation",
+    "date": "April 2024",
+    "evidence_tier": "TIER 3",
+    "evidence_tier_name": "Tier 3: Unresolved (Review Queue)",
+    "tier_color": "#6B7280",
+    "confidence_level": "Zero Score Assigned (Flagged in Review Queue)",
+    "official_summary": "Disputed video authenticity with no formal complaint or Lokayukta FIR registered at time of broadcast; no RRDS computed.",
+    "channels_covered": ["tv9_kannada"]
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "clip_id": "G7R3ur_TmyA",
+  "language": "kn",
+  "total_ticker_frames": 48,
+  "total_sampled_frames": 10,
+  "total_detected_entries": 4,
+  "full_chyron_text": "www.kannada.asianetnews.com | ನಾಸ \nwww.kannada.asianetnews.com | ನೂಸ್ \nwww.kannada.asianetnews.com \nwww.kannada.asianetnews.com | ನಾನ",
+  "ticker_timeline": [
+    {
+      "crop_id": "crop_0001",
+      "timestamp_sec": 10.0,
+      "text": "www.kannada.asianetnews.com | ನಾಸ",
+      "confidence": 0.68
+    },
+    {
+      "crop_id": "crop_0005",
+      "timestamp_sec": 50.0,
+      "text": "www.kannada.asianetnews.com | ನೂಸ್",
+      "confidence": 0.83
+    },
+    {
+      "crop_id": "crop_0010",
+      "timestamp_sec": 100.0,
+      "text": "www.kannada.asianetnews.com",
+      "confidence": 0.54
+    },
+    {
+      "crop_id": "crop_0029",
+      "timestamp_sec": 290.0,
+      "text": "www.kannada.asianetnews.com | ನಾನ",
+      "confidence": 0.44
+    }
+  ]
+}

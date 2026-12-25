@@ -1,0 +1,52 @@
+{
+  "clip_id": "XkVwYaF8Pos",
+  "language": "kn",
+  "total_ticker_frames": 38,
+  "total_sampled_frames": 10,
+  "total_detected_entries": 7,
+  "full_chyron_text": "ಅತಿದೊಡ್ಡ ಸಮಾಚಾರದ ಸರಳ ವಿಸ್ತೃತ ವಿವರ | ವಿಶೀಷ \nhttps:llwww.tvgkannada.com \n8 57 \n೦೦ಟ | ಹPL \n1080ಕ್ೆ \nಸೆನ್ಲೇಷನಲ್ ಸಿನಿಮಾ ಸುಣ್ದಿಗಳ ಹೂರಣ \nಗೌರವ್ ಗುಪ್ತಾ; ಎಸಿಎಸ್ | ನಮೂರು",
+  "ticker_timeline": [
+    {
+      "crop_id": "crop_0004",
+      "timestamp_sec": 40.0,
+      "text": "ಅತಿದೊಡ್ಡ ಸಮಾಚಾರದ ಸರಳ ವಿಸ್ತೃತ ವಿವರ | ವಿಶೀಷ",
+      "confidence": 0.79
+    },
+    {
+      "crop_id": "crop_0008",
+      "timestamp_sec": 80.0,
+      "text": "https:llwww.tvgkannada.com",
+      "confidence": 0.69
+    },
+    {
+      "crop_id": "crop_0012",
+      "timestamp_sec": 120.0,
+      "text": "8 57",
+      "confidence": 0.38
+    },
+    {
+      "crop_id": "crop_0016",
+      "timestamp_sec": 160.0,
+      "text": "೦೦ಟ | ಹPL",
+      "confidence": 0.53
+    },
+    {
+      "crop_id": "crop_0020",
+      "timestamp_sec": 200.0,
+      "text": "1080ಕ್ೆ",
+      "confidence": 0.37
+    },
+    {
+      "crop_id": "crop_0027",
+      "timestamp_sec": 270.0,
+      "text": "ಸೆನ್ಲೇಷನಲ್ ಸಿನಿಮಾ ಸುಣ್ದಿಗಳ ಹೂರಣ",
+      "confidence": 0.53
+    },
+    {
+      "crop_id": "crop_0031",
+      "timestamp_sec": 310.0,
+      "text": "ಗೌರವ್ ಗುಪ್ತಾ; ಎಸಿಎಸ್ | ನಮೂರು",
+      "confidence": 0.69
+    }
+  ]
+}

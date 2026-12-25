@@ -1,0 +1,27 @@
+# TruthLens 2.1 — Implementation Status Register
+
+**Date:** 2026-12-23  
+**Test Verification:** `29/29` backend pytest passed | Alembic `upgrade/downgrade/upgrade` passed | Live PyTorch/Whisper/EasyOCR/FFmpeg/RSS validated | `npm run build` passed | 8-step live Browser UAT passed (`0` console errors, `0` broken images).
+
+| Subsystem / Feature | Primary Files | TruthLens 2.1 Status | Verification Evidence |
+|---|---|---|---|
+| Hybrid Evidence Retrieval (BM25 + TF-IDF + MiniLM Dense + Live RSS) | `backend/app/services/evidence_retrieval_service.py`, `evidence_ranking_service.py`, `live_news_service.py` | **Implemented and tested** | `test_truthlens_v2.py`, `outputs/v21_real_validation.json`, `outputs/v21_whisper_and_relevance_check.json` |
+| Claim Extraction & Statement Typing (Factual / Opinion / Satire / Prediction) | `backend/app/services/claim_service.py` | **Implemented and tested** | `test_truthlens_v2.py` |
+| Multi-Signal Verification, 8 Verdicts & Evidence Sufficiency (6 Regimes) | `backend/app/services/verification_service.py` | **Implemented and tested** | `test_truthlens_v2.py`, `test_truthlens_v21.py` |
+| Innovation 1: Evidence Conflict & Lineage Graph | `backend/app/services/conflict_graph_service.py`, `frontend/src/components/ConflictGraphView.jsx` | **Implemented and tested** | `test_truthlens_v2.py`, `outputs/v21_real_validation.json`, Browser UAT |
+| Innovation 2: English–Kannada Cross-Lingual Consistency | `backend/app/services/cross_lingual_service.py`, `frontend/src/pages/ComparePage.jsx` | **Implemented and tested** | `test_truthlens_v2.py`, `test_truthlens_v21.py`, `outputs/v21_real_validation.json` |
+| Innovation 3: Evidence Sufficiency & Abstention Engine | `backend/app/services/verification_service.py` | **Implemented and tested** | All 6 regimes tested in `test_truthlens_v21.py` |
+| Genuine PyTorch Inference (MiniLM + Embedder + NLI + Framing) | `backend/app/services/inference_service.py` | **Implemented and tested** | `outputs/v21_real_validation.json` (`load_s=65.77`, EN/KN verified) |
+| Live News Intelligence (11 Public RSS Feeds, Real Thumbnails, Unified Drawer) | `backend/app/services/live_news_service.py`, `backend/app/api/v1/endpoints/news.py`, `frontend/src/pages/LiveNewsPage.jsx` | **Implemented and tested** | `8–9/11` feeds `200 OK`, `51` articles, `18` thumbnails verified in Browser UAT |
+| Optional External Search APIs (NewsAPI, Google Fact Check Tools API) | `backend/app/services/live_news_service.py` | **Blocked by environment or missing API credentials** | Honest `unconfigured` status & `.env.example` setup |
+| Deepfake Signal Forensics (YuNet ONNX + ELA Heatmap + Noise + EXIF + Video Temporal) | `backend/app/services/deepfake_service.py`, `backend/app/api/v1/endpoints/deepfake.py`, `frontend/src/pages/DeepfakePage.jsx` | **Implemented and tested** | `test_truthlens_v21.py`, `outputs/v21_real_validation.json`, Browser UAT |
+| Neural Deepfake Classifier (`models/deepfake_detector/model.onnx`) | `backend/app/services/deepfake_service.py` | **Pending model or dataset** | Clean capability flag `pending_trained_checkpoint` |
+| Multimodal Emotion Intelligence (7-Cat EN/KN Text + Librosa Audio + Video Landmarks) | `backend/app/services/emotion_service.py`, `backend/app/api/v1/endpoints/emotion.py`, `frontend/src/pages/EmotionPage.jsx` | **Implemented and tested** | `test_truthlens_v21.py`, `outputs/v21_whisper_and_relevance_check.json`, Browser UAT |
+| Image OCR + Verification (EN & KN EasyOCR) | `backend/app/services/image_analysis_service.py` | **Implemented and tested** | `outputs/v21_real_validation.json` (`ndtv_broadcast.jpg`, `tv9_kannada_broadcast.jpg`) |
+| Audio Whisper ASR + Verification (`openai-whisper-base` + `librosa`) | `backend/app/services/audio_analysis_service.py` | **Implemented and tested** | `outputs/v21_whisper_and_relevance_check.json` |
+| Dedicated IndicWhisper (`kn`) & Neural FER CNN | `audio_analysis_service.py`, `emotion_service.py` | **Pending model or dataset** | Honest capability flags (`indic_whisper_configured: false`, `dedicated_fer_model_loaded: false`) |
+| Video Keyframe OCR + FFmpeg (`imageio-ffmpeg`) Audio Extraction | `backend/app/services/video_analysis_service.py` | **Implemented and tested** | `outputs/v21_real_validation.json`, `outputs/v21_whisper_and_relevance_check.json` |
+| Dark-First Redesigned Frontend (12-Item Sidebar, Hero, Framer Motion, Recharts, Mobile) | `frontend/src/` (`OverviewPage`, `LiveNewsPage`, `DeepfakePage`, `EmotionPage`, `EvidenceExplorerPage`, `ReportsPage`, etc.) | **Implemented and tested** | `npm run build` (`0` errors) + 8-step live Browser UAT (`0` console errors) |
+| 14-Table Relational DB, Auth, User Isolation, Concurrency, Alembic (`0001`, `0002`) | `backend/app/db/database.py`, `sqlalchemy_models.py`, `backend/alembic/` | **Implemented and tested** | `test_truthlens_v21.py`, Alembic `upgrade→downgrade→upgrade` verified on SQLite |
+| Live External PostgreSQL Server & Multi-Worker Redis Queue | `backend/alembic/`, `docs/PRODUCTION_DEPLOYMENT_GUIDE.md` | **Blocked by environment or missing API credentials** | Portable migrations verified on SQLite; external PG/Redis not installed on host |
+| 500-Claim Independent Bilingual Benchmark | `data/benchmarks/bilingual_500_schema.json`, `bilingual_500_annotation_template.csv` | **Pending model or dataset** | Schema & annotation workflow ready; human annotation pending |

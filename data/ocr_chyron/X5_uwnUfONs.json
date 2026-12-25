@@ -1,0 +1,16 @@
+{
+  "clip_id": "X5_uwnUfONs",
+  "language": "en",
+  "total_ticker_frames": 19,
+  "total_sampled_frames": 10,
+  "total_detected_entries": 1,
+  "full_chyron_text": "NEWSJI",
+  "ticker_timeline": [
+    {
+      "crop_id": "crop_0002",
+      "timestamp_sec": 20.0,
+      "text": "NEWSJI",
+      "confidence": 0.63
+    }
+  ]
+}

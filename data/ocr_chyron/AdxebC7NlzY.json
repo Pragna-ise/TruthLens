@@ -1,0 +1,70 @@
+{
+  "clip_id": "AdxebC7NlzY",
+  "language": "en",
+  "total_ticker_frames": 33,
+  "total_sampled_frames": 10,
+  "total_detected_entries": 10,
+  "full_chyron_text": "CONSECRATION OF RAMLALLALDOL COMPLETE | Rant | MEGA RAM MANDIR CONSECRATION AT | AYODHYA | Poucl Assam: Rahul denied entry in temple till 3 PM \n#NDTVAtAyodhya PM LEADS RAM TEMPLE 'PRAN PRATISHTHA' CEREMONY | Rant | PM: THIS IS NOT AN ORDINARY MOMENT | TUKNS | [nonad Public holiday in Uttar Pradcsh today \n#NDTVAtAyodhya PM LEADS RAM TEMPLE 'PRAN PRATISHTHA' CEREMONY | Rant | MEGA RAM MANDIR CONSECRATION AT | INERLAIONAL UNGA Pres Dennis Francis visits New Delhi \n#NDTVAtAyodhya CONSECRATION OF RAMLALLA IDOL COMPLETE | Rant | PM: THIS IS NOT AN ORDINARY MOMENT | TUKNS | THREADS | NAMONAL | VP Dhankhar: Jan 22 is etched in history \n#NDTVAtAyodhya UP CM: RAM LALLA HAS RETURNED TO HIS THRONE | Rant | RAM LALLA'S CONSECRATION COMPLETED | RHLURNS | NAONAL \n#NDTVAtAyodhya PM: INDIAN JUDICIARY ENSURED JUSTICE | Rat | INERNAONAL UNGA Pres Dennis Francis visits New Delhi \n#NDTVAtAyodhya CONSECRATION RITUALS PERFORMED AT RAM TEMPLE | Ram | PM MODI MEETS RAM TEMPLE | TUKNS | CONSTRUCTION WORKERS | NATONAL | VP Dhankhar: Jan 22 is etched in history \n#NDTVAtAyodhya CONSECRATION OF RAMLALLA IDOL COMPLETE | Rant | PM: RAM LALLA WILL NOT STAY IN A TENT | RHUKNS | NAONAL | North India reels under cold wave \n#NDTVAtAyodhya [LEGAL BATTLE QVER RAM'$ EXISTENCE FOR DECADES | Rat | INERNAMONAL | UNGA Pres Dennis Francis visits New Delhi \n#NDTVAtAyodhya CONSECRATION RITUALS PERFORMED AT RAM TEMPLE | Rent | PM: LORD RAM RETURNS AFTER CENTURIES | Gete | NATONAL | VP Dhankhar: Jan 22 is etched in history",
+  "ticker_timeline": [
+    {
+      "crop_id": "crop_0001",
+      "timestamp_sec": 10.0,
+      "text": "CONSECRATION OF RAMLALLALDOL COMPLETE | Rant | MEGA RAM MANDIR CONSECRATION AT | AYODHYA | Poucl Assam: Rahul denied entry in temple till 3 PM",
+      "confidence": 0.7
+    },
+    {
+      "crop_id": "crop_0004",
+      "timestamp_sec": 40.0,
+      "text": "#NDTVAtAyodhya PM LEADS RAM TEMPLE 'PRAN PRATISHTHA' CEREMONY | Rant | PM: THIS IS NOT AN ORDINARY MOMENT | TUKNS | [nonad Public holiday in Uttar Pradcsh today",
+      "confidence": 0.63
+    },
+    {
+      "crop_id": "crop_0007",
+      "timestamp_sec": 70.0,
+      "text": "#NDTVAtAyodhya PM LEADS RAM TEMPLE 'PRAN PRATISHTHA' CEREMONY | Rant | MEGA RAM MANDIR CONSECRATION AT | INERLAIONAL UNGA Pres Dennis Francis visits New Delhi",
+      "confidence": 0.68
+    },
+    {
+      "crop_id": "crop_0010",
+      "timestamp_sec": 100.0,
+      "text": "#NDTVAtAyodhya CONSECRATION OF RAMLALLA IDOL COMPLETE | Rant | PM: THIS IS NOT AN ORDINARY MOMENT | TUKNS | THREADS | NAMONAL | VP Dhankhar: Jan 22 is etched in history",
+      "confidence": 0.57
+    },
+    {
+      "crop_id": "crop_0014",
+      "timestamp_sec": 140.0,
+      "text": "#NDTVAtAyodhya UP CM: RAM LALLA HAS RETURNED TO HIS THRONE | Rant | RAM LALLA'S CONSECRATION COMPLETED | RHLURNS | NAONAL",
+      "confidence": 0.73
+    },
+    {
+      "crop_id": "crop_0017",
+      "timestamp_sec": 170.0,
+      "text": "#NDTVAtAyodhya PM: INDIAN JUDICIARY ENSURED JUSTICE | Rat | INERNAONAL UNGA Pres Dennis Francis visits New Delhi",
+      "confidence": 0.54
+    },
+    {
+      "crop_id": "crop_0020",
+      "timestamp_sec": 200.0,
+      "text": "#NDTVAtAyodhya CONSECRATION RITUALS PERFORMED AT RAM TEMPLE | Ram | PM MODI MEETS RAM TEMPLE | TUKNS | CONSTRUCTION WORKERS | NATONAL | VP Dhankhar: Jan 22 is etched in history",
+      "confidence": 0.68
+    },
+    {
+      "crop_id": "crop_0024",
+      "timestamp_sec": 240.0,
+      "text": "#NDTVAtAyodhya CONSECRATION OF RAMLALLA IDOL COMPLETE | Rant | PM: RAM LALLA WILL NOT STAY IN A TENT | RHUKNS | NAONAL | North India reels under cold wave",
+      "confidence": 0.71
+    },
+    {
+      "crop_id": "crop_0027",
+      "timestamp_sec": 270.0,
+      "text": "#NDTVAtAyodhya [LEGAL BATTLE QVER RAM'$ EXISTENCE FOR DECADES | Rat | INERNAMONAL | UNGA Pres Dennis Francis visits New Delhi",
+      "confidence": 0.67
+    },
+    {
+      "crop_id": "crop_0030",
+      "timestamp_sec": 300.0,
+      "text": "#NDTVAtAyodhya CONSECRATION RITUALS PERFORMED AT RAM TEMPLE | Rent | PM: LORD RAM RETURNS AFTER CENTURIES | Gete | NATONAL | VP Dhankhar: Jan 22 is etched in history",
+      "confidence": 0.61
+    }
+  ]
+}

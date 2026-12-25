@@ -1,0 +1,64 @@
+{
+  "clip_id": "PWQTDs-57Oo",
+  "language": "en",
+  "total_ticker_frames": 21,
+  "total_sampled_frames": 10,
+  "total_detected_entries": 9,
+  "full_chyron_text": "NTA FILES AFFIDA VIT AHEAD OF | REPUBLIC | BREAKING | ThE NeEET HEARING IN SUPREME | NEWS | CourT \nNTA SAYS MULLING COMPUTER | REPUBLIC | BREAKING | BASED TeST FOR NEET FROM | NEWS | NEXT YEAR \nNTA SAYS MULLING COMPUTER | REPUBLIC | BREAKING | BASED TeST FOR NEET FROM | ARNAD | NEWS | NEXT YEAR \nREPUBLIC | SAT 9PM \nNTA FILES AFFIDA VIT AHEAD OF | REPUBLIC | BREAKING | ThE NeeT HEARING IN SUPREME | NEWS \nNTA SAYS M | REPUBLIC | BREAKING | NEWS \nREPUBLIC | BREAKING NEWS | R:DEFENCE: \nNTA FILES AFFIDA VIT AHEAD OF | REPUBLIC | BREAKING | THE NEET HEARING IN SUPREME | NEWS | SUN 9PM \nNTA FILES AFFIDA VIT AHEAD OF | REPUBLIC | BREAKING | ThE NEET HEARING IN SUPREME | NEWS | COURT | REstate",
+  "ticker_timeline": [
+    {
+      "crop_id": "crop_0001",
+      "timestamp_sec": 10.0,
+      "text": "NTA FILES AFFIDA VIT AHEAD OF | REPUBLIC | BREAKING | ThE NeEET HEARING IN SUPREME | NEWS | CourT",
+      "confidence": 0.69
+    },
+    {
+      "crop_id": "crop_0003",
+      "timestamp_sec": 30.0,
+      "text": "NTA SAYS MULLING COMPUTER | REPUBLIC | BREAKING | BASED TeST FOR NEET FROM | NEWS | NEXT YEAR",
+      "confidence": 0.91
+    },
+    {
+      "crop_id": "crop_0005",
+      "timestamp_sec": 50.0,
+      "text": "NTA SAYS MULLING COMPUTER | REPUBLIC | BREAKING | BASED TeST FOR NEET FROM | ARNAD | NEWS | NEXT YEAR",
+      "confidence": 0.89
+    },
+    {
+      "crop_id": "crop_0007",
+      "timestamp_sec": 70.0,
+      "text": "REPUBLIC | SAT 9PM",
+      "confidence": 0.88
+    },
+    {
+      "crop_id": "crop_0009",
+      "timestamp_sec": 90.0,
+      "text": "NTA FILES AFFIDA VIT AHEAD OF | REPUBLIC | BREAKING | ThE NeeT HEARING IN SUPREME | NEWS",
+      "confidence": 0.83
+    },
+    {
+      "crop_id": "crop_0011",
+      "timestamp_sec": 110.0,
+      "text": "NTA SAYS M | REPUBLIC | BREAKING | NEWS",
+      "confidence": 0.94
+    },
+    {
+      "crop_id": "crop_0015",
+      "timestamp_sec": 150.0,
+      "text": "REPUBLIC | BREAKING NEWS | R:DEFENCE:",
+      "confidence": 0.86
+    },
+    {
+      "crop_id": "crop_0017",
+      "timestamp_sec": 170.0,
+      "text": "NTA FILES AFFIDA VIT AHEAD OF | REPUBLIC | BREAKING | THE NEET HEARING IN SUPREME | NEWS | SUN 9PM",
+      "confidence": 0.9
+    },
+    {
+      "crop_id": "crop_0019",
+      "timestamp_sec": 190.0,
+      "text": "NTA FILES AFFIDA VIT AHEAD OF | REPUBLIC | BREAKING | ThE NEET HEARING IN SUPREME | NEWS | COURT | REstate",
+      "confidence": 0.84
+    }
+  ]
+}

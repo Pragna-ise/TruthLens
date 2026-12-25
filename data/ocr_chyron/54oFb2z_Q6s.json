@@ -1,0 +1,40 @@
+{
+  "clip_id": "54oFb2z_Q6s",
+  "language": "en",
+  "total_ticker_frames": 15,
+  "total_sampled_frames": 12,
+  "total_detected_entries": 5,
+  "full_chyron_text": "ANY CQUNTRY NEEDS SOME INFLATION \nFREEBIES:A GOOD OR BAD ECONOMIC DECISION? \nFREEBIES:A GOOD OR BAD ECONOMC DECISION? \n'SUPPORIING SOCIAL SERVICES CAN BE GOQD \n'SUPPORIING SOCIAL SERVICES CAN BE GOQD\"",
+  "ticker_timeline": [
+    {
+      "crop_id": "crop_0001",
+      "timestamp_sec": 10.0,
+      "text": "ANY CQUNTRY NEEDS SOME INFLATION",
+      "confidence": 0.43
+    },
+    {
+      "crop_id": "crop_0002",
+      "timestamp_sec": 20.0,
+      "text": "FREEBIES:A GOOD OR BAD ECONOMIC DECISION?",
+      "confidence": 0.31
+    },
+    {
+      "crop_id": "crop_0006",
+      "timestamp_sec": 60.0,
+      "text": "FREEBIES:A GOOD OR BAD ECONOMC DECISION?",
+      "confidence": 0.58
+    },
+    {
+      "crop_id": "crop_0008",
+      "timestamp_sec": 80.0,
+      "text": "'SUPPORIING SOCIAL SERVICES CAN BE GOQD",
+      "confidence": 0.5
+    },
+    {
+      "crop_id": "crop_0011",
+      "timestamp_sec": 110.0,
+      "text": "'SUPPORIING SOCIAL SERVICES CAN BE GOQD\"",
+      "confidence": 0.41
+    }
+  ]
+}

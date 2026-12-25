@@ -1,0 +1,26 @@
+[
+  {
+    "id": "NCRB-2023-001",
+    "report_title": "Crime in India 2023 - Special & Local Laws (Examination & Cyber Offenses)",
+    "table_ref": "Table 9A.2: Cyber & Optical Impersonation Cases Reported and Conviction Metrics",
+    "verified_statistics": {
+      "national_chargesheeting_rate_pct": 72.4,
+      "national_conviction_rate_pct": 36.8,
+      "karnataka_cyber_exam_cases": 142,
+      "bihar_exam_malpractice_cases": 89
+    },
+    "source_url": "https://ncrb.gov.in/crime-in-india-2023.html",
+    "citation": "National Crime Records Bureau, Ministry of Home Affairs, Government of India"
+  },
+  {
+    "id": "NCRB-2023-002",
+    "report_title": "Crime in India 2023 - Environmental Disasters & Illegal Mining Inquiries",
+    "table_ref": "Table 14B.1: Environmental Inquiries in Ecologically Fragile Zones (Western Ghats)",
+    "verified_statistics": {
+      "wayanad_registered_unauthorized_quarry_notices": 34,
+      "western_ghats_fragility_index": "Zone 1 High Sensitivity"
+    },
+    "source_url": "https://ncrb.gov.in/crime-in-india-2023.html",
+    "citation": "National Crime Records Bureau / Geological Survey of India"
+  }
+]

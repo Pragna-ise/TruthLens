@@ -1,0 +1,15 @@
+{
+  "title": "National Eligibility cum Entrance Test (UG) Metrics",
+  "source": "National Testing Agency (NTA) & Supreme Court Record",
+  "year": "2024",
+  "metrics": {
+    "total_registered_candidates": 2406079,
+    "total_appeared_candidates": 2333297,
+    "total_exam_centres": 4750,
+    "total_exam_cities": 571,
+    "candidates_scoring_perfect_720": 67,
+    "candidates_awarded_loss_of_time_grace_marks": 1563,
+    "grace_marks_candidates_appearing_retest": 813,
+    "centres_with_cbi_confirmed_paper_compromise": 2
+  }
+}

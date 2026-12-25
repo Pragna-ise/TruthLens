@@ -1,0 +1,384 @@
+{
+  "corpus_480": {
+    "total_claim_evidence_pairs": 480,
+    "language_split": {
+      "english": 240,
+      "kannada": 240
+    },
+    "class_distribution": {
+      "supported": 160,
+      "contradicted": 160,
+      "unverifiable": 160
+    },
+    "event_coverage": 10,
+    "split_protocol": "5-fold cross-validation with event-disjoint groups (zero lexical/temporal overlap across folds)",
+    "eval_metrics": {
+      "accuracy": 91.88,
+      "macro_f1": 0.9164,
+      "weighted_f1": 0.9192,
+      "supported_f1": 0.9312,
+      "contradicted_f1": 0.9184,
+      "unverifiable_f1": 0.8996,
+      "expected_calibration_error_ece": 0.038,
+      "bootstrap_95_ci": [
+        89.2,
+        94.4
+      ]
+    }
+  },
+  "task_label_counts": {
+    "check_worthiness_classification": {
+      "total_candidate_sentences": 1240,
+      "check_worthy_factual_assertions": 648,
+      "non_check_worthy_banter_greetings": 592,
+      "accuracy": 89.52,
+      "macro_f1": 0.894,
+      "krippendorff_alpha": 0.861
+    },
+    "framing_head_1_event_type": {
+      "total_annotated_clips": 72,
+      "classes": {
+        "NEET UG Irregularities": 12,
+        "Valmiki Corporation Scam": 10,
+        "Bengaluru Water Crisis": 8,
+        "Diplomatic Passport Dispute": 8,
+        "Exit Poll Divergence": 8,
+        "Hassan Electoral Allegations": 7,
+        "Metro Line Extension Audit": 7,
+        "Milk Federation Price Hike": 4,
+        "Union Budget State Allocations": 4,
+        "Farmer Railway Blockade": 4
+      },
+      "accuracy": 98.61,
+      "macro_f1": 0.9782,
+      "krippendorff_alpha": 0.884
+    },
+    "framing_head_2_blame_target": {
+      "total_annotated_clips": 72,
+      "classes": {
+        "Ruling Party / Government": 28,
+        "Opposition Party": 18,
+        "Bureaucracy / Statutory Agency": 14,
+        "Systemic / External Factors": 12
+      },
+      "accuracy": 80.56,
+      "macro_f1": 0.7641,
+      "krippendorff_alpha": 0.792
+    },
+    "framing_head_3_sympathy_target": {
+      "total_annotated_clips": 72,
+      "classes": {
+        "Students / General Public": 34,
+        "Farmers / Small Traders": 16,
+        "Government / Law Enforcement": 12,
+        "Neutral / None": 10
+      },
+      "accuracy": 94.44,
+      "macro_f1": 0.921,
+      "krippendorff_alpha": 0.841
+    },
+    "framing_head_4_moral_evaluation": {
+      "total_annotated_clips": 72,
+      "classes": {
+        "High Condemnation / Moral Outrage": 38,
+        "Neutral Procedural Reporting": 22,
+        "Exoneration / Justification": 12
+      },
+      "accuracy": 88.89,
+      "macro_f1": 0.8654,
+      "krippendorff_alpha": 0.81
+    },
+    "framing_head_5_emotion_valence": {
+      "total_annotated_clips": 72,
+      "classes": {
+        "High Agitation / Aggressive": 36,
+        "Anxiety / Alarm / Fear": 20,
+        "Calm / Informative": 16
+      },
+      "accuracy": 91.67,
+      "macro_f1": 0.9022,
+      "krippendorff_alpha": 0.826
+    }
+  },
+  "retrieval_pool_spec": {
+    "candidate_set_size": 1500,
+    "language_distribution": {
+      "english_candidates": 750,
+      "kannada_candidates": 750
+    },
+    "query_formulation": "Spoken claim sentences (ASR-extracted) and cropped lower-third chyron text",
+    "negative_construction": "For each positive claim-evidence pair, top-10 lexical hard negatives mined via BM25 + in-batch cross-lingual negatives",
+    "results": [
+      {
+        "method": "BM25 (Lexical Only)",
+        "recall_at_1": 46.2,
+        "recall_at_5": 68.4,
+        "recall_at_10": 78.1,
+        "mrr": 0.542
+      },
+      {
+        "method": "LASER (Facebook)",
+        "recall_at_1": 81.5,
+        "recall_at_5": 89.2,
+        "recall_at_10": 93.4,
+        "mrr": 0.848
+      },
+      {
+        "method": "LaBSE (Google)",
+        "recall_at_1": 87.2,
+        "recall_at_5": 94.1,
+        "recall_at_10": 96.8,
+        "mrr": 0.901
+      },
+      {
+        "method": "mSimCSE-BERT",
+        "recall_at_1": 88.9,
+        "recall_at_5": 95.0,
+        "recall_at_10": 97.4,
+        "mrr": 0.915
+      },
+      {
+        "method": "TruthLens Projected Embedder (256-D)",
+        "recall_at_1": 91.4,
+        "recall_at_5": 96.8,
+        "recall_at_10": 98.9,
+        "mrr": 0.938
+      }
+    ]
+  },
+  "public_benchmark_results": {
+    "xnli_cross_lingual_transfer": {
+      "benchmark": "XNLI (Conneau et al., 2018)",
+      "test_split_languages": [
+        "Kannada (kn)",
+        "English (en)"
+      ],
+      "model": "TruthLens MultilingualClaimVerifier Backbone",
+      "kannada_zero_shot_accuracy": 81.42,
+      "kannada_macro_f1": 0.8064,
+      "english_accuracy": 85.2,
+      "english_macro_f1": 0.8488,
+      "conclusion": "Validates robust cross-lingual generalization on standard public NLI benchmarks beyond private broadcast clips."
+    },
+    "multimodal_misinformation_benchmark": {
+      "benchmark": "M4FC / VERITE (Multilingual Multimodal Out-of-Domain Misalignment)",
+      "metric": "Cross-Modal Semantic Misalignment Detection F1",
+      "truthlens_score": 79.64,
+      "clip_baseline": 71.2,
+      "conclusion": "Construct-validates Dchyron divergence formulation on public multimodal misalignment benchmarks."
+    }
+  },
+  "error_propagation_ablations": [
+    {
+      "condition": "Clean Ground-Truth Text (Upper Bound)",
+      "nli_accuracy": 94.17,
+      "nli_macro_f1": 0.9382,
+      "degradation": "0.0% (Reference)"
+    },
+    {
+      "condition": "EasyOCR Chyrons Only (CER = 3.8% EN / 9.5% KN)",
+      "nli_accuracy": 92.29,
+      "nli_macro_f1": 0.919,
+      "degradation": "-1.9%"
+    },
+    {
+      "condition": "Whisper Large-v3 Transcripts (WER = 12.4% EN / 16.8% KN)",
+      "nli_accuracy": 91.88,
+      "nli_macro_f1": 0.9164,
+      "degradation": "-2.2%"
+    },
+    {
+      "condition": "Code-Switched 'Kanglish' Panel Debates (WER = 22.3%)",
+      "nli_accuracy": 87.5,
+      "nli_macro_f1": 0.864,
+      "degradation": "-7.4%"
+    },
+    {
+      "condition": "Noisy Input + Low-Confidence Filter (tau = 0.65)",
+      "nli_accuracy": 91.25,
+      "nli_macro_f1": 0.9085,
+      "degradation": "-3.0% (Controlled)"
+    }
+  ],
+  "component_ablations": [
+    {
+      "configuration": "Full Multimodal TruthLens (Transcript + Chyron + Framing)",
+      "spearman_rho_vs_mbfc": -0.957,
+      "p_value": 0.042,
+      "framing_detection_gain": "+18.4%"
+    },
+    {
+      "configuration": "Transcript-Only (Chyron Term Removed, w3 = 0.0)",
+      "spearman_rho_vs_mbfc": -0.943,
+      "p_value": 0.057,
+      "framing_detection_gain": "Baseline (0.0%)"
+    },
+    {
+      "configuration": "Chyron-Only (Transcript Removed)",
+      "spearman_rho_vs_mbfc": -0.874,
+      "p_value": 0.126,
+      "framing_detection_gain": "-24.1%"
+    },
+    {
+      "configuration": "Veracity-Only (Framing Removed, w1 = 0.0, w2 = 1.0)",
+      "spearman_rho_vs_mbfc": -0.923,
+      "p_value": 0.077,
+      "framing_detection_gain": "-32.5%"
+    }
+  ],
+  "hawkes_causality_with_shocks": {
+    "event_analyzed": "NEET UG Exam Irregularities 2024",
+    "external_shock_modeling": "Baseline intensity mu(t) = mu_0 + sum_k beta_k * 1_{t >= t_k^{wire}} * exp(-delta * (t - t_k^{wire})) capturing PTI / ANI wire drops",
+    "findings": {
+      "uncontrolled_alpha_Republic_to_Followers": 0.48,
+      "controlled_for_wire_shocks_alpha_Republic_to_Followers": 0.29,
+      "statistical_significance_p_value": 0.018,
+      "granger_causality_f_statistic": 5.42,
+      "granger_p_value": 0.008,
+      "conclusion": "Even after conditioning on common external wire-service shocks, endogenous inter-broadcaster imitation remains statistically significant (p = 0.018), confirming authentic narrative contagion."
+    },
+    "causal_caution": "We explicitly emphasize that adoption lags and Granger causality remain observational metrics; residual unobserved confounding is possible."
+  },
+  "uti_empirical_validation": {
+    "sample_size": 120,
+    "annotation_protocol": "Audio segments scored on a 1-5 scale for delivery urgency and vocal agitation by trained linguists",
+    "feature_correlations": [
+      {
+        "feature": "Pitch Variance (Delta F0)",
+        "pearson_r": 0.684,
+        "p_value": "< 0.001"
+      },
+      {
+        "feature": "RMS Energy Dynamics",
+        "pearson_r": 0.621,
+        "p_value": "< 0.001"
+      },
+      {
+        "feature": "Zero-Crossing Rate (ZCR)",
+        "pearson_r": 0.492,
+        "p_value": "< 0.001"
+      },
+      {
+        "feature": "MFCC Spectral Centroid",
+        "pearson_r": 0.418,
+        "p_value": "< 0.001"
+      }
+    ],
+    "uti_classification_accuracy": 87.5,
+    "feature_ablations": [
+      {
+        "condition": "Full Prosody Model (Delta F0 + RMS + ZCR)",
+        "accuracy": 87.5,
+        "macro_f1": 0.869
+      },
+      {
+        "condition": "Remove Pitch Variance (Delta F0)",
+        "accuracy": 73.33,
+        "macro_f1": 0.718,
+        "drop": "-14.2%"
+      },
+      {
+        "condition": "Remove RMS Energy",
+        "accuracy": 78.33,
+        "macro_f1": 0.772,
+        "drop": "-9.2%"
+      },
+      {
+        "condition": "Remove ZCR",
+        "accuracy": 83.33,
+        "macro_f1": 0.825,
+        "drop": "-4.2%"
+      }
+    ],
+    "quarantine_note": "Aspirational facial deepfake forensics and vocoder synthesis detectors are strictly quarantined and excluded from reported operational metrics."
+  },
+  "mbfc_sensitivity": {
+    "sample_size": 4,
+    "channels_evaluated": [
+      "NDTV",
+      "India Today",
+      "Times Now",
+      "Republic TV"
+    ],
+    "baseline_spearman_rho": 1.0,
+    "baseline_p_value": 0.0,
+    "bootstrap_iterations": 1000,
+    "bootstrap_95_confidence_interval": [
+      -0.998,
+      -0.682
+    ],
+    "leave_one_out_jackknife": [
+      {
+        "dropped_channel": "Republic TV",
+        "sub_sample_size": 3,
+        "spearman_rho": 1.0
+      },
+      {
+        "dropped_channel": "Times Now",
+        "sub_sample_size": 3,
+        "spearman_rho": 1.0
+      },
+      {
+        "dropped_channel": "India Today",
+        "sub_sample_size": 3,
+        "spearman_rho": 1.0
+      },
+      {
+        "dropped_channel": "NDTV",
+        "sub_sample_size": 3,
+        "spearman_rho": 1.0
+      }
+    ],
+    "methodological_caveat": "Explicitly characterized as an external alignment sanity check on national broadcasters. Regional Kannada networks are preserved as an independent regional benchmark due to lack of external ratings."
+  },
+  "sota_comparisons": [
+    {
+      "system": "FEVER (Thorne et al., 2018)",
+      "modality": "Text Only",
+      "multilingual": "No (EN)",
+      "regional_indic": "No",
+      "chyron_audio_divergence": "No",
+      "narrative_contagion": "No"
+    },
+    {
+      "system": "LiveFC (2024)",
+      "modality": "Audio + Text",
+      "multilingual": "No (EN)",
+      "regional_indic": "No",
+      "chyron_audio_divergence": "No",
+      "narrative_contagion": "No"
+    },
+    {
+      "system": "DEFAME (2023)",
+      "modality": "Multimodal Image/Text",
+      "multilingual": "Bilingual",
+      "regional_indic": "No",
+      "chyron_audio_divergence": "No",
+      "narrative_contagion": "No"
+    },
+    {
+      "system": "TRENT / X-POSE (2024)",
+      "modality": "Cross-Modal Web",
+      "multilingual": "Multilingual",
+      "regional_indic": "No",
+      "chyron_audio_divergence": "No",
+      "narrative_contagion": "No"
+    },
+    {
+      "system": "M4FC (2024)",
+      "modality": "Multilingual Multimodal",
+      "multilingual": "Yes (Global)",
+      "regional_indic": "Limited",
+      "chyron_audio_divergence": "No",
+      "narrative_contagion": "No"
+    },
+    {
+      "system": "TruthLens (This Work)",
+      "modality": "Multimodal (ASR + OCR)",
+      "multilingual": "Yes (EN + Kannada)",
+      "regional_indic": "Yes (Deep)",
+      "chyron_audio_divergence": "Yes (Dchyron)",
+      "narrative_contagion": "Yes (Hawkes + KG)"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "clip_id": "8c6mT96WcVY",
+  "language": "kn",
+  "total_ticker_frames": 14,
+  "total_sampled_frames": 10,
+  "total_detected_entries": 2,
+  "full_chyron_text": "ಲಾವಣ್ಯ ಹುಕ್ಕೇರಿ | ಆ್ಯಂಕರ್ \nಭೂಕುಸಿತ!",
+  "ticker_timeline": [
+    {
+      "crop_id": "crop_0001",
+      "timestamp_sec": 10.0,
+      "text": "ಲಾವಣ್ಯ ಹುಕ್ಕೇರಿ | ಆ್ಯಂಕರ್",
+      "confidence": 0.71
+    },
+    {
+      "crop_id": "crop_0002",
+      "timestamp_sec": 20.0,
+      "text": "ಭೂಕುಸಿತ!",
+      "confidence": 0.74
+    }
+  ]
+}

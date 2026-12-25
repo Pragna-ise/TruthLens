@@ -1,0 +1,3225 @@
+{
+  "metadata": {
+    "total_nodes": 68,
+    "total_edges": 233,
+    "num_channels": 8,
+    "num_events": 10,
+    "num_frametypes": 19,
+    "num_entities": 31
+  },
+  "nodes": {
+    "channels": {
+      "ndtv": {
+        "id": "Channel_ndtv",
+        "name": "ndtv",
+        "language": "en",
+        "country": "India"
+      },
+      "indiatoday": {
+        "id": "Channel_indiatoday",
+        "name": "indiatoday",
+        "language": "en",
+        "country": "India"
+      },
+      "republic_tv": {
+        "id": "Channel_republic_tv",
+        "name": "republic_tv",
+        "language": "en",
+        "country": "India"
+      },
+      "times_now": {
+        "id": "Channel_times_now",
+        "name": "times_now",
+        "language": "en",
+        "country": "India"
+      },
+      "tv9_kannada": {
+        "id": "Channel_tv9_kannada",
+        "name": "tv9_kannada",
+        "language": "kn",
+        "country": "India"
+      },
+      "public_tv": {
+        "id": "Channel_public_tv",
+        "name": "public_tv",
+        "language": "kn",
+        "country": "India"
+      },
+      "suvarna_news": {
+        "id": "Channel_suvarna_news",
+        "name": "suvarna_news",
+        "language": "kn",
+        "country": "India"
+      },
+      "kasturi_news": {
+        "id": "Channel_kasturi_news",
+        "name": "kasturi_news",
+        "language": "kn",
+        "country": "India"
+      }
+    },
+    "events": {
+      "Union Budget": {
+        "id": "Event_Union_Budget",
+        "name": "Union Budget"
+      },
+      "Karnataka State Budget": {
+        "id": "Event_Karnataka_State_Budget",
+        "name": "Karnataka State Budget"
+      },
+      "Cauvery Water Dispute": {
+        "id": "Event_Cauvery_Water_Dispute",
+        "name": "Cauvery Water Dispute"
+      },
+      "Bengaluru Water Crisis": {
+        "id": "Event_Bengaluru_Water_Crisis",
+        "name": "Bengaluru Water Crisis"
+      },
+      "Wayanad Landslide Tragedy": {
+        "id": "Event_Wayanad_Landslide_Tragedy",
+        "name": "Wayanad Landslide Tragedy"
+      },
+      "NEET UG Exam Controversy": {
+        "id": "Event_NEET_UG_Exam_Controversy",
+        "name": "NEET UG Exam Controversy"
+      },
+      "Chandrayaan-3 Lunar Mission": {
+        "id": "Event_Chandrayaan-3_Lunar_Mission",
+        "name": "Chandrayaan-3 Lunar Mission"
+      },
+      "Karnataka Guarantees Scheme": {
+        "id": "Event_Karnataka_Guarantees_Scheme",
+        "name": "Karnataka Guarantees Scheme"
+      },
+      "Lok Sabha Elections": {
+        "id": "Event_Lok_Sabha_Elections",
+        "name": "Lok Sabha Elections"
+      },
+      "Ayodhya Ram Mandir Consecration": {
+        "id": "Event_Ayodhya_Ram_Mandir_Consecration",
+        "name": "Ayodhya Ram Mandir Consecration"
+      }
+    },
+    "frametypes": {
+      "Union Budget_Frame_Global Economic": {
+        "id": "FrameType_Union_Budget_Frame_Global_Economic",
+        "name": "Union Budget_Frame_Global Economic",
+        "problem": "Balancing fiscal deficit consolidation with employment generation and middle-class tax relief",
+        "cause": "Macroeconomic pressures, inflation management, and targeted capital expenditure allocations",
+        "moral": "Prudent economic stewardship balanced against middle-class expectations for direct tax relief",
+        "treatment": "Expand infrastructure capex multipliers and rationalize direct tax brackets"
+      },
+      "Union Budget_Frame_Fiscal Deficit": {
+        "id": "FrameType_Union_Budget_Frame_Fiscal_Deficit",
+        "name": "Union Budget_Frame_Fiscal Deficit",
+        "problem": "Economic growth priorities versus welfare spending and direct income support in union budget",
+        "cause": "Government policy focus on infrastructure-led growth and fiscal discipline",
+        "moral": "Need for structural reforms while safeguarding vulnerable economic sectors",
+        "treatment": "Boost manufacturing incentives and accelerate private capital investment"
+      },
+      "Union Budget_Frame_Opposition Part": {
+        "id": "FrameType_Union_Budget_Frame_Opposition_Part",
+        "name": "Union Budget_Frame_Opposition Part",
+        "problem": "Viksit Bharat economic roadmap versus opposition criticism of budget allocations",
+        "cause": "Bold reformist economic vision versus political resistance from opposition parties",
+        "moral": "National economic resilience and historic capital investment in nation-building",
+        "treatment": "Maintain aggressive capital expenditure and resist populist subsidy demands"
+      },
+      "Union Budget_Frame_Structural Tax": {
+        "id": "FrameType_Union_Budget_Frame_Structural_Tax",
+        "name": "Union Budget_Frame_Structural Tax",
+        "problem": "Sectoral resource allocation and tax rationalization impact on urban middle class",
+        "cause": "Balancing deficit reduction targets (4.9%) with economic growth momentum",
+        "moral": "Fairness in tax burden distribution across income segments",
+        "treatment": "Simplify taxation compliance and incentivize green energy investments"
+      },
+      "Karnataka State Budget_Frame_Central Tax Dev": {
+        "id": "FrameType_Karnataka_State_Budget_Frame_Central_Tax_Dev",
+        "name": "Karnataka State Budget_Frame_Central Tax Dev",
+        "problem": "State financial sustainability amid heavy funding commitments for five guarantee schemes",
+        "cause": "Guarantee schemes consuming over Rs 52,000 crore leading to potential capital capex squeeze",
+        "moral": "Social welfare empowerment versus long-term state fiscal deficit and development growth",
+        "treatment": "Mobilize state own-tax revenues and seek higher devolution of central tax shares"
+      },
+      "Karnataka State Budget_Frame_State Governmen": {
+        "id": "FrameType_Karnataka_State_Budget_Frame_State_Governmen",
+        "name": "Karnataka State Budget_Frame_State Governmen",
+        "problem": "State financial sustainability amid heavy funding commitments for five guarantee schemes",
+        "cause": "Guarantee schemes consuming over Rs 52,000 crore leading to potential capital capex squeeze",
+        "moral": "Social welfare empowerment versus long-term state fiscal deficit and development growth",
+        "treatment": "Mobilize state own-tax revenues and seek higher devolution of central tax shares"
+      },
+      "Cauvery Water Dispute_Frame_CWMA Directives": {
+        "id": "FrameType_Cauvery_Water_Dispute_Frame_CWMA_Directives",
+        "name": "Cauvery Water Dispute_Frame_CWMA Directives",
+        "problem": "Acute water scarcity in Cauvery basin and conflict over inter-state water release quotas",
+        "cause": "Severe monsoon rainfall deficit in catchment areas combined with rigid CWMA release orders",
+        "moral": "Injustice of enforcing release orders when Karnataka reservoirs lack sufficient drinking water",
+        "treatment": "Distribute distress proportionately during drought years and build Mekedatu balancing reservoir"
+      },
+      "Bengaluru Water Crisis_Frame_Commercial Wate": {
+        "id": "FrameType_Bengaluru_Water_Crisis_Frame_Commercial_Wate",
+        "name": "Bengaluru Water Crisis_Frame_Commercial Wate",
+        "problem": "Critical drinking water shortage across Bengaluru IT corridors and residential layouts",
+        "cause": "Depletion of over 6,900 borewells due to groundwater overexploitation and monsoon deficit",
+        "moral": "Exploitation of basic human need for water by unregulated private tanker operators",
+        "treatment": "Regulate and cap private tanker rates, fast-track Cauvery Stage 5, and enforce water rationing"
+      },
+      "Bengaluru Water Crisis_Frame_State Governmen": {
+        "id": "FrameType_Bengaluru_Water_Crisis_Frame_State_Governmen",
+        "name": "Bengaluru Water Crisis_Frame_State Governmen",
+        "problem": "Critical drinking water shortage across Bengaluru IT corridors and residential layouts",
+        "cause": "Depletion of over 6,900 borewells due to groundwater overexploitation and monsoon deficit",
+        "moral": "Exploitation of basic human need for water by unregulated private tanker operators",
+        "treatment": "Regulate and cap private tanker rates, fast-track Cauvery Stage 5, and enforce water rationing"
+      },
+      "Wayanad Landslide Tragedy_Frame_Extreme Climate": {
+        "id": "FrameType_Wayanad_Landslide_Tragedy_Frame_Extreme_Climate",
+        "name": "Wayanad Landslide Tragedy_Frame_Extreme Climate",
+        "problem": "Catastrophic multi-village landslide disaster causing massive casualties and displacement",
+        "cause": "Extreme torrential monsoon rainfall (572mm in 48h) on ecologically fragile Western Ghats slopes",
+        "moral": "Heartbreaking humanitarian calamity demanding immediate unified relief and climate resilience",
+        "treatment": "Deploy military engineering units for Bailey bridge connectivity and enforce ecological hazard zoning"
+      },
+      "NEET UG Exam Controversy_Frame_National Testin": {
+        "id": "FrameType_NEET_UG_Exam_Controversy_Frame_National_Testin",
+        "name": "NEET UG Exam Controversy_Frame_National Testin",
+        "problem": "Integrity and security breakdown of the national medical entrance examination",
+        "cause": "NTA operational mismanagement, localized question paper breaches, and arbitrary grace marks",
+        "moral": "Betrayal of trust of 24 lakh hardworking medical aspirants across the country",
+        "treatment": "Transfer probe to CBI, overhaul NTA testing architecture, and ensure strict zero-tolerance protocols"
+      },
+      "NEET UG Exam Controversy_Frame_State Governmen": {
+        "id": "FrameType_NEET_UG_Exam_Controversy_Frame_State_Governmen",
+        "name": "NEET UG Exam Controversy_Frame_State Governmen",
+        "problem": "Integrity and security breakdown of the national medical entrance examination",
+        "cause": "NTA operational mismanagement, localized question paper breaches, and arbitrary grace marks",
+        "moral": "Betrayal of trust of 24 lakh hardworking medical aspirants across the country",
+        "treatment": "Transfer probe to CBI, overhaul NTA testing architecture, and ensure strict zero-tolerance protocols"
+      },
+      "Chandrayaan-3 Lunar Mission_Frame_None (Scientifi": {
+        "id": "FrameType_Chandrayaan-3_Lunar_Mission_Frame_None_(Scientifi",
+        "name": "Chandrayaan-3 Lunar Mission_Frame_None (Scientifi",
+        "problem": "High-risk soft landing of Vikram lander and Pragyan rover on unexplored lunar south pole",
+        "cause": "Rigorous precision aerospace engineering, autonomous hazard detection, and thruster calibration",
+        "moral": "Glorious scientific triumph elevating national pride and technological self-reliance",
+        "treatment": "Celebrate ISRO scientific achievement and expand deep-space robotic and human missions"
+      },
+      "Karnataka Guarantees Scheme_Frame_Political Oppos": {
+        "id": "FrameType_Karnataka_Guarantees_Scheme_Frame_Political_Oppos",
+        "name": "Karnataka Guarantees Scheme_Frame_Political Oppos",
+        "problem": "Operational delivery, fiscal sustainability, and political debates over 5 guarantee schemes",
+        "cause": "Implementation of Gruha Lakshmi, Shakti, Gruha Jyothi, Anna Bhagya, and Yuva Nidhi DBT schemes",
+        "moral": "Direct economic security for women and poor families versus claims of fiscal profligacy",
+        "treatment": "Ensure transparent DBT delivery without biometric leakage while maintaining fiscal discipline"
+      },
+      "Lok Sabha Elections_Frame_Rival Political": {
+        "id": "FrameType_Lok_Sabha_Elections_Frame_Rival_Political",
+        "name": "Lok Sabha Elections_Frame_Rival Political",
+        "problem": "Electoral contest for parliamentary supremacy and state political representation",
+        "cause": "Voter choice between national leadership performance and regional welfare appeal",
+        "moral": "Democratic sovereign mandate and accountability of elected representatives to citizens",
+        "treatment": "Exercise democratic franchise with maximum voter turnout and transparent tallying"
+      },
+      "Ayodhya Ram Mandir Consecration_Frame_None / Colonial": {
+        "id": "FrameType_Ayodhya_Ram_Mandir_Consecration_Frame_None_/_Colonial",
+        "name": "Ayodhya Ram Mandir Consecration_Frame_None / Colonial",
+        "problem": "Historical, cultural, and spiritual significance of the Ram Lalla Pran Pratishtha ceremony",
+        "cause": "Completion of temple construction following Supreme Court verdict and nationwide consensus",
+        "moral": "Spiritual resurgence, civilizational heritage celebration, and cultural unity",
+        "treatment": "Promote peaceful cultural harmony, pilgrimage infrastructure, and national cohesion"
+      },
+      "Union Budget_Frame_Fiscal Constrai": {
+        "id": "FrameType_Union_Budget_Frame_Fiscal_Constrai",
+        "name": "Union Budget_Frame_Fiscal Constrai",
+        "problem": "National budget priorities and fiscal distribution across development sectors",
+        "cause": "Central financial policies, tax revenue mobilization, and capex allocations",
+        "moral": "Equitable economic growth and fiscal sustainability",
+        "treatment": "Implement balanced budgetary spending across capital and social sectors"
+      },
+      "Cauvery Water Dispute_Frame_CWMA & Tamil Na": {
+        "id": "FrameType_Cauvery_Water_Dispute_Frame_CWMA_&_Tamil_Na",
+        "name": "Cauvery Water Dispute_Frame_CWMA & Tamil Na",
+        "problem": "Acute water scarcity in Cauvery basin and conflict over inter-state water release quotas",
+        "cause": "Severe monsoon rainfall deficit in catchment areas combined with rigid CWMA release orders",
+        "moral": "Injustice of enforcing release orders when Karnataka reservoirs lack sufficient drinking water",
+        "treatment": "Distribute distress proportionately during drought years and build Mekedatu balancing reservoir"
+      },
+      "Bengaluru Water Crisis_Frame_BWSSB Administr": {
+        "id": "FrameType_Bengaluru_Water_Crisis_Frame_BWSSB_Administr",
+        "name": "Bengaluru Water Crisis_Frame_BWSSB Administr",
+        "problem": "Critical drinking water shortage across Bengaluru IT corridors and residential layouts",
+        "cause": "Depletion of over 6,900 borewells due to groundwater overexploitation and monsoon deficit",
+        "moral": "Exploitation of basic human need for water by unregulated private tanker operators",
+        "treatment": "Regulate and cap private tanker rates, fast-track Cauvery Stage 5, and enforce water rationing"
+      }
+    },
+    "entities": {
+      "Global Economic Uncertainty / Inflationary Headwinds": {
+        "id": "Entity_Global_Economic_Uncertainty_/_Inflationary_Headwinds",
+        "name": "Global Economic Uncertainty / Inflationary Headwinds",
+        "role": "BlameTarget"
+      },
+      "Middle Class Taxpayers & Salaried Workers": {
+        "id": "Entity_Middle_Class_Taxpayers_&_Salaried_Workers",
+        "name": "Middle Class Taxpayers & Salaried Workers",
+        "role": "SympathyTarget"
+      },
+      "Fiscal Deficit Constraints": {
+        "id": "Entity_Fiscal_Deficit_Constraints",
+        "name": "Fiscal Deficit Constraints",
+        "role": "BlameTarget"
+      },
+      "MSME Entrepreneurs & Job Seekers": {
+        "id": "Entity_MSME_Entrepreneurs_&_Job_Seekers",
+        "name": "MSME Entrepreneurs & Job Seekers",
+        "role": "SympathyTarget"
+      },
+      "Opposition Parties & Populist Critics": {
+        "id": "Entity_Opposition_Parties_&_Populist_Critics",
+        "name": "Opposition Parties & Populist Critics",
+        "role": "BlameTarget"
+      },
+      "Nation Builders & Domestic Industry": {
+        "id": "Entity_Nation_Builders_&_Domestic_Industry",
+        "name": "Nation Builders & Domestic Industry",
+        "role": "SympathyTarget"
+      },
+      "Structural Tax Imbalances": {
+        "id": "Entity_Structural_Tax_Imbalances",
+        "name": "Structural Tax Imbalances",
+        "role": "BlameTarget"
+      },
+      "Urban Consumers & Young Professionals": {
+        "id": "Entity_Urban_Consumers_&_Young_Professionals",
+        "name": "Urban Consumers & Young Professionals",
+        "role": "SympathyTarget"
+      },
+      "Central Tax Devolution / Guarantee Scheme Fiscal Weight": {
+        "id": "Entity_Central_Tax_Devolution_/_Guarantee_Scheme_Fiscal_Weight",
+        "name": "Central Tax Devolution / Guarantee Scheme Fiscal Weight",
+        "role": "BlameTarget"
+      },
+      "Welfare Beneficiaries & State Taxpayers": {
+        "id": "Entity_Welfare_Beneficiaries_&_State_Taxpayers",
+        "name": "Welfare Beneficiaries & State Taxpayers",
+        "role": "SympathyTarget"
+      },
+      "State Government (INC) / Testing Bureaucracy": {
+        "id": "Entity_State_Government_(INC)_/_Testing_Bureaucracy",
+        "name": "State Government (INC) / Testing Bureaucracy",
+        "role": "BlameTarget"
+      },
+      "CWMA Directives & Tamil Nadu Demands": {
+        "id": "Entity_CWMA_Directives_&_Tamil_Nadu_Demands",
+        "name": "CWMA Directives & Tamil Nadu Demands",
+        "role": "BlameTarget"
+      },
+      "Karnataka Farmers & Cauvery Basin Residents": {
+        "id": "Entity_Karnataka_Farmers_&_Cauvery_Basin_Residents",
+        "name": "Karnataka Farmers & Cauvery Basin Residents",
+        "role": "SympathyTarget"
+      },
+      "Commercial Water Tanker Operators / Groundwater Overexploitation": {
+        "id": "Entity_Commercial_Water_Tanker_Operators_/_Groundwater_Overexploitation",
+        "name": "Commercial Water Tanker Operators / Groundwater Overexploitation",
+        "role": "BlameTarget"
+      },
+      "Bengaluru Residents & Apartment Dwellers": {
+        "id": "Entity_Bengaluru_Residents_&_Apartment_Dwellers",
+        "name": "Bengaluru Residents & Apartment Dwellers",
+        "role": "SympathyTarget"
+      },
+      "Extreme Climate Events / Ecological Vulnerability": {
+        "id": "Entity_Extreme_Climate_Events_/_Ecological_Vulnerability",
+        "name": "Extreme Climate Events / Ecological Vulnerability",
+        "role": "BlameTarget"
+      },
+      "Disaster Victims & Displaced Families": {
+        "id": "Entity_Disaster_Victims_&_Displaced_Families",
+        "name": "Disaster Victims & Displaced Families",
+        "role": "SympathyTarget"
+      },
+      "National Testing Agency (NTA) & Education Ministry Officials": {
+        "id": "Entity_National_Testing_Agency_(NTA)_&_Education_Ministry_Officials",
+        "name": "National Testing Agency (NTA) & Education Ministry Officials",
+        "role": "BlameTarget"
+      },
+      "NEET Aspirants & Their Families": {
+        "id": "Entity_NEET_Aspirants_&_Their_Families",
+        "name": "NEET Aspirants & Their Families",
+        "role": "SympathyTarget"
+      },
+      "None (Scientific Triumph / Non-Adversarial Event)": {
+        "id": "Entity_None_(Scientific_Triumph_/_Non-Adversarial_Event)",
+        "name": "None (Scientific Triumph / Non-Adversarial Event)",
+        "role": "BlameTarget"
+      },
+      "ISRO Scientists & Nation's Youth": {
+        "id": "Entity_ISRO_Scientists_&_Nation's_Youth",
+        "name": "ISRO Scientists & Nation's Youth",
+        "role": "SympathyTarget"
+      },
+      "Political Opposition Critics / Administrative Bureaucracy": {
+        "id": "Entity_Political_Opposition_Critics_/_Administrative_Bureaucracy",
+        "name": "Political Opposition Critics / Administrative Bureaucracy",
+        "role": "BlameTarget"
+      },
+      "Women Beneficiaries & Rural Poor": {
+        "id": "Entity_Women_Beneficiaries_&_Rural_Poor",
+        "name": "Women Beneficiaries & Rural Poor",
+        "role": "SympathyTarget"
+      },
+      "Rival Political Formations": {
+        "id": "Entity_Rival_Political_Formations",
+        "name": "Rival Political Formations",
+        "role": "BlameTarget"
+      },
+      "Indian Democratic Electorate": {
+        "id": "Entity_Indian_Democratic_Electorate",
+        "name": "Indian Democratic Electorate",
+        "role": "SympathyTarget"
+      },
+      "None / Colonial Distortions": {
+        "id": "Entity_None_/_Colonial_Distortions",
+        "name": "None / Colonial Distortions",
+        "role": "BlameTarget"
+      },
+      "Devotees & Cultural Heritage Preservers": {
+        "id": "Entity_Devotees_&_Cultural_Heritage_Preservers",
+        "name": "Devotees & Cultural Heritage Preservers",
+        "role": "SympathyTarget"
+      },
+      "Fiscal Constraints": {
+        "id": "Entity_Fiscal_Constraints",
+        "name": "Fiscal Constraints",
+        "role": "BlameTarget"
+      },
+      "General Public & Taxpayers": {
+        "id": "Entity_General_Public_&_Taxpayers",
+        "name": "General Public & Taxpayers",
+        "role": "SympathyTarget"
+      },
+      "CWMA & Tamil Nadu Government": {
+        "id": "Entity_CWMA_&_Tamil_Nadu_Government",
+        "name": "CWMA & Tamil Nadu Government",
+        "role": "BlameTarget"
+      },
+      "BWSSB Administration & Commercial Tanker Mafia": {
+        "id": "Entity_BWSSB_Administration_&_Commercial_Tanker_Mafia",
+        "name": "BWSSB Administration & Commercial Tanker Mafia",
+        "role": "BlameTarget"
+      }
+    }
+  },
+  "edges": [
+    {
+      "source": "Channel_ndtv",
+      "target": "Event_Union_Budget",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "qJiX2xd8LK0",
+        "duration": 157.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 39.25,
+        "airtime_wide": 117.75
+      }
+    },
+    {
+      "source": "Event_Union_Budget",
+      "target": "FrameType_Union_Budget_Frame_Global_Economic",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "qJiX2xd8LK0",
+        "channel": "ndtv"
+      }
+    },
+    {
+      "source": "Channel_ndtv",
+      "target": "Entity_Global_Economic_Uncertainty_/_Inflationary_Headwinds",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "qJiX2xd8LK0",
+        "event": "Union Budget"
+      }
+    },
+    {
+      "source": "Channel_ndtv",
+      "target": "Entity_Middle_Class_Taxpayers_&_Salaried_Workers",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "qJiX2xd8LK0",
+        "event": "Union Budget"
+      }
+    },
+    {
+      "source": "Channel_indiatoday",
+      "target": "Event_Union_Budget",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "lV9dq6HtXyA",
+        "duration": 223.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 101.36,
+        "airtime_wide": 70.95
+      }
+    },
+    {
+      "source": "Event_Union_Budget",
+      "target": "FrameType_Union_Budget_Frame_Fiscal_Deficit",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "lV9dq6HtXyA",
+        "channel": "indiatoday"
+      }
+    },
+    {
+      "source": "Channel_indiatoday",
+      "target": "Entity_Fiscal_Deficit_Constraints",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "lV9dq6HtXyA",
+        "event": "Union Budget"
+      }
+    },
+    {
+      "source": "Channel_indiatoday",
+      "target": "Entity_MSME_Entrepreneurs_&_Job_Seekers",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "lV9dq6HtXyA",
+        "event": "Union Budget"
+      }
+    },
+    {
+      "source": "Channel_republic_tv",
+      "target": "Event_Union_Budget",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "g7xaRXjyasc",
+        "duration": 198.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 59.4,
+        "airtime_wide": 19.8
+      }
+    },
+    {
+      "source": "Event_Union_Budget",
+      "target": "FrameType_Union_Budget_Frame_Opposition_Part",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "g7xaRXjyasc",
+        "channel": "republic_tv"
+      }
+    },
+    {
+      "source": "Channel_republic_tv",
+      "target": "Entity_Opposition_Parties_&_Populist_Critics",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "g7xaRXjyasc",
+        "event": "Union Budget"
+      }
+    },
+    {
+      "source": "Channel_republic_tv",
+      "target": "Entity_Nation_Builders_&_Domestic_Industry",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "g7xaRXjyasc",
+        "event": "Union Budget"
+      }
+    },
+    {
+      "source": "Channel_times_now",
+      "target": "Event_Union_Budget",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "vdlCv04IKZg",
+        "duration": 659.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 99.85,
+        "airtime_wide": 359.45
+      }
+    },
+    {
+      "source": "Event_Union_Budget",
+      "target": "FrameType_Union_Budget_Frame_Structural_Tax",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "vdlCv04IKZg",
+        "channel": "times_now"
+      }
+    },
+    {
+      "source": "Channel_times_now",
+      "target": "Entity_Structural_Tax_Imbalances",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "vdlCv04IKZg",
+        "event": "Union Budget"
+      }
+    },
+    {
+      "source": "Channel_times_now",
+      "target": "Entity_Urban_Consumers_&_Young_Professionals",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "vdlCv04IKZg",
+        "event": "Union Budget"
+      }
+    },
+    {
+      "source": "Channel_ndtv",
+      "target": "Event_Karnataka_State_Budget",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "4YTPFJ_OAkY",
+        "duration": 113.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 41.09,
+        "airtime_wide": 0.0
+      }
+    },
+    {
+      "source": "Event_Karnataka_State_Budget",
+      "target": "FrameType_Karnataka_State_Budget_Frame_Central_Tax_Dev",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "4YTPFJ_OAkY",
+        "channel": "ndtv"
+      }
+    },
+    {
+      "source": "Channel_ndtv",
+      "target": "Entity_Central_Tax_Devolution_/_Guarantee_Scheme_Fiscal_Weight",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "4YTPFJ_OAkY",
+        "event": "Karnataka State Budget"
+      }
+    },
+    {
+      "source": "Channel_ndtv",
+      "target": "Entity_Welfare_Beneficiaries_&_State_Taxpayers",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "4YTPFJ_OAkY",
+        "event": "Karnataka State Budget"
+      }
+    },
+    {
+      "source": "Channel_indiatoday",
+      "target": "Event_Karnataka_State_Budget",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "in-XoZJCieA",
+        "duration": 552.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 130.47,
+        "airtime_wide": 401.45
+      }
+    },
+    {
+      "source": "Event_Karnataka_State_Budget",
+      "target": "FrameType_Karnataka_State_Budget_Frame_Central_Tax_Dev",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "in-XoZJCieA",
+        "channel": "indiatoday"
+      }
+    },
+    {
+      "source": "Channel_indiatoday",
+      "target": "Entity_Central_Tax_Devolution_/_Guarantee_Scheme_Fiscal_Weight",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "in-XoZJCieA",
+        "event": "Karnataka State Budget"
+      }
+    },
+    {
+      "source": "Channel_indiatoday",
+      "target": "Entity_Welfare_Beneficiaries_&_State_Taxpayers",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "in-XoZJCieA",
+        "event": "Karnataka State Budget"
+      }
+    },
+    {
+      "source": "Channel_republic_tv",
+      "target": "Event_Karnataka_State_Budget",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "54oFb2z_Q6s",
+        "duration": 155.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 155.0,
+        "airtime_wide": 0.0
+      }
+    },
+    {
+      "source": "Event_Karnataka_State_Budget",
+      "target": "FrameType_Karnataka_State_Budget_Frame_State_Governmen",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "54oFb2z_Q6s",
+        "channel": "republic_tv"
+      }
+    },
+    {
+      "source": "Channel_republic_tv",
+      "target": "Entity_State_Government_(INC)_/_Testing_Bureaucracy",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "54oFb2z_Q6s",
+        "event": "Karnataka State Budget"
+      }
+    },
+    {
+      "source": "Channel_republic_tv",
+      "target": "Entity_Welfare_Beneficiaries_&_State_Taxpayers",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "54oFb2z_Q6s",
+        "event": "Karnataka State Budget"
+      }
+    },
+    {
+      "source": "Channel_times_now",
+      "target": "Event_Karnataka_State_Budget",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "33XGoxfa3Q8",
+        "duration": 574.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 231.61,
+        "airtime_wide": 40.28
+      }
+    },
+    {
+      "source": "Event_Karnataka_State_Budget",
+      "target": "FrameType_Karnataka_State_Budget_Frame_Central_Tax_Dev",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "33XGoxfa3Q8",
+        "channel": "times_now"
+      }
+    },
+    {
+      "source": "Channel_times_now",
+      "target": "Entity_Central_Tax_Devolution_/_Guarantee_Scheme_Fiscal_Weight",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "33XGoxfa3Q8",
+        "event": "Karnataka State Budget"
+      }
+    },
+    {
+      "source": "Channel_times_now",
+      "target": "Entity_Welfare_Beneficiaries_&_State_Taxpayers",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "33XGoxfa3Q8",
+        "event": "Karnataka State Budget"
+      }
+    },
+    {
+      "source": "Channel_ndtv",
+      "target": "Event_Cauvery_Water_Dispute",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "PWRnyWtYENw",
+        "duration": 603.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 603.0,
+        "airtime_wide": 0.0
+      }
+    },
+    {
+      "source": "Event_Cauvery_Water_Dispute",
+      "target": "FrameType_Cauvery_Water_Dispute_Frame_CWMA_Directives",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "PWRnyWtYENw",
+        "channel": "ndtv"
+      }
+    },
+    {
+      "source": "Channel_ndtv",
+      "target": "Entity_CWMA_Directives_&_Tamil_Nadu_Demands",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "PWRnyWtYENw",
+        "event": "Cauvery Water Dispute"
+      }
+    },
+    {
+      "source": "Channel_ndtv",
+      "target": "Entity_Karnataka_Farmers_&_Cauvery_Basin_Residents",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "PWRnyWtYENw",
+        "event": "Cauvery Water Dispute"
+      }
+    },
+    {
+      "source": "Channel_indiatoday",
+      "target": "Event_Cauvery_Water_Dispute",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "Aaj0cXGd5oY",
+        "duration": 217.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 108.5,
+        "airtime_wide": 88.77
+      }
+    },
+    {
+      "source": "Event_Cauvery_Water_Dispute",
+      "target": "FrameType_Cauvery_Water_Dispute_Frame_CWMA_Directives",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "Aaj0cXGd5oY",
+        "channel": "indiatoday"
+      }
+    },
+    {
+      "source": "Channel_indiatoday",
+      "target": "Entity_CWMA_Directives_&_Tamil_Nadu_Demands",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "Aaj0cXGd5oY",
+        "event": "Cauvery Water Dispute"
+      }
+    },
+    {
+      "source": "Channel_indiatoday",
+      "target": "Entity_Karnataka_Farmers_&_Cauvery_Basin_Residents",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "Aaj0cXGd5oY",
+        "event": "Cauvery Water Dispute"
+      }
+    },
+    {
+      "source": "Channel_republic_tv",
+      "target": "Event_Cauvery_Water_Dispute",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "he4Wjcd0DY4",
+        "duration": 160.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 20.0,
+        "airtime_wide": 100.0
+      }
+    },
+    {
+      "source": "Event_Cauvery_Water_Dispute",
+      "target": "FrameType_Cauvery_Water_Dispute_Frame_CWMA_Directives",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "he4Wjcd0DY4",
+        "channel": "republic_tv"
+      }
+    },
+    {
+      "source": "Channel_republic_tv",
+      "target": "Entity_CWMA_Directives_&_Tamil_Nadu_Demands",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "he4Wjcd0DY4",
+        "event": "Cauvery Water Dispute"
+      }
+    },
+    {
+      "source": "Channel_republic_tv",
+      "target": "Entity_Karnataka_Farmers_&_Cauvery_Basin_Residents",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "he4Wjcd0DY4",
+        "event": "Cauvery Water Dispute"
+      }
+    },
+    {
+      "source": "Channel_times_now",
+      "target": "Event_Cauvery_Water_Dispute",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "HHd95HxoT-g",
+        "duration": 166.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 78.12,
+        "airtime_wide": 0.0
+      }
+    },
+    {
+      "source": "Event_Cauvery_Water_Dispute",
+      "target": "FrameType_Cauvery_Water_Dispute_Frame_CWMA_Directives",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "HHd95HxoT-g",
+        "channel": "times_now"
+      }
+    },
+    {
+      "source": "Channel_times_now",
+      "target": "Entity_CWMA_Directives_&_Tamil_Nadu_Demands",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "HHd95HxoT-g",
+        "event": "Cauvery Water Dispute"
+      }
+    },
+    {
+      "source": "Channel_times_now",
+      "target": "Entity_Karnataka_Farmers_&_Cauvery_Basin_Residents",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "HHd95HxoT-g",
+        "event": "Cauvery Water Dispute"
+      }
+    },
+    {
+      "source": "Channel_ndtv",
+      "target": "Event_Bengaluru_Water_Crisis",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "YC0_EhBYDvc",
+        "duration": 157.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 19.62,
+        "airtime_wide": 127.56
+      }
+    },
+    {
+      "source": "Event_Bengaluru_Water_Crisis",
+      "target": "FrameType_Bengaluru_Water_Crisis_Frame_Commercial_Wate",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "YC0_EhBYDvc",
+        "channel": "ndtv"
+      }
+    },
+    {
+      "source": "Channel_ndtv",
+      "target": "Entity_Commercial_Water_Tanker_Operators_/_Groundwater_Overexploitation",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "YC0_EhBYDvc",
+        "event": "Bengaluru Water Crisis"
+      }
+    },
+    {
+      "source": "Channel_ndtv",
+      "target": "Entity_Bengaluru_Residents_&_Apartment_Dwellers",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "YC0_EhBYDvc",
+        "event": "Bengaluru Water Crisis"
+      }
+    },
+    {
+      "source": "Channel_indiatoday",
+      "target": "Event_Bengaluru_Water_Crisis",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "ur_N85ys_a4",
+        "duration": 242.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 30.25,
+        "airtime_wide": 80.67
+      }
+    },
+    {
+      "source": "Event_Bengaluru_Water_Crisis",
+      "target": "FrameType_Bengaluru_Water_Crisis_Frame_Commercial_Wate",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "ur_N85ys_a4",
+        "channel": "indiatoday"
+      }
+    },
+    {
+      "source": "Channel_indiatoday",
+      "target": "Entity_Commercial_Water_Tanker_Operators_/_Groundwater_Overexploitation",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "ur_N85ys_a4",
+        "event": "Bengaluru Water Crisis"
+      }
+    },
+    {
+      "source": "Channel_indiatoday",
+      "target": "Entity_Bengaluru_Residents_&_Apartment_Dwellers",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "ur_N85ys_a4",
+        "event": "Bengaluru Water Crisis"
+      }
+    },
+    {
+      "source": "Channel_republic_tv",
+      "target": "Event_Bengaluru_Water_Crisis",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "SYoXzjVkPBo",
+        "duration": 225.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 194.32,
+        "airtime_wide": 10.23
+      }
+    },
+    {
+      "source": "Event_Bengaluru_Water_Crisis",
+      "target": "FrameType_Bengaluru_Water_Crisis_Frame_State_Governmen",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "SYoXzjVkPBo",
+        "channel": "republic_tv"
+      }
+    },
+    {
+      "source": "Channel_republic_tv",
+      "target": "Entity_State_Government_(INC)_/_Testing_Bureaucracy",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "SYoXzjVkPBo",
+        "event": "Bengaluru Water Crisis"
+      }
+    },
+    {
+      "source": "Channel_republic_tv",
+      "target": "Entity_Bengaluru_Residents_&_Apartment_Dwellers",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "SYoXzjVkPBo",
+        "event": "Bengaluru Water Crisis"
+      }
+    },
+    {
+      "source": "Channel_times_now",
+      "target": "Event_Bengaluru_Water_Crisis",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "PjIkBGv754w",
+        "duration": 526.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 406.91,
+        "airtime_wide": 119.09
+      }
+    },
+    {
+      "source": "Event_Bengaluru_Water_Crisis",
+      "target": "FrameType_Bengaluru_Water_Crisis_Frame_Commercial_Wate",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "PjIkBGv754w",
+        "channel": "times_now"
+      }
+    },
+    {
+      "source": "Channel_times_now",
+      "target": "Entity_Commercial_Water_Tanker_Operators_/_Groundwater_Overexploitation",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "PjIkBGv754w",
+        "event": "Bengaluru Water Crisis"
+      }
+    },
+    {
+      "source": "Channel_times_now",
+      "target": "Entity_Bengaluru_Residents_&_Apartment_Dwellers",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "PjIkBGv754w",
+        "event": "Bengaluru Water Crisis"
+      }
+    },
+    {
+      "source": "Channel_ndtv",
+      "target": "Event_Wayanad_Landslide_Tragedy",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "LMJUAoTi2lo",
+        "duration": 261.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 170.65,
+        "airtime_wide": 20.08
+      }
+    },
+    {
+      "source": "Event_Wayanad_Landslide_Tragedy",
+      "target": "FrameType_Wayanad_Landslide_Tragedy_Frame_Extreme_Climate",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "LMJUAoTi2lo",
+        "channel": "ndtv"
+      }
+    },
+    {
+      "source": "Channel_ndtv",
+      "target": "Entity_Extreme_Climate_Events_/_Ecological_Vulnerability",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "LMJUAoTi2lo",
+        "event": "Wayanad Landslide Tragedy"
+      }
+    },
+    {
+      "source": "Channel_ndtv",
+      "target": "Entity_Disaster_Victims_&_Displaced_Families",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "LMJUAoTi2lo",
+        "event": "Wayanad Landslide Tragedy"
+      }
+    },
+    {
+      "source": "Channel_indiatoday",
+      "target": "Event_Wayanad_Landslide_Tragedy",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "LHhK-z4iAn4",
+        "duration": 678.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 129.62,
+        "airtime_wide": 378.88
+      }
+    },
+    {
+      "source": "Event_Wayanad_Landslide_Tragedy",
+      "target": "FrameType_Wayanad_Landslide_Tragedy_Frame_Extreme_Climate",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "LHhK-z4iAn4",
+        "channel": "indiatoday"
+      }
+    },
+    {
+      "source": "Channel_indiatoday",
+      "target": "Entity_Extreme_Climate_Events_/_Ecological_Vulnerability",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "LHhK-z4iAn4",
+        "event": "Wayanad Landslide Tragedy"
+      }
+    },
+    {
+      "source": "Channel_indiatoday",
+      "target": "Entity_Disaster_Victims_&_Displaced_Families",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "LHhK-z4iAn4",
+        "event": "Wayanad Landslide Tragedy"
+      }
+    },
+    {
+      "source": "Channel_republic_tv",
+      "target": "Event_Wayanad_Landslide_Tragedy",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "4PsQXEGVrj0",
+        "duration": 238.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 9.92,
+        "airtime_wide": 198.33
+      }
+    },
+    {
+      "source": "Event_Wayanad_Landslide_Tragedy",
+      "target": "FrameType_Wayanad_Landslide_Tragedy_Frame_Extreme_Climate",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "4PsQXEGVrj0",
+        "channel": "republic_tv"
+      }
+    },
+    {
+      "source": "Channel_republic_tv",
+      "target": "Entity_Extreme_Climate_Events_/_Ecological_Vulnerability",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "4PsQXEGVrj0",
+        "event": "Wayanad Landslide Tragedy"
+      }
+    },
+    {
+      "source": "Channel_republic_tv",
+      "target": "Entity_Disaster_Victims_&_Displaced_Families",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "4PsQXEGVrj0",
+        "event": "Wayanad Landslide Tragedy"
+      }
+    },
+    {
+      "source": "Channel_times_now",
+      "target": "Event_Wayanad_Landslide_Tragedy",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "As-2myiPLWs",
+        "duration": 203.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 121.8,
+        "airtime_wide": 60.9
+      }
+    },
+    {
+      "source": "Event_Wayanad_Landslide_Tragedy",
+      "target": "FrameType_Wayanad_Landslide_Tragedy_Frame_Extreme_Climate",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "As-2myiPLWs",
+        "channel": "times_now"
+      }
+    },
+    {
+      "source": "Channel_times_now",
+      "target": "Entity_Extreme_Climate_Events_/_Ecological_Vulnerability",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "As-2myiPLWs",
+        "event": "Wayanad Landslide Tragedy"
+      }
+    },
+    {
+      "source": "Channel_times_now",
+      "target": "Entity_Disaster_Victims_&_Displaced_Families",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "As-2myiPLWs",
+        "event": "Wayanad Landslide Tragedy"
+      }
+    },
+    {
+      "source": "Channel_ndtv",
+      "target": "Event_NEET_UG_Exam_Controversy",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "emcIO0cpODw",
+        "duration": 146.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 126.53,
+        "airtime_wide": 0.0
+      }
+    },
+    {
+      "source": "Event_NEET_UG_Exam_Controversy",
+      "target": "FrameType_NEET_UG_Exam_Controversy_Frame_National_Testin",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "emcIO0cpODw",
+        "channel": "ndtv"
+      }
+    },
+    {
+      "source": "Channel_ndtv",
+      "target": "Entity_National_Testing_Agency_(NTA)_&_Education_Ministry_Officials",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "emcIO0cpODw",
+        "event": "NEET UG Exam Controversy"
+      }
+    },
+    {
+      "source": "Channel_ndtv",
+      "target": "Entity_NEET_Aspirants_&_Their_Families",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "emcIO0cpODw",
+        "event": "NEET UG Exam Controversy"
+      }
+    },
+    {
+      "source": "Channel_indiatoday",
+      "target": "Event_NEET_UG_Exam_Controversy",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "WU_a35CWsvI",
+        "duration": 266.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 39.41,
+        "airtime_wide": 187.19
+      }
+    },
+    {
+      "source": "Event_NEET_UG_Exam_Controversy",
+      "target": "FrameType_NEET_UG_Exam_Controversy_Frame_National_Testin",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "WU_a35CWsvI",
+        "channel": "indiatoday"
+      }
+    },
+    {
+      "source": "Channel_indiatoday",
+      "target": "Entity_National_Testing_Agency_(NTA)_&_Education_Ministry_Officials",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "WU_a35CWsvI",
+        "event": "NEET UG Exam Controversy"
+      }
+    },
+    {
+      "source": "Channel_indiatoday",
+      "target": "Entity_NEET_Aspirants_&_Their_Families",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "WU_a35CWsvI",
+        "event": "NEET UG Exam Controversy"
+      }
+    },
+    {
+      "source": "Channel_republic_tv",
+      "target": "Event_NEET_UG_Exam_Controversy",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "PWQTDs-57Oo",
+        "duration": 211.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 20.1,
+        "airtime_wide": 70.33
+      }
+    },
+    {
+      "source": "Event_NEET_UG_Exam_Controversy",
+      "target": "FrameType_NEET_UG_Exam_Controversy_Frame_State_Governmen",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "PWQTDs-57Oo",
+        "channel": "republic_tv"
+      }
+    },
+    {
+      "source": "Channel_republic_tv",
+      "target": "Entity_State_Government_(INC)_/_Testing_Bureaucracy",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "PWQTDs-57Oo",
+        "event": "NEET UG Exam Controversy"
+      }
+    },
+    {
+      "source": "Channel_republic_tv",
+      "target": "Entity_NEET_Aspirants_&_Their_Families",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "PWQTDs-57Oo",
+        "event": "NEET UG Exam Controversy"
+      }
+    },
+    {
+      "source": "Channel_times_now",
+      "target": "Event_NEET_UG_Exam_Controversy",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "ogbmwOayCR4",
+        "duration": 250.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 130.0,
+        "airtime_wide": 90.0
+      }
+    },
+    {
+      "source": "Event_NEET_UG_Exam_Controversy",
+      "target": "FrameType_NEET_UG_Exam_Controversy_Frame_National_Testin",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "ogbmwOayCR4",
+        "channel": "times_now"
+      }
+    },
+    {
+      "source": "Channel_times_now",
+      "target": "Entity_National_Testing_Agency_(NTA)_&_Education_Ministry_Officials",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "ogbmwOayCR4",
+        "event": "NEET UG Exam Controversy"
+      }
+    },
+    {
+      "source": "Channel_times_now",
+      "target": "Entity_NEET_Aspirants_&_Their_Families",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "ogbmwOayCR4",
+        "event": "NEET UG Exam Controversy"
+      }
+    },
+    {
+      "source": "Channel_ndtv",
+      "target": "Event_Chandrayaan-3_Lunar_Mission",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "ZFZemK3-BJU",
+        "duration": 200.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 40.0,
+        "airtime_wide": 100.0
+      }
+    },
+    {
+      "source": "Event_Chandrayaan-3_Lunar_Mission",
+      "target": "FrameType_Chandrayaan-3_Lunar_Mission_Frame_None_(Scientifi",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "ZFZemK3-BJU",
+        "channel": "ndtv"
+      }
+    },
+    {
+      "source": "Channel_ndtv",
+      "target": "Entity_None_(Scientific_Triumph_/_Non-Adversarial_Event)",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "ZFZemK3-BJU",
+        "event": "Chandrayaan-3 Lunar Mission"
+      }
+    },
+    {
+      "source": "Channel_ndtv",
+      "target": "Entity_ISRO_Scientists_&_Nation's_Youth",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "ZFZemK3-BJU",
+        "event": "Chandrayaan-3 Lunar Mission"
+      }
+    },
+    {
+      "source": "Channel_indiatoday",
+      "target": "Event_Chandrayaan-3_Lunar_Mission",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "29L1WyqjoYg",
+        "duration": 381.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 50.13,
+        "airtime_wide": 280.74
+      }
+    },
+    {
+      "source": "Event_Chandrayaan-3_Lunar_Mission",
+      "target": "FrameType_Chandrayaan-3_Lunar_Mission_Frame_None_(Scientifi",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "29L1WyqjoYg",
+        "channel": "indiatoday"
+      }
+    },
+    {
+      "source": "Channel_indiatoday",
+      "target": "Entity_None_(Scientific_Triumph_/_Non-Adversarial_Event)",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "29L1WyqjoYg",
+        "event": "Chandrayaan-3 Lunar Mission"
+      }
+    },
+    {
+      "source": "Channel_indiatoday",
+      "target": "Entity_ISRO_Scientists_&_Nation's_Youth",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "29L1WyqjoYg",
+        "event": "Chandrayaan-3 Lunar Mission"
+      }
+    },
+    {
+      "source": "Channel_republic_tv",
+      "target": "Event_Chandrayaan-3_Lunar_Mission",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "gejVPWDNX5M",
+        "duration": 307.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 0.0,
+        "airtime_wide": 307.0
+      }
+    },
+    {
+      "source": "Event_Chandrayaan-3_Lunar_Mission",
+      "target": "FrameType_Chandrayaan-3_Lunar_Mission_Frame_None_(Scientifi",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "gejVPWDNX5M",
+        "channel": "republic_tv"
+      }
+    },
+    {
+      "source": "Channel_republic_tv",
+      "target": "Entity_None_(Scientific_Triumph_/_Non-Adversarial_Event)",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "gejVPWDNX5M",
+        "event": "Chandrayaan-3 Lunar Mission"
+      }
+    },
+    {
+      "source": "Channel_republic_tv",
+      "target": "Entity_ISRO_Scientists_&_Nation's_Youth",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "gejVPWDNX5M",
+        "event": "Chandrayaan-3 Lunar Mission"
+      }
+    },
+    {
+      "source": "Channel_times_now",
+      "target": "Event_Chandrayaan-3_Lunar_Mission",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "aDQlqqEBzkE",
+        "duration": 310.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 0.0,
+        "airtime_wide": 220.0
+      }
+    },
+    {
+      "source": "Event_Chandrayaan-3_Lunar_Mission",
+      "target": "FrameType_Chandrayaan-3_Lunar_Mission_Frame_None_(Scientifi",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "aDQlqqEBzkE",
+        "channel": "times_now"
+      }
+    },
+    {
+      "source": "Channel_times_now",
+      "target": "Entity_None_(Scientific_Triumph_/_Non-Adversarial_Event)",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "aDQlqqEBzkE",
+        "event": "Chandrayaan-3 Lunar Mission"
+      }
+    },
+    {
+      "source": "Channel_times_now",
+      "target": "Entity_ISRO_Scientists_&_Nation's_Youth",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "aDQlqqEBzkE",
+        "event": "Chandrayaan-3 Lunar Mission"
+      }
+    },
+    {
+      "source": "Channel_ndtv",
+      "target": "Event_Karnataka_Guarantees_Scheme",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "mpmXTXbEywA",
+        "duration": 115.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 62.73,
+        "airtime_wide": 20.91
+      }
+    },
+    {
+      "source": "Event_Karnataka_Guarantees_Scheme",
+      "target": "FrameType_Karnataka_Guarantees_Scheme_Frame_Political_Oppos",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "mpmXTXbEywA",
+        "channel": "ndtv"
+      }
+    },
+    {
+      "source": "Channel_ndtv",
+      "target": "Entity_Political_Opposition_Critics_/_Administrative_Bureaucracy",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "mpmXTXbEywA",
+        "event": "Karnataka Guarantees Scheme"
+      }
+    },
+    {
+      "source": "Channel_ndtv",
+      "target": "Entity_Women_Beneficiaries_&_Rural_Poor",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "mpmXTXbEywA",
+        "event": "Karnataka Guarantees Scheme"
+      }
+    },
+    {
+      "source": "Channel_indiatoday",
+      "target": "Event_Karnataka_Guarantees_Scheme",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "T6igRZimFd4",
+        "duration": 206.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 19.62,
+        "airtime_wide": 156.95
+      }
+    },
+    {
+      "source": "Event_Karnataka_Guarantees_Scheme",
+      "target": "FrameType_Karnataka_Guarantees_Scheme_Frame_Political_Oppos",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "T6igRZimFd4",
+        "channel": "indiatoday"
+      }
+    },
+    {
+      "source": "Channel_indiatoday",
+      "target": "Entity_Political_Opposition_Critics_/_Administrative_Bureaucracy",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "T6igRZimFd4",
+        "event": "Karnataka Guarantees Scheme"
+      }
+    },
+    {
+      "source": "Channel_indiatoday",
+      "target": "Entity_Women_Beneficiaries_&_Rural_Poor",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "T6igRZimFd4",
+        "event": "Karnataka Guarantees Scheme"
+      }
+    },
+    {
+      "source": "Channel_republic_tv",
+      "target": "Event_Karnataka_Guarantees_Scheme",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "WwWNMeY7Hzc",
+        "duration": 383.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 0.0,
+        "airtime_wide": 231.82
+      }
+    },
+    {
+      "source": "Event_Karnataka_Guarantees_Scheme",
+      "target": "FrameType_Karnataka_Guarantees_Scheme_Frame_Political_Oppos",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "WwWNMeY7Hzc",
+        "channel": "republic_tv"
+      }
+    },
+    {
+      "source": "Channel_republic_tv",
+      "target": "Entity_Political_Opposition_Critics_/_Administrative_Bureaucracy",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "WwWNMeY7Hzc",
+        "event": "Karnataka Guarantees Scheme"
+      }
+    },
+    {
+      "source": "Channel_republic_tv",
+      "target": "Entity_Women_Beneficiaries_&_Rural_Poor",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "WwWNMeY7Hzc",
+        "event": "Karnataka Guarantees Scheme"
+      }
+    },
+    {
+      "source": "Channel_times_now",
+      "target": "Event_Karnataka_Guarantees_Scheme",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "wM6LBK6ATe4",
+        "duration": 220.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 80.0,
+        "airtime_wide": 110.0
+      }
+    },
+    {
+      "source": "Event_Karnataka_Guarantees_Scheme",
+      "target": "FrameType_Karnataka_Guarantees_Scheme_Frame_Political_Oppos",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "wM6LBK6ATe4",
+        "channel": "times_now"
+      }
+    },
+    {
+      "source": "Channel_times_now",
+      "target": "Entity_Political_Opposition_Critics_/_Administrative_Bureaucracy",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "wM6LBK6ATe4",
+        "event": "Karnataka Guarantees Scheme"
+      }
+    },
+    {
+      "source": "Channel_times_now",
+      "target": "Entity_Women_Beneficiaries_&_Rural_Poor",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "wM6LBK6ATe4",
+        "event": "Karnataka Guarantees Scheme"
+      }
+    },
+    {
+      "source": "Channel_ndtv",
+      "target": "Event_Lok_Sabha_Elections",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "OsHBQem9JYA",
+        "duration": 238.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 9.92,
+        "airtime_wide": 148.75
+      }
+    },
+    {
+      "source": "Event_Lok_Sabha_Elections",
+      "target": "FrameType_Lok_Sabha_Elections_Frame_Rival_Political",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "OsHBQem9JYA",
+        "channel": "ndtv"
+      }
+    },
+    {
+      "source": "Channel_ndtv",
+      "target": "Entity_Rival_Political_Formations",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "OsHBQem9JYA",
+        "event": "Lok Sabha Elections"
+      }
+    },
+    {
+      "source": "Channel_ndtv",
+      "target": "Entity_Indian_Democratic_Electorate",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "OsHBQem9JYA",
+        "event": "Lok Sabha Elections"
+      }
+    },
+    {
+      "source": "Channel_indiatoday",
+      "target": "Event_Lok_Sabha_Elections",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "X5_uwnUfONs",
+        "duration": 191.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 60.32,
+        "airtime_wide": 90.47
+      }
+    },
+    {
+      "source": "Event_Lok_Sabha_Elections",
+      "target": "FrameType_Lok_Sabha_Elections_Frame_Rival_Political",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "X5_uwnUfONs",
+        "channel": "indiatoday"
+      }
+    },
+    {
+      "source": "Channel_indiatoday",
+      "target": "Entity_Rival_Political_Formations",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "X5_uwnUfONs",
+        "event": "Lok Sabha Elections"
+      }
+    },
+    {
+      "source": "Channel_indiatoday",
+      "target": "Entity_Indian_Democratic_Electorate",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "X5_uwnUfONs",
+        "event": "Lok Sabha Elections"
+      }
+    },
+    {
+      "source": "Channel_republic_tv",
+      "target": "Event_Lok_Sabha_Elections",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "xdzj1IQnT5E",
+        "duration": 198.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 19.8,
+        "airtime_wide": 148.5
+      }
+    },
+    {
+      "source": "Event_Lok_Sabha_Elections",
+      "target": "FrameType_Lok_Sabha_Elections_Frame_Rival_Political",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "xdzj1IQnT5E",
+        "channel": "republic_tv"
+      }
+    },
+    {
+      "source": "Channel_republic_tv",
+      "target": "Entity_Rival_Political_Formations",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "xdzj1IQnT5E",
+        "event": "Lok Sabha Elections"
+      }
+    },
+    {
+      "source": "Channel_republic_tv",
+      "target": "Entity_Indian_Democratic_Electorate",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "xdzj1IQnT5E",
+        "event": "Lok Sabha Elections"
+      }
+    },
+    {
+      "source": "Channel_times_now",
+      "target": "Event_Lok_Sabha_Elections",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "ceKlLKBH02A",
+        "duration": 323.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 70.66,
+        "airtime_wide": 90.84
+      }
+    },
+    {
+      "source": "Event_Lok_Sabha_Elections",
+      "target": "FrameType_Lok_Sabha_Elections_Frame_Rival_Political",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "ceKlLKBH02A",
+        "channel": "times_now"
+      }
+    },
+    {
+      "source": "Channel_times_now",
+      "target": "Entity_Rival_Political_Formations",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "ceKlLKBH02A",
+        "event": "Lok Sabha Elections"
+      }
+    },
+    {
+      "source": "Channel_times_now",
+      "target": "Entity_Indian_Democratic_Electorate",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "ceKlLKBH02A",
+        "event": "Lok Sabha Elections"
+      }
+    },
+    {
+      "source": "Channel_ndtv",
+      "target": "Event_Ayodhya_Ram_Mandir_Consecration",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "AdxebC7NlzY",
+        "duration": 335.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 40.61,
+        "airtime_wide": 40.61
+      }
+    },
+    {
+      "source": "Event_Ayodhya_Ram_Mandir_Consecration",
+      "target": "FrameType_Ayodhya_Ram_Mandir_Consecration_Frame_None_/_Colonial",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "AdxebC7NlzY",
+        "channel": "ndtv"
+      }
+    },
+    {
+      "source": "Channel_ndtv",
+      "target": "Entity_None_/_Colonial_Distortions",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "AdxebC7NlzY",
+        "event": "Ayodhya Ram Mandir Consecration"
+      }
+    },
+    {
+      "source": "Channel_ndtv",
+      "target": "Entity_Devotees_&_Cultural_Heritage_Preservers",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "AdxebC7NlzY",
+        "event": "Ayodhya Ram Mandir Consecration"
+      }
+    },
+    {
+      "source": "Channel_indiatoday",
+      "target": "Event_Ayodhya_Ram_Mandir_Consecration",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "f3k5JYXlYVs",
+        "duration": 281.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 130.46,
+        "airtime_wide": 110.39
+      }
+    },
+    {
+      "source": "Event_Ayodhya_Ram_Mandir_Consecration",
+      "target": "FrameType_Ayodhya_Ram_Mandir_Consecration_Frame_None_/_Colonial",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "f3k5JYXlYVs",
+        "channel": "indiatoday"
+      }
+    },
+    {
+      "source": "Channel_indiatoday",
+      "target": "Entity_None_/_Colonial_Distortions",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "f3k5JYXlYVs",
+        "event": "Ayodhya Ram Mandir Consecration"
+      }
+    },
+    {
+      "source": "Channel_indiatoday",
+      "target": "Entity_Devotees_&_Cultural_Heritage_Preservers",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "f3k5JYXlYVs",
+        "event": "Ayodhya Ram Mandir Consecration"
+      }
+    },
+    {
+      "source": "Channel_republic_tv",
+      "target": "Event_Ayodhya_Ram_Mandir_Consecration",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "KYCLaPPuvg8",
+        "duration": 263.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 70.81,
+        "airtime_wide": 171.96
+      }
+    },
+    {
+      "source": "Event_Ayodhya_Ram_Mandir_Consecration",
+      "target": "FrameType_Ayodhya_Ram_Mandir_Consecration_Frame_None_/_Colonial",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "KYCLaPPuvg8",
+        "channel": "republic_tv"
+      }
+    },
+    {
+      "source": "Channel_republic_tv",
+      "target": "Entity_None_/_Colonial_Distortions",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "KYCLaPPuvg8",
+        "event": "Ayodhya Ram Mandir Consecration"
+      }
+    },
+    {
+      "source": "Channel_republic_tv",
+      "target": "Entity_Devotees_&_Cultural_Heritage_Preservers",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "KYCLaPPuvg8",
+        "event": "Ayodhya Ram Mandir Consecration"
+      }
+    },
+    {
+      "source": "Channel_times_now",
+      "target": "Event_Ayodhya_Ram_Mandir_Consecration",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "LI0tMLZUeMU",
+        "duration": 177.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 0.0,
+        "airtime_wide": 177.0
+      }
+    },
+    {
+      "source": "Event_Ayodhya_Ram_Mandir_Consecration",
+      "target": "FrameType_Ayodhya_Ram_Mandir_Consecration_Frame_None_/_Colonial",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "LI0tMLZUeMU",
+        "channel": "times_now"
+      }
+    },
+    {
+      "source": "Channel_times_now",
+      "target": "Entity_None_/_Colonial_Distortions",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "LI0tMLZUeMU",
+        "event": "Ayodhya Ram Mandir Consecration"
+      }
+    },
+    {
+      "source": "Channel_times_now",
+      "target": "Entity_Devotees_&_Cultural_Heritage_Preservers",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "LI0tMLZUeMU",
+        "event": "Ayodhya Ram Mandir Consecration"
+      }
+    },
+    {
+      "source": "Channel_tv9_kannada",
+      "target": "Event_Union_Budget",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "V9GgYWZIzaU",
+        "duration": 593.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 552.8,
+        "airtime_wide": 40.2
+      }
+    },
+    {
+      "source": "Event_Union_Budget",
+      "target": "FrameType_Union_Budget_Frame_Fiscal_Constrai",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "V9GgYWZIzaU",
+        "channel": "tv9_kannada"
+      }
+    },
+    {
+      "source": "Channel_tv9_kannada",
+      "target": "Entity_Fiscal_Constraints",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "V9GgYWZIzaU",
+        "event": "Union Budget"
+      }
+    },
+    {
+      "source": "Channel_tv9_kannada",
+      "target": "Entity_General_Public_&_Taxpayers",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "V9GgYWZIzaU",
+        "event": "Union Budget"
+      }
+    },
+    {
+      "source": "Channel_public_tv",
+      "target": "Event_Union_Budget",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "EwC-63nEsFQ",
+        "duration": 571.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 200.35,
+        "airtime_wide": 150.26
+      }
+    },
+    {
+      "source": "Event_Union_Budget",
+      "target": "FrameType_Union_Budget_Frame_Fiscal_Constrai",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "EwC-63nEsFQ",
+        "channel": "public_tv"
+      }
+    },
+    {
+      "source": "Channel_public_tv",
+      "target": "Entity_Fiscal_Constraints",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "EwC-63nEsFQ",
+        "event": "Union Budget"
+      }
+    },
+    {
+      "source": "Channel_public_tv",
+      "target": "Entity_General_Public_&_Taxpayers",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "EwC-63nEsFQ",
+        "event": "Union Budget"
+      }
+    },
+    {
+      "source": "Channel_suvarna_news",
+      "target": "Event_Union_Budget",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "M8Z6Ky7voV4",
+        "duration": 202.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 40.4,
+        "airtime_wide": 101.0
+      }
+    },
+    {
+      "source": "Event_Union_Budget",
+      "target": "FrameType_Union_Budget_Frame_Fiscal_Constrai",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "M8Z6Ky7voV4",
+        "channel": "suvarna_news"
+      }
+    },
+    {
+      "source": "Channel_suvarna_news",
+      "target": "Entity_Fiscal_Constraints",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "M8Z6Ky7voV4",
+        "event": "Union Budget"
+      }
+    },
+    {
+      "source": "Channel_suvarna_news",
+      "target": "Entity_General_Public_&_Taxpayers",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "M8Z6Ky7voV4",
+        "event": "Union Budget"
+      }
+    },
+    {
+      "source": "Channel_kasturi_news",
+      "target": "Event_Union_Budget",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "J1-eqbyeGuU",
+        "duration": 404.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 333.3,
+        "airtime_wide": 10.1
+      }
+    },
+    {
+      "source": "Event_Union_Budget",
+      "target": "FrameType_Union_Budget_Frame_Fiscal_Constrai",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "J1-eqbyeGuU",
+        "channel": "kasturi_news"
+      }
+    },
+    {
+      "source": "Channel_kasturi_news",
+      "target": "Entity_Fiscal_Constraints",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "J1-eqbyeGuU",
+        "event": "Union Budget"
+      }
+    },
+    {
+      "source": "Channel_kasturi_news",
+      "target": "Entity_General_Public_&_Taxpayers",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "J1-eqbyeGuU",
+        "event": "Union Budget"
+      }
+    },
+    {
+      "source": "Channel_tv9_kannada",
+      "target": "Event_Karnataka_State_Budget",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "wOwVImRyrTw",
+        "duration": 319.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 19.94,
+        "airtime_wide": 269.16
+      }
+    },
+    {
+      "source": "Event_Karnataka_State_Budget",
+      "target": "FrameType_Karnataka_State_Budget_Frame_Central_Tax_Dev",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "wOwVImRyrTw",
+        "channel": "tv9_kannada"
+      }
+    },
+    {
+      "source": "Channel_tv9_kannada",
+      "target": "Entity_Central_Tax_Devolution_/_Guarantee_Scheme_Fiscal_Weight",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "wOwVImRyrTw",
+        "event": "Karnataka State Budget"
+      }
+    },
+    {
+      "source": "Channel_tv9_kannada",
+      "target": "Entity_Welfare_Beneficiaries_&_State_Taxpayers",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "wOwVImRyrTw",
+        "event": "Karnataka State Budget"
+      }
+    },
+    {
+      "source": "Channel_public_tv",
+      "target": "Event_Karnataka_State_Budget",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "tuAGCuztpR4",
+        "duration": 468.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 19.91,
+        "airtime_wide": 438.13
+      }
+    },
+    {
+      "source": "Event_Karnataka_State_Budget",
+      "target": "FrameType_Karnataka_State_Budget_Frame_Central_Tax_Dev",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "tuAGCuztpR4",
+        "channel": "public_tv"
+      }
+    },
+    {
+      "source": "Channel_public_tv",
+      "target": "Entity_Central_Tax_Devolution_/_Guarantee_Scheme_Fiscal_Weight",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "tuAGCuztpR4",
+        "event": "Karnataka State Budget"
+      }
+    },
+    {
+      "source": "Channel_public_tv",
+      "target": "Entity_Welfare_Beneficiaries_&_State_Taxpayers",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "tuAGCuztpR4",
+        "event": "Karnataka State Budget"
+      }
+    },
+    {
+      "source": "Channel_suvarna_news",
+      "target": "Event_Karnataka_State_Budget",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "pSU8fRYaZpU",
+        "duration": 639.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 519.19,
+        "airtime_wide": 49.92
+      }
+    },
+    {
+      "source": "Event_Karnataka_State_Budget",
+      "target": "FrameType_Karnataka_State_Budget_Frame_Central_Tax_Dev",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "pSU8fRYaZpU",
+        "channel": "suvarna_news"
+      }
+    },
+    {
+      "source": "Channel_suvarna_news",
+      "target": "Entity_Central_Tax_Devolution_/_Guarantee_Scheme_Fiscal_Weight",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "pSU8fRYaZpU",
+        "event": "Karnataka State Budget"
+      }
+    },
+    {
+      "source": "Channel_suvarna_news",
+      "target": "Entity_Welfare_Beneficiaries_&_State_Taxpayers",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "pSU8fRYaZpU",
+        "event": "Karnataka State Budget"
+      }
+    },
+    {
+      "source": "Channel_kasturi_news",
+      "target": "Event_Karnataka_State_Budget",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "tHnA96exU0Y",
+        "duration": 411.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 50.12,
+        "airtime_wide": 330.8
+      }
+    },
+    {
+      "source": "Event_Karnataka_State_Budget",
+      "target": "FrameType_Karnataka_State_Budget_Frame_Central_Tax_Dev",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "tHnA96exU0Y",
+        "channel": "kasturi_news"
+      }
+    },
+    {
+      "source": "Channel_kasturi_news",
+      "target": "Entity_Central_Tax_Devolution_/_Guarantee_Scheme_Fiscal_Weight",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "tHnA96exU0Y",
+        "event": "Karnataka State Budget"
+      }
+    },
+    {
+      "source": "Channel_kasturi_news",
+      "target": "Entity_Welfare_Beneficiaries_&_State_Taxpayers",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "tHnA96exU0Y",
+        "event": "Karnataka State Budget"
+      }
+    },
+    {
+      "source": "Channel_tv9_kannada",
+      "target": "Event_Cauvery_Water_Dispute",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "XkVwYaF8Pos",
+        "duration": 380.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 140.0,
+        "airtime_wide": 130.0
+      }
+    },
+    {
+      "source": "Event_Cauvery_Water_Dispute",
+      "target": "FrameType_Cauvery_Water_Dispute_Frame_CWMA_&_Tamil_Na",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "XkVwYaF8Pos",
+        "channel": "tv9_kannada"
+      }
+    },
+    {
+      "source": "Channel_tv9_kannada",
+      "target": "Entity_CWMA_&_Tamil_Nadu_Government",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "XkVwYaF8Pos",
+        "event": "Cauvery Water Dispute"
+      }
+    },
+    {
+      "source": "Channel_tv9_kannada",
+      "target": "Entity_Karnataka_Farmers_&_Cauvery_Basin_Residents",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "XkVwYaF8Pos",
+        "event": "Cauvery Water Dispute"
+      }
+    },
+    {
+      "source": "Channel_public_tv",
+      "target": "Event_Cauvery_Water_Dispute",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "qmaoFCL4OTw",
+        "duration": 276.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 69.0,
+        "airtime_wide": 157.71
+      }
+    },
+    {
+      "source": "Event_Cauvery_Water_Dispute",
+      "target": "FrameType_Cauvery_Water_Dispute_Frame_CWMA_&_Tamil_Na",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "qmaoFCL4OTw",
+        "channel": "public_tv"
+      }
+    },
+    {
+      "source": "Channel_public_tv",
+      "target": "Entity_CWMA_&_Tamil_Nadu_Government",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "qmaoFCL4OTw",
+        "event": "Cauvery Water Dispute"
+      }
+    },
+    {
+      "source": "Channel_public_tv",
+      "target": "Entity_Karnataka_Farmers_&_Cauvery_Basin_Residents",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "qmaoFCL4OTw",
+        "event": "Cauvery Water Dispute"
+      }
+    },
+    {
+      "source": "Channel_suvarna_news",
+      "target": "Event_Cauvery_Water_Dispute",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "G7R3ur_TmyA",
+        "duration": 478.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 29.88,
+        "airtime_wide": 338.58
+      }
+    },
+    {
+      "source": "Event_Cauvery_Water_Dispute",
+      "target": "FrameType_Cauvery_Water_Dispute_Frame_CWMA_Directives",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "G7R3ur_TmyA",
+        "channel": "suvarna_news"
+      }
+    },
+    {
+      "source": "Channel_suvarna_news",
+      "target": "Entity_CWMA_Directives_&_Tamil_Nadu_Demands",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "G7R3ur_TmyA",
+        "event": "Cauvery Water Dispute"
+      }
+    },
+    {
+      "source": "Channel_suvarna_news",
+      "target": "Entity_Karnataka_Farmers_&_Cauvery_Basin_Residents",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "G7R3ur_TmyA",
+        "event": "Cauvery Water Dispute"
+      }
+    },
+    {
+      "source": "Channel_kasturi_news",
+      "target": "Event_Cauvery_Water_Dispute",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "s8JWyN54h-Y",
+        "duration": 117.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 39.0,
+        "airtime_wide": 58.5
+      }
+    },
+    {
+      "source": "Event_Cauvery_Water_Dispute",
+      "target": "FrameType_Cauvery_Water_Dispute_Frame_CWMA_Directives",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "s8JWyN54h-Y",
+        "channel": "kasturi_news"
+      }
+    },
+    {
+      "source": "Channel_kasturi_news",
+      "target": "Entity_CWMA_Directives_&_Tamil_Nadu_Demands",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "s8JWyN54h-Y",
+        "event": "Cauvery Water Dispute"
+      }
+    },
+    {
+      "source": "Channel_kasturi_news",
+      "target": "Entity_Karnataka_Farmers_&_Cauvery_Basin_Residents",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "s8JWyN54h-Y",
+        "event": "Cauvery Water Dispute"
+      }
+    },
+    {
+      "source": "Channel_tv9_kannada",
+      "target": "Event_Bengaluru_Water_Crisis",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "mdBPeZL_lj4",
+        "duration": 169.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 109.35,
+        "airtime_wide": 59.65
+      }
+    },
+    {
+      "source": "Event_Bengaluru_Water_Crisis",
+      "target": "FrameType_Bengaluru_Water_Crisis_Frame_BWSSB_Administr",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "mdBPeZL_lj4",
+        "channel": "tv9_kannada"
+      }
+    },
+    {
+      "source": "Channel_tv9_kannada",
+      "target": "Entity_BWSSB_Administration_&_Commercial_Tanker_Mafia",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "mdBPeZL_lj4",
+        "event": "Bengaluru Water Crisis"
+      }
+    },
+    {
+      "source": "Channel_tv9_kannada",
+      "target": "Entity_Bengaluru_Residents_&_Apartment_Dwellers",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "mdBPeZL_lj4",
+        "event": "Bengaluru Water Crisis"
+      }
+    },
+    {
+      "source": "Channel_public_tv",
+      "target": "Event_Bengaluru_Water_Crisis",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "PKTRDCxAvIg",
+        "duration": 213.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 40.57,
+        "airtime_wide": 91.29
+      }
+    },
+    {
+      "source": "Event_Bengaluru_Water_Crisis",
+      "target": "FrameType_Bengaluru_Water_Crisis_Frame_BWSSB_Administr",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "PKTRDCxAvIg",
+        "channel": "public_tv"
+      }
+    },
+    {
+      "source": "Channel_public_tv",
+      "target": "Entity_BWSSB_Administration_&_Commercial_Tanker_Mafia",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "PKTRDCxAvIg",
+        "event": "Bengaluru Water Crisis"
+      }
+    },
+    {
+      "source": "Channel_public_tv",
+      "target": "Entity_Bengaluru_Residents_&_Apartment_Dwellers",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "PKTRDCxAvIg",
+        "event": "Bengaluru Water Crisis"
+      }
+    },
+    {
+      "source": "Channel_suvarna_news",
+      "target": "Event_Bengaluru_Water_Crisis",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "_AVcxWF6rVk",
+        "duration": 326.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 118.55,
+        "airtime_wide": 138.3
+      }
+    },
+    {
+      "source": "Event_Bengaluru_Water_Crisis",
+      "target": "FrameType_Bengaluru_Water_Crisis_Frame_Commercial_Wate",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "_AVcxWF6rVk",
+        "channel": "suvarna_news"
+      }
+    },
+    {
+      "source": "Channel_suvarna_news",
+      "target": "Entity_Commercial_Water_Tanker_Operators_/_Groundwater_Overexploitation",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "_AVcxWF6rVk",
+        "event": "Bengaluru Water Crisis"
+      }
+    },
+    {
+      "source": "Channel_suvarna_news",
+      "target": "Entity_Bengaluru_Residents_&_Apartment_Dwellers",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "_AVcxWF6rVk",
+        "event": "Bengaluru Water Crisis"
+      }
+    },
+    {
+      "source": "Channel_kasturi_news",
+      "target": "Event_Bengaluru_Water_Crisis",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "bAxUx5y5YBo",
+        "duration": 309.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 189.39,
+        "airtime_wide": 109.65
+      }
+    },
+    {
+      "source": "Event_Bengaluru_Water_Crisis",
+      "target": "FrameType_Bengaluru_Water_Crisis_Frame_Commercial_Wate",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "bAxUx5y5YBo",
+        "channel": "kasturi_news"
+      }
+    },
+    {
+      "source": "Channel_kasturi_news",
+      "target": "Entity_Commercial_Water_Tanker_Operators_/_Groundwater_Overexploitation",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "bAxUx5y5YBo",
+        "event": "Bengaluru Water Crisis"
+      }
+    },
+    {
+      "source": "Channel_kasturi_news",
+      "target": "Entity_Bengaluru_Residents_&_Apartment_Dwellers",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "bAxUx5y5YBo",
+        "event": "Bengaluru Water Crisis"
+      }
+    },
+    {
+      "source": "Channel_tv9_kannada",
+      "target": "Event_Wayanad_Landslide_Tragedy",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "SYy2iCWsO0s",
+        "duration": 316.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 49.38,
+        "airtime_wide": 177.75
+      }
+    },
+    {
+      "source": "Event_Wayanad_Landslide_Tragedy",
+      "target": "FrameType_Wayanad_Landslide_Tragedy_Frame_Extreme_Climate",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "SYy2iCWsO0s",
+        "channel": "tv9_kannada"
+      }
+    },
+    {
+      "source": "Channel_tv9_kannada",
+      "target": "Entity_Extreme_Climate_Events_/_Ecological_Vulnerability",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "SYy2iCWsO0s",
+        "event": "Wayanad Landslide Tragedy"
+      }
+    },
+    {
+      "source": "Channel_tv9_kannada",
+      "target": "Entity_Disaster_Victims_&_Displaced_Families",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "SYy2iCWsO0s",
+        "event": "Wayanad Landslide Tragedy"
+      }
+    },
+    {
+      "source": "Channel_public_tv",
+      "target": "Event_Wayanad_Landslide_Tragedy",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "G5NmCun_OAQ",
+        "duration": 91.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 0.0,
+        "airtime_wide": 91.0
+      }
+    },
+    {
+      "source": "Event_Wayanad_Landslide_Tragedy",
+      "target": "FrameType_Wayanad_Landslide_Tragedy_Frame_Extreme_Climate",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "G5NmCun_OAQ",
+        "channel": "public_tv"
+      }
+    },
+    {
+      "source": "Channel_public_tv",
+      "target": "Entity_Extreme_Climate_Events_/_Ecological_Vulnerability",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "G5NmCun_OAQ",
+        "event": "Wayanad Landslide Tragedy"
+      }
+    },
+    {
+      "source": "Channel_public_tv",
+      "target": "Entity_Disaster_Victims_&_Displaced_Families",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "G5NmCun_OAQ",
+        "event": "Wayanad Landslide Tragedy"
+      }
+    },
+    {
+      "source": "Channel_suvarna_news",
+      "target": "Event_Wayanad_Landslide_Tragedy",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "-wkGHUbt_4s",
+        "duration": 201.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 0.0,
+        "airtime_wide": 120.6
+      }
+    },
+    {
+      "source": "Event_Wayanad_Landslide_Tragedy",
+      "target": "FrameType_Wayanad_Landslide_Tragedy_Frame_Extreme_Climate",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "-wkGHUbt_4s",
+        "channel": "suvarna_news"
+      }
+    },
+    {
+      "source": "Channel_suvarna_news",
+      "target": "Entity_Extreme_Climate_Events_/_Ecological_Vulnerability",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "-wkGHUbt_4s",
+        "event": "Wayanad Landslide Tragedy"
+      }
+    },
+    {
+      "source": "Channel_suvarna_news",
+      "target": "Entity_Disaster_Victims_&_Displaced_Families",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "-wkGHUbt_4s",
+        "event": "Wayanad Landslide Tragedy"
+      }
+    },
+    {
+      "source": "Channel_kasturi_news",
+      "target": "Event_Wayanad_Landslide_Tragedy",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "8c6mT96WcVY",
+        "duration": 139.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 9.93,
+        "airtime_wide": 89.36
+      }
+    },
+    {
+      "source": "Event_Wayanad_Landslide_Tragedy",
+      "target": "FrameType_Wayanad_Landslide_Tragedy_Frame_Extreme_Climate",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "8c6mT96WcVY",
+        "channel": "kasturi_news"
+      }
+    },
+    {
+      "source": "Channel_kasturi_news",
+      "target": "Entity_Extreme_Climate_Events_/_Ecological_Vulnerability",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "8c6mT96WcVY",
+        "event": "Wayanad Landslide Tragedy"
+      }
+    },
+    {
+      "source": "Channel_kasturi_news",
+      "target": "Entity_Disaster_Victims_&_Displaced_Families",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "8c6mT96WcVY",
+        "event": "Wayanad Landslide Tragedy"
+      }
+    },
+    {
+      "source": "Channel_tv9_kannada",
+      "target": "Event_NEET_UG_Exam_Controversy",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "wc2BY6lFK68",
+        "duration": 94.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 52.22,
+        "airtime_wide": 10.44
+      }
+    },
+    {
+      "source": "Event_NEET_UG_Exam_Controversy",
+      "target": "FrameType_NEET_UG_Exam_Controversy_Frame_National_Testin",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "wc2BY6lFK68",
+        "channel": "tv9_kannada"
+      }
+    },
+    {
+      "source": "Channel_tv9_kannada",
+      "target": "Entity_National_Testing_Agency_(NTA)_&_Education_Ministry_Officials",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "wc2BY6lFK68",
+        "event": "NEET UG Exam Controversy"
+      }
+    },
+    {
+      "source": "Channel_tv9_kannada",
+      "target": "Entity_NEET_Aspirants_&_Their_Families",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "wc2BY6lFK68",
+        "event": "NEET UG Exam Controversy"
+      }
+    },
+    {
+      "source": "Channel_public_tv",
+      "target": "Event_NEET_UG_Exam_Controversy",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "KU6JgogErzM",
+        "duration": 449.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 39.91,
+        "airtime_wide": 79.82
+      }
+    },
+    {
+      "source": "Event_NEET_UG_Exam_Controversy",
+      "target": "FrameType_NEET_UG_Exam_Controversy_Frame_National_Testin",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "KU6JgogErzM",
+        "channel": "public_tv"
+      }
+    },
+    {
+      "source": "Channel_public_tv",
+      "target": "Entity_National_Testing_Agency_(NTA)_&_Education_Ministry_Officials",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "KU6JgogErzM",
+        "event": "NEET UG Exam Controversy"
+      }
+    },
+    {
+      "source": "Channel_public_tv",
+      "target": "Entity_NEET_Aspirants_&_Their_Families",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "KU6JgogErzM",
+        "event": "NEET UG Exam Controversy"
+      }
+    },
+    {
+      "source": "Channel_suvarna_news",
+      "target": "Event_NEET_UG_Exam_Controversy",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "g42EFTgNSos",
+        "duration": 211.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 0.0,
+        "airtime_wide": 130.62
+      }
+    },
+    {
+      "source": "Event_NEET_UG_Exam_Controversy",
+      "target": "FrameType_NEET_UG_Exam_Controversy_Frame_National_Testin",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "g42EFTgNSos",
+        "channel": "suvarna_news"
+      }
+    },
+    {
+      "source": "Channel_suvarna_news",
+      "target": "Entity_National_Testing_Agency_(NTA)_&_Education_Ministry_Officials",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "g42EFTgNSos",
+        "event": "NEET UG Exam Controversy"
+      }
+    },
+    {
+      "source": "Channel_suvarna_news",
+      "target": "Entity_NEET_Aspirants_&_Their_Families",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "g42EFTgNSos",
+        "event": "NEET UG Exam Controversy"
+      }
+    },
+    {
+      "source": "Channel_kasturi_news",
+      "target": "Event_NEET_UG_Exam_Controversy",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "U8WRRSOdAdE",
+        "duration": 435.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 424.88,
+        "airtime_wide": 10.12
+      }
+    },
+    {
+      "source": "Event_NEET_UG_Exam_Controversy",
+      "target": "FrameType_NEET_UG_Exam_Controversy_Frame_National_Testin",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "U8WRRSOdAdE",
+        "channel": "kasturi_news"
+      }
+    },
+    {
+      "source": "Channel_kasturi_news",
+      "target": "Entity_National_Testing_Agency_(NTA)_&_Education_Ministry_Officials",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "U8WRRSOdAdE",
+        "event": "NEET UG Exam Controversy"
+      }
+    },
+    {
+      "source": "Channel_kasturi_news",
+      "target": "Entity_NEET_Aspirants_&_Their_Families",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "U8WRRSOdAdE",
+        "event": "NEET UG Exam Controversy"
+      }
+    },
+    {
+      "source": "Channel_tv9_kannada",
+      "target": "Event_Chandrayaan-3_Lunar_Mission",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "dEvUrNfw1uc",
+        "duration": 632.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 391.24,
+        "airtime_wide": 220.7
+      }
+    },
+    {
+      "source": "Event_Chandrayaan-3_Lunar_Mission",
+      "target": "FrameType_Chandrayaan-3_Lunar_Mission_Frame_None_(Scientifi",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "dEvUrNfw1uc",
+        "channel": "tv9_kannada"
+      }
+    },
+    {
+      "source": "Channel_tv9_kannada",
+      "target": "Entity_None_(Scientific_Triumph_/_Non-Adversarial_Event)",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "dEvUrNfw1uc",
+        "event": "Chandrayaan-3 Lunar Mission"
+      }
+    },
+    {
+      "source": "Channel_tv9_kannada",
+      "target": "Entity_ISRO_Scientists_&_Nation's_Youth",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "dEvUrNfw1uc",
+        "event": "Chandrayaan-3 Lunar Mission"
+      }
+    },
+    {
+      "source": "Channel_public_tv",
+      "target": "Event_Chandrayaan-3_Lunar_Mission",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "7rXZnuiw1uM",
+        "duration": 224.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 71.27,
+        "airtime_wide": 142.55
+      }
+    },
+    {
+      "source": "Event_Chandrayaan-3_Lunar_Mission",
+      "target": "FrameType_Chandrayaan-3_Lunar_Mission_Frame_None_(Scientifi",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "7rXZnuiw1uM",
+        "channel": "public_tv"
+      }
+    },
+    {
+      "source": "Channel_public_tv",
+      "target": "Entity_None_(Scientific_Triumph_/_Non-Adversarial_Event)",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "7rXZnuiw1uM",
+        "event": "Chandrayaan-3 Lunar Mission"
+      }
+    },
+    {
+      "source": "Channel_public_tv",
+      "target": "Entity_ISRO_Scientists_&_Nation's_Youth",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "7rXZnuiw1uM",
+        "event": "Chandrayaan-3 Lunar Mission"
+      }
+    },
+    {
+      "source": "Channel_suvarna_news",
+      "target": "Event_Chandrayaan-3_Lunar_Mission",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "0m5nLicHBQI",
+        "duration": 712.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 340.96,
+        "airtime_wide": 270.76
+      }
+    },
+    {
+      "source": "Event_Chandrayaan-3_Lunar_Mission",
+      "target": "FrameType_Chandrayaan-3_Lunar_Mission_Frame_None_(Scientifi",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "0m5nLicHBQI",
+        "channel": "suvarna_news"
+      }
+    },
+    {
+      "source": "Channel_suvarna_news",
+      "target": "Entity_None_(Scientific_Triumph_/_Non-Adversarial_Event)",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "0m5nLicHBQI",
+        "event": "Chandrayaan-3 Lunar Mission"
+      }
+    },
+    {
+      "source": "Channel_suvarna_news",
+      "target": "Entity_ISRO_Scientists_&_Nation's_Youth",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "0m5nLicHBQI",
+        "event": "Chandrayaan-3 Lunar Mission"
+      }
+    },
+    {
+      "source": "Channel_kasturi_news",
+      "target": "Event_Chandrayaan-3_Lunar_Mission",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "YXlS8e6CEQA",
+        "duration": 698.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 169.51,
+        "airtime_wide": 458.69
+      }
+    },
+    {
+      "source": "Event_Chandrayaan-3_Lunar_Mission",
+      "target": "FrameType_Chandrayaan-3_Lunar_Mission_Frame_None_(Scientifi",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "YXlS8e6CEQA",
+        "channel": "kasturi_news"
+      }
+    },
+    {
+      "source": "Channel_kasturi_news",
+      "target": "Entity_None_(Scientific_Triumph_/_Non-Adversarial_Event)",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "YXlS8e6CEQA",
+        "event": "Chandrayaan-3 Lunar Mission"
+      }
+    },
+    {
+      "source": "Channel_kasturi_news",
+      "target": "Entity_ISRO_Scientists_&_Nation's_Youth",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "YXlS8e6CEQA",
+        "event": "Chandrayaan-3 Lunar Mission"
+      }
+    },
+    {
+      "source": "Channel_tv9_kannada",
+      "target": "Event_Karnataka_Guarantees_Scheme",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "Dbtf-G2Z_gw",
+        "duration": 109.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 0.0,
+        "airtime_wide": 99.09
+      }
+    },
+    {
+      "source": "Event_Karnataka_Guarantees_Scheme",
+      "target": "FrameType_Karnataka_Guarantees_Scheme_Frame_Political_Oppos",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "Dbtf-G2Z_gw",
+        "channel": "tv9_kannada"
+      }
+    },
+    {
+      "source": "Channel_tv9_kannada",
+      "target": "Entity_Political_Opposition_Critics_/_Administrative_Bureaucracy",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "Dbtf-G2Z_gw",
+        "event": "Karnataka Guarantees Scheme"
+      }
+    },
+    {
+      "source": "Channel_tv9_kannada",
+      "target": "Entity_Women_Beneficiaries_&_Rural_Poor",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "Dbtf-G2Z_gw",
+        "event": "Karnataka Guarantees Scheme"
+      }
+    },
+    {
+      "source": "Channel_public_tv",
+      "target": "Event_Karnataka_Guarantees_Scheme",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "tuwy4g6uHl4",
+        "duration": 580.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 80.0,
+        "airtime_wide": 420.0
+      }
+    },
+    {
+      "source": "Event_Karnataka_Guarantees_Scheme",
+      "target": "FrameType_Karnataka_Guarantees_Scheme_Frame_Political_Oppos",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "tuwy4g6uHl4",
+        "channel": "public_tv"
+      }
+    },
+    {
+      "source": "Channel_public_tv",
+      "target": "Entity_Political_Opposition_Critics_/_Administrative_Bureaucracy",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "tuwy4g6uHl4",
+        "event": "Karnataka Guarantees Scheme"
+      }
+    },
+    {
+      "source": "Channel_public_tv",
+      "target": "Entity_Women_Beneficiaries_&_Rural_Poor",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "tuwy4g6uHl4",
+        "event": "Karnataka Guarantees Scheme"
+      }
+    },
+    {
+      "source": "Channel_suvarna_news",
+      "target": "Event_Karnataka_Guarantees_Scheme",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "tjx7UH0LtrQ",
+        "duration": 487.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 268.35,
+        "airtime_wide": 89.45
+      }
+    },
+    {
+      "source": "Event_Karnataka_Guarantees_Scheme",
+      "target": "FrameType_Karnataka_Guarantees_Scheme_Frame_Political_Oppos",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "tjx7UH0LtrQ",
+        "channel": "suvarna_news"
+      }
+    },
+    {
+      "source": "Channel_suvarna_news",
+      "target": "Entity_Political_Opposition_Critics_/_Administrative_Bureaucracy",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "tjx7UH0LtrQ",
+        "event": "Karnataka Guarantees Scheme"
+      }
+    },
+    {
+      "source": "Channel_suvarna_news",
+      "target": "Entity_Women_Beneficiaries_&_Rural_Poor",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "tjx7UH0LtrQ",
+        "event": "Karnataka Guarantees Scheme"
+      }
+    },
+    {
+      "source": "Channel_kasturi_news",
+      "target": "Event_Karnataka_Guarantees_Scheme",
+      "type": "COVERED",
+      "properties": {
+        "clip_id": "ywU1qOnmJL8",
+        "duration": 524.0,
+        "timestamp": "2026-08-17",
+        "airtime_close_up": 90.69,
+        "airtime_wide": 332.54
+      }
+    },
+    {
+      "source": "Event_Karnataka_Guarantees_Scheme",
+      "target": "FrameType_Karnataka_Guarantees_Scheme_Frame_Political_Oppos",
+      "type": "FRAMED_AS",
+      "properties": {
+        "clip_id": "ywU1qOnmJL8",
+        "channel": "kasturi_news"
+      }
+    },
+    {
+      "source": "Channel_kasturi_news",
+      "target": "Entity_Political_Opposition_Critics_/_Administrative_Bureaucracy",
+      "type": "ATTRIBUTES_BLAME",
+      "properties": {
+        "clip_id": "ywU1qOnmJL8",
+        "event": "Karnataka Guarantees Scheme"
+      }
+    },
+    {
+      "source": "Channel_kasturi_news",
+      "target": "Entity_Women_Beneficiaries_&_Rural_Poor",
+      "type": "EXPRESSES_SYMPATHY",
+      "properties": {
+        "clip_id": "ywU1qOnmJL8",
+        "event": "Karnataka Guarantees Scheme"
+      }
+    }
+  ]
+}
